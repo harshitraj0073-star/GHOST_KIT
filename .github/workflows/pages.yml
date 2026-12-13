@@ -36,4 +36,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6d7e0c3a4a30d0cb15a0e # v4.0.5
+        uses: actions/deploy-pages@v4
