@@ -48,7 +48,7 @@ jobs:
       - uses: actions/attest-build-provenance@c074443f1aee8d4aeeae555aebba3282517141b2 # v2.2.3
         with:
           subject-path: "android/app/build/outputs/apk/release/*.apk"
-      - uses: softprops/action-gh-release@c06d8bff1d52a1fa1009f6b188b76289140d81a1 # v2.2.1
+      - uses: softprops/action-gh-release@v2
         with:
           files: |
             android/app/build/outputs/apk/release/*.apk
