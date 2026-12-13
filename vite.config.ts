@@ -79,7 +79,7 @@ function patchSiglumEnginePlugin(): Plugin {
 }
 
 export default defineConfig({
-  base: buildTarget === 'ext' ? './' : '/',
+  base: buildTarget === 'ext' ? './' : '/GHOST_KIT/',
   plugins: [cleanOutDirPlugin(), patchSiglumEnginePlugin(), react(), tailwindcss(), copyExtFilesPlugin()],
   resolve: {
     alias: {
