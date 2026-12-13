@@ -167,7 +167,7 @@ export function Sidebar({
           className="flex items-center gap-2.5 min-w-0 cursor-pointer text-start"
         >
           <img
-            src={resolveAssetUrl('icon.svg')}
+            src={resolveAssetUrl('ghostkit-logo.png')}
             alt="GHOSTKIT"
             width={28}
             height={28}
