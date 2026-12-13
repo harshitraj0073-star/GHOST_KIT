@@ -44,7 +44,9 @@ function readCurrentRawPath(hashMode: boolean): string {
     const hash = window.location.hash.replace(/^#/, '');
     return hash.startsWith('/') ? hash : `/${hash}`;
   }
-  return window.location.pathname || '/';
+  const p = window.location.pathname || '/';
+  const stripped = p.replace(/^\/GHOST_KIT(?=\/|$)/, '') || '/';
+  return stripped.startsWith('/') ? stripped : `/${stripped}`;
 }
 
 function hasSupportQueryParam(): boolean {
