@@ -1,0 +1,40 @@
+name: Android Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions: {}
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca864246e84af3399b0f5b35d4 # v4.4.0
+        with:
+          node-version: "22"
+          cache: "npm"
+      - uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00 # v4.7.1
+        with:
+          distribution: "temurin"
+          java-version: "21"
+      - run: npm ci
+      - run: BUILD_TARGET=ext npx vite build && npx cap sync android
+      - name: Build Release APK
+        run: |
+          cd android
+          ./gradlew assembleRelease
+          sha256sum app/build/outputs/apk/release/*.apk > ../SHA256SUMS-android.txt
+      - uses: actions/attest-build-provenance@c074443f1aee8d4aeeae555aebba3282517141b2 # v2.2.3
+        with:
+          subject-path: "android/app/build/outputs/apk/release/*.apk"
+      - uses: softprops/action-gh-release@c06d8bff1d52a1fa1009f6b188b76289140d81a1 # v2.2.1
+        with:
+          files: |
+            android/app/build/outputs/apk/release/*.apk
+            SHA256SUMS-android.txt

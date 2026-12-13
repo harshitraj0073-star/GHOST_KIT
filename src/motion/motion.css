@@ -1,0 +1,220 @@
+/* ============================================================
+   GHOSTKIT TAP / CLICK MOTION SYSTEM
+   Strictly transform & opacity only (60-120fps WebView safe)
+   ============================================================ */
+
+[data-tap],
+button,
+a,
+[role="button"],
+[role="tab"],
+[role="switch"],
+summary,
+.card-tap {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Base pressable container for ripples & glow layers */
+[data-tap="button"],
+[data-tap="card"],
+[data-tap="fab"] {
+  position: relative;
+  overflow: hidden;
+  contain: layout paint;
+}
+
+/* Ripple span spawned at (--tx, --ty) by tap.ts — transform + opacity only */
+.gk-ripple {
+  position: absolute;
+  left: var(--tx, 50%);
+  top: var(--ty, 50%);
+  width: 96px;
+  height: 96px;
+  margin-left: -48px;
+  margin-top: -48px;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.42) 0%, rgba(34, 228, 255, 0.22) 55%, transparent 72%);
+  transform: scale(0);
+  opacity: 0.38;
+  will-change: transform, opacity;
+  animation: gkRippleExpand var(--dur-base) var(--ease-out) forwards;
+}
+
+@keyframes gkRippleExpand {
+  0% {
+    transform: scale(0);
+    opacity: 0.38;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+
+/* 1. SOFT (list rows, chips, small tiles) */
+[data-tap="soft"] {
+  transition: transform 220ms var(--ease-spring), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="soft"][data-pressed="true"],
+[data-tap="soft"]:active {
+  transform: scale(0.97);
+  opacity: 0.92;
+  transition: transform var(--dur-instant) var(--ease-out), opacity var(--dur-instant) ease;
+}
+
+/* 2. CARD (category cards, tool tiles, bento tiles) */
+[data-tap="card"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(circle at var(--tx, 50%) var(--ty, 50%), rgba(34, 228, 255, 0.24), transparent 65%);
+  opacity: 0;
+  transition: opacity var(--dur-base) var(--ease-out);
+}
+[data-tap="card"] {
+  transition: transform 240ms var(--ease-spring), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="card"][data-pressed="true"],
+[data-tap="card"]:active {
+  transform: scale(0.965) translate3d(0, 1px, 0);
+  transition: transform var(--dur-instant) var(--ease-out);
+}
+[data-tap="card"][data-pressed="true"]::after {
+  opacity: 0.65;
+}
+
+/* 3. BUTTON (primary gradient & CTA buttons) */
+[data-tap="button"] {
+  transition: transform var(--dur-base) var(--ease-spring), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="button"][data-pressed="true"],
+[data-tap="button"]:active {
+  transform: scale(0.95);
+  transition: transform var(--dur-instant) var(--ease-out);
+}
+
+/* 4. ICON (top bar icons, star, gear, theme toggle) */
+[data-tap="icon"] {
+  transition: transform 240ms var(--ease-spring), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="icon"][data-pressed="true"],
+[data-tap="icon"]:active {
+  transform: scale(0.88);
+  transition: transform var(--dur-instant) var(--ease-out);
+}
+[data-tap="icon"][data-icon-spin="60"][data-pressed="true"] svg {
+  transform: rotate(60deg);
+}
+[data-tap="icon"][data-icon-spin="180"][data-pressed="true"] svg {
+  transform: rotate(180deg);
+}
+[data-tap="icon"] svg {
+  transition: transform var(--dur-base) var(--ease-spring);
+}
+
+/* 5. NAV (bottom pill nav items) */
+[data-tap="nav"] {
+  transition: transform 280ms var(--ease-spring), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="nav"][data-pressed="true"],
+[data-tap="nav"]:active {
+  transform: scale(0.90);
+  transition: transform var(--dur-instant) var(--ease-out);
+}
+[data-tap="nav"][data-active="true"] svg {
+  animation: gkNavBounce 280ms var(--ease-spring);
+}
+@keyframes gkNavBounce {
+  0% { transform: translate3d(0, 0, 0); }
+  45% { transform: translate3d(0, -3px, 0) scale(1.08); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+/* 6. FAB (center + button) */
+[data-tap="fab"] {
+  transition: transform 280ms var(--ease-spring), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="fab"][data-pressed="true"],
+[data-tap="fab"]:active {
+  transform: scale(0.92);
+  transition: transform var(--dur-instant) var(--ease-out);
+}
+[data-tap="fab"][data-pressed="true"] svg {
+  transform: rotate(90deg);
+}
+[data-tap="fab"] svg {
+  transition: transform 300ms var(--ease-spring);
+}
+
+/* 7. TOGGLE (switches / checkboxes / segmented controls) */
+[data-tap="toggle"] {
+  transition: transform 200ms var(--ease-spring), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="toggle"][data-pressed="true"],
+[data-tap="toggle"]:active {
+  transform: scale(0.96);
+}
+
+/* 8. LINK (drawer items, text links) */
+[data-tap="link"] {
+  transition: transform 180ms var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+}
+[data-tap="link"][data-pressed="true"],
+[data-tap="link"]:active {
+  transform: translate3d(4px, 0, 0);
+  opacity: 0.88;
+}
+
+/* Default fallback for any plain button/link without explicit data-tap */
+button:not([data-tap]):not(:disabled):active,
+a:not([data-tap]):active {
+  transform: scale(0.97);
+  opacity: 0.92;
+}
+
+/* View Transitions API — forward/back subtle fade+slide */
+::view-transition-old(root) {
+  animation: gkPageOut 200ms var(--ease-out) forwards;
+}
+::view-transition-new(root) {
+  animation: gkPageIn 240ms var(--ease-out) forwards;
+}
+@keyframes gkPageOut {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0.65; transform: translate3d(-10px, 0, 0); }
+}
+@keyframes gkPageIn {
+  from { opacity: 0; transform: translate3d(18px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* LOW TIER & REDUCED MOTION — keep crisp 0.98 press + opacity only */
+[data-perf="low"] .gk-ripple,
+[data-perf="low"] [data-tap="card"]::after {
+  display: none !important;
+}
+[data-perf="low"] [data-tap][data-pressed="true"],
+[data-perf="low"] [data-tap]:active {
+  transform: scale(0.98) !important;
+  opacity: 0.9;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gk-ripple,
+  [data-tap="card"]::after {
+    display: none !important;
+  }
+  [data-tap][data-pressed="true"],
+  [data-tap]:active {
+    transform: scale(0.98) !important;
+    opacity: 0.9;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 120ms !important;
+  }
+}

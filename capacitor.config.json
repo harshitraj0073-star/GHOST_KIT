@@ -1,0 +1,9 @@
+{
+  "appId": "com.ghostkit.app",
+  "appName": "GHOSTKIT",
+  "webDir": "dist-ext",
+  "android": {
+    "backgroundColor": "#07080F",
+    "allowMixedContent": false
+  }
+}
