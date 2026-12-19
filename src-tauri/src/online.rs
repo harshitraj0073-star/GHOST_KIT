@@ -64,6 +64,24 @@ fn ghostkit_downloads_dir() -> Result<PathBuf, String> {
 }
 
 fn find_binary(name: &str) -> Option<PathBuf> {
+    if let Ok(exe) = std::env::current_exe() {
+        if let Some(dir) = exe.parent() {
+            let sidecar = dir.join(name);
+            if sidecar.is_file() {
+                return Some(sidecar);
+            }
+        }
+    }
+    for fallback in [
+        format!("/opt/homebrew/bin/{name}"),
+        format!("/usr/local/bin/{name}"),
+        format!("/usr/bin/{name}"),
+    ] {
+        let p = PathBuf::from(fallback);
+        if p.is_file() {
+            return Some(p);
+        }
+    }
     let path_var = std::env::var_os("PATH")?;
     for dir in std::env::split_paths(&path_var) {
         let candidate = dir.join(name);

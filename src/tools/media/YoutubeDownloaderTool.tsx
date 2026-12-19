@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
+import { CheckCircle2, Download, Link2, ShieldAlert, Square, Wifi } from 'lucide-react';
+import { StandardToolLayout } from '../../components/shell/StandardToolLayout';
 import { canGoOnline } from '../../platform/capabilities';
 import {
   setRustOnlineMode,
@@ -31,20 +33,14 @@ export function YoutubeDownloaderTool(_props: ToolComponentProps) {
   const activeJobIdRef = useRef<string | null>(null);
 
   useEffect(() => {
-    if (!desktopCapable) {
-      return;
-    }
+    if (!desktopCapable) return;
     let cancelled = false;
     ytCheckSidecars()
       .then((status) => {
-        if (!cancelled) {
-          setSidecars(status);
-        }
+        if (!cancelled) setSidecars(status);
       })
       .catch(() => {
-        if (!cancelled) {
-          setSidecars({ ytDlp: false, ffmpeg: false });
-        }
+        if (!cancelled) setSidecars({ ytDlp: false, ffmpeg: false });
       });
     return () => {
       cancelled = true;
@@ -77,7 +73,7 @@ export function YoutubeDownloaderTool(_props: ToolComponentProps) {
 
     try {
       await setRustOnlineMode(true);
-      setProgress(40);
+      setProgress(45);
       const result = await ytStartDownload({
         url: trimmed,
         format,
@@ -100,15 +96,12 @@ export function YoutubeDownloaderTool(_props: ToolComponentProps) {
 
   const handleCancel = async () => {
     const jobId = activeJobIdRef.current;
-    if (!jobId) {
-      return;
-    }
+    if (!jobId) return;
     try {
       await ytCancelDownload(jobId);
       setStatusMessage('Download cancelled.');
     } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      setErrorMessage(message);
+      setErrorMessage(err instanceof Error ? err.message : String(err));
     } finally {
       setDownloading(false);
       setProgress(0);
@@ -120,102 +113,159 @@ export function YoutubeDownloaderTool(_props: ToolComponentProps) {
   const isDisabled = !desktopCapable || !onlineEnabled;
 
   return (
-    <div className="tool-panel" data-testid="youtube-downloader-tool">
-      {!desktopCapable && (
-        <div className="notice notice-muted" role="status">
-          Online features are available in the Desktop app.
-        </div>
-      )}
+    <StandardToolLayout
+      title="YouTube Downloader"
+      description="Download MP3 audio or MP4 video locally using bundled yt-dlp + ffmpeg on Desktop."
+      badge={desktopCapable && onlineEnabled ? 'ONLINE · DESKTOP' : 'DESKTOP ONLY'}
+    >
+      <div className="space-y-4 max-w-3xl" data-testid="youtube-downloader-tool">
+        {!desktopCapable && (
+          <div className="p-4 jk-surface flex items-center gap-3 text-sm text-[var(--ink-muted)]" role="status">
+            <ShieldAlert className="w-5 h-5 shrink-0 text-[var(--accent-crimson)]" aria-hidden="true" />
+            <span>Online features are available in the Desktop app.</span>
+          </div>
+        )}
 
-      {desktopCapable && (
-        <div className="control-row">
-          <label className="checkbox-label">
+        {desktopCapable && (
+          <div className="p-4 jk-surface flex flex-wrap items-center justify-between gap-3">
+            <label className="inline-flex items-center gap-2.5 text-sm font-semibold cursor-pointer">
+              <input
+                type="checkbox"
+                checked={onlineEnabled}
+                onChange={(e) => setOnlineEnabled(e.target.checked)}
+                disabled={downloading}
+                className="w-4 h-4 accent-[#dc2626] cursor-pointer"
+              />
+              <Wifi className="w-4 h-4 text-[var(--accent-crimson)]" aria-hidden="true" />
+              <span>Enable Online Mode for this session</span>
+            </label>
+
+            {sidecars && (
+              <div className="flex flex-wrap items-center gap-2 text-xs font-mono-jk">
+                <span className={`jk-pill ${sidecars.ytDlp ? 'jk-pill-mint' : ''}`}>
+                  yt-dlp: {sidecars.ytDlp ? 'Ready' : 'Missing'}
+                </span>
+                <span className={`jk-pill ${sidecars.ffmpeg ? 'jk-pill-mint' : ''}`}>
+                  ffmpeg: {sidecars.ffmpeg ? 'Ready' : 'Missing'}
+                </span>
+              </div>
+            )}
+          </div>
+        )}
+
+        <div className="p-5 jk-surface space-y-4">
+          <div className="space-y-1.5">
+            <label htmlFor="yt-url-input" className="text-xs font-bold uppercase tracking-wider text-[var(--ink-muted)] flex items-center gap-1.5">
+              <Link2 className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>YouTube URL</span>
+            </label>
             <input
-              type="checkbox"
-              checked={onlineEnabled}
-              onChange={(e) => setOnlineEnabled(e.target.checked)}
-              disabled={downloading}
+              id="yt-url-input"
+              type="url"
+              value={url}
+              onChange={(e) => setUrl(e.target.value)}
+              placeholder="https://www.youtube.com/watch?v=..."
+              disabled={isDisabled || downloading}
+              className="jk-input"
             />
-            <span>Enable Online Mode for this session</span>
-          </label>
-          {sidecars && (
-            <span className="sidecar-status">
-              yt-dlp: {sidecars.ytDlp ? 'Ready' : 'Missing'} · ffmpeg: {sidecars.ffmpeg ? 'Ready' : 'Missing'}
-            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="space-y-1.5">
+              <label htmlFor="yt-format-select" className="text-xs font-bold uppercase tracking-wider text-[var(--ink-muted)]">
+                Format
+              </label>
+              <select
+                id="yt-format-select"
+                value={format}
+                onChange={(e) => handleFormatChange(e.target.value as DownloadFormat)}
+                disabled={isDisabled || downloading}
+                className="jk-select w-full"
+              >
+                <option value="mp4">MP4 (Video)</option>
+                <option value="mp3">MP3 (Audio)</option>
+              </select>
+            </div>
+
+            <div className="space-y-1.5">
+              <label htmlFor="yt-quality-select" className="text-xs font-bold uppercase tracking-wider text-[var(--ink-muted)]">
+                Quality
+              </label>
+              <select
+                id="yt-quality-select"
+                value={quality}
+                onChange={(e) => setQuality(e.target.value)}
+                disabled={isDisabled || downloading}
+                className="jk-select w-full"
+              >
+                {qualityOptions.map((opt) => (
+                  <option key={opt} value={opt}>
+                    {opt}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3 pt-1">
+            <button
+              type="button"
+              onClick={() => void handleStart()}
+              disabled={isDisabled || downloading}
+              className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-bold text-white bg-[#dc2626] hover:bg-[#b91c1c] disabled:opacity-50 rounded-xl cursor-pointer transition-colors"
+            >
+              <Download className="w-4 h-4" aria-hidden="true" />
+              <span>{downloading ? 'Downloading...' : 'Download'}</span>
+            </button>
+
+            {downloading && (
+              <button
+                type="button"
+                onClick={() => void handleCancel()}
+                className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold bg-[var(--surface-raised)] text-[var(--ink)] jk-tactile-sm rounded-xl cursor-pointer"
+              >
+                <Square className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Cancel</span>
+              </button>
+            )}
+          </div>
+
+          {downloading && (
+            <div className="space-y-1.5">
+              <div className="h-2 w-full rounded-full bg-[var(--bg-subtle)] overflow-hidden">
+                <div
+                  className="h-full bg-[#dc2626] transition-all duration-300"
+                  style={{ width: `${progress}%` }}
+                />
+              </div>
+              {statusMessage && (
+                <p className="text-xs text-[var(--ink-muted)] font-mono-jk">{statusMessage}</p>
+              )}
+            </div>
+          )}
+
+          {errorMessage && (
+            <div className="p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-xs text-red-400 font-medium">
+              {errorMessage}
+            </div>
+          )}
+
+          {outputPath && (
+            <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-xs text-emerald-400 flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span className="truncate">Saved to: {outputPath}</span>
+            </div>
           )}
         </div>
-      )}
 
-      <div className="control-group">
-        <label htmlFor="yt-url-input">YouTube URL</label>
-        <input
-          id="yt-url-input"
-          type="url"
-          value={url}
-          onChange={(e) => setUrl(e.target.value)}
-          placeholder="https://www.youtube.com/watch?v=..."
-          disabled={isDisabled || downloading}
-        />
-      </div>
-
-      <div className="control-row">
-        <div className="control-group">
-          <label htmlFor="yt-format-select">Format</label>
-          <select
-            id="yt-format-select"
-            value={format}
-            onChange={(e) => handleFormatChange(e.target.value as DownloadFormat)}
-            disabled={isDisabled || downloading}
-          >
-            <option value="mp4">MP4 (Video)</option>
-            <option value="mp3">MP3 (Audio)</option>
-          </select>
-        </div>
-
-        <div className="control-group">
-          <label htmlFor="yt-quality-select">Quality</label>
-          <select
-            id="yt-quality-select"
-            value={quality}
-            onChange={(e) => setQuality(e.target.value)}
-            disabled={isDisabled || downloading}
-          >
-            {qualityOptions.map((q) => (
-              <option key={q} value={q}>
-                {q}
-              </option>
-            ))}
-          </select>
-        </div>
-      </div>
-
-      <div className="action-row">
-        <button type="button" onClick={handleStart} disabled={isDisabled || downloading}>
-          {downloading ? 'Downloading...' : 'Download'}
-        </button>
-        <button type="button" onClick={handleCancel} disabled={!downloading}>
-          Cancel
-        </button>
-      </div>
-
-      {downloading && (
-        <div className="progress-container" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
-          <div className="progress-bar" style={{ width: `${progress}%` }} />
-        </div>
-      )}
-
-      {statusMessage && <p className="status-text">{statusMessage}</p>}
-      {outputPath && <p className="output-path">Saved to: {outputPath}</p>}
-      {errorMessage && (
-        <p className="error-text" role="alert">
-          {errorMessage}
+        <p className="text-[11px] text-[var(--ink-muted)] leading-relaxed px-1">
+          Terms &amp; Copyright Notice: Only download content you own, have permission to save, or
+          that is in the public domain. You are solely responsible for complying with YouTube&apos;s
+          Terms of Service and applicable copyright laws.
         </p>
-      )}
-
-      <p className="legal-notice">
-        Terms &amp; Copyright Notice: Only download content you own, have permission to save, or that is in the public domain.
-        You are solely responsible for complying with YouTube&apos;s Terms of Service and applicable copyright laws.
-      </p>
-    </div>
+      </div>
+    </StandardToolLayout>
   );
 }
+
+export default YoutubeDownloaderTool;
