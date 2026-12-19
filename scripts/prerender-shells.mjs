@@ -6,7 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const spreadsheetPdf = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/i18n/spreadsheet-pdf.json'), 'utf8'));
 const distDir = path.join(rootDir, 'dist-web');
-const SITE_ORIGIN = 'https://jellykitsite.github.io';
+const SITE_ORIGIN = 'https://harshitraj0073-star.github.io/GHOST_KIT';
 
 if (!fs.existsSync(path.join(distDir, 'index.html'))) {
   console.error('[prerender] dist-web/index.html not found. Run vite build first.');
@@ -72,7 +72,7 @@ function getMetaForRoute(route, locale) {
   const dict = dicts[locale] || dicts.en;
   if (route === '/') {
     return {
-      title: dict?.meta?.homeTitle || 'ToolBox — 548+ Free Offline Browser Tools',
+      title: dict?.meta?.homeTitle || 'GHOSTKIT — 548+ Free Offline Tools',
       description:
         dict?.meta?.homeDescription ||
         'Images, PDFs, data, code, files, and LaTeX processed 100% locally in your browser. Zero uploads, zero tracking.'
@@ -83,10 +83,10 @@ function getMetaForRoute(route, locale) {
     const toolEntry = slug === 'xlsx-to-pdf' ? spreadsheetPdf[locale] : dict?.tools?.[slug] || dicts.en?.tools?.[slug];
     const name = toolEntry?.name || titleCaseSlug(slug);
     return {
-      title: `${name} — ToolBox`,
+      title: `${name} — GHOSTKIT`,
       description:
         toolEntry?.shortDesc ||
-        `Free offline ${name} running directly in your browser with ToolBox. Nothing leaves your device.`
+        `Free offline ${name} running directly on your device with GHOSTKIT. Nothing leaves your device.`
     };
   }
   const pageKey = route.replace(/^\/|\/$/g, '');
@@ -97,8 +97,8 @@ function getMetaForRoute(route, locale) {
     dicts.en?.nav?.[pageKey] ||
     titleCaseSlug(pageKey);
   return {
-    title: `${label} — ToolBox`,
-    description: `${label} on ToolBox — 548+ private, 100% offline browser tools.`
+    title: `${label} — GHOSTKIT`,
+    description: `${label} on GHOSTKIT — 548+ private, 100% offline tools.`
   };
 }
 

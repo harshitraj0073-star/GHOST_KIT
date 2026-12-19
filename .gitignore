@@ -28,6 +28,10 @@ android/local.properties
 
 # Desktop / Tauri build
 desktop/src-tauri/target/
+src-tauri/target/
+src-tauri/binaries/*
+!src-tauri/binaries/.gitkeep
+test-results/
 
 # OS & IDE / Agent junk
 .DS_Store

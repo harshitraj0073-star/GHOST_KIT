@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Clock, Home, Plus, Search, Settings, X } from 'lucide-react';
+import { Home, Plus, Search, Settings, Star, X } from 'lucide-react';
 import type { ParsedRoute } from '../../types/tool';
 import { useT } from '../../i18n';
 import { hapticTick } from '../../lib/haptics';
@@ -154,13 +154,13 @@ export function MobileNav({
           <button
             type="button"
             data-tap="nav"
-            data-active={route.kind === 'recent' ? 'true' : 'false'}
-            onClick={() => onNavigate('/recent/')}
+            data-active={route.kind === 'favorites' ? 'true' : 'false'}
+            onClick={() => onNavigate('/favorites/')}
             className="flex flex-col items-center justify-center gap-0.5 min-w-[48px] min-h-[48px] text-[11px] font-bold cursor-pointer"
-            style={{ color: route.kind === 'recent' ? 'var(--accent-sky)' : 'var(--ink-muted)' }}
+            style={{ color: route.kind === 'favorites' ? 'var(--accent-sky)' : 'var(--ink-muted)' }}
           >
-            <Clock className="w-5 h-5" aria-hidden="true" />
-            <span>{t('nav.recent')}</span>
+            <Star className="w-5 h-5" aria-hidden="true" />
+            <span>{t('nav.favorites')}</span>
           </button>
 
           <button

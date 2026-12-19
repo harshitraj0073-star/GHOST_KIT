@@ -11,7 +11,7 @@ export function PrivacyPage({ onNavigate }: PrivacyPageProps) {
   const storageItems = Array.isArray(rawItems)
     ? (rawItems as string[])
     : [
-        'jk_theme, jk_locale, jk_sidebar_collapsed, and jk_support_dismissed in localStorage for UI preferences.',
+        'jk_theme, jk_locale, and jk_sidebar_collapsed in localStorage for UI preferences.',
         'jk_favorites and jk_recents (up to 50 recent slugs) in localStorage for quick navigation.',
         'ghostkit-local-db in IndexedDB for optional multi-file LaTeX projects, recent file state, and cached local TeX Live WASM bundles.'
       ];
@@ -59,13 +59,6 @@ export function PrivacyPage({ onNavigate }: PrivacyPageProps) {
             <Settings className="w-4 h-4" aria-hidden="true" />
             <span>{t('pages.privacy.manageBtn')}</span>
           </button>
-
-          <a
-            href="mailto:wickedcroc@gmail.com"
-            className="font-mono-jk text-xs font-bold underline"
-          >
-            wickedcroc@gmail.com
-          </a>
         </div>
       </section>
     </div>

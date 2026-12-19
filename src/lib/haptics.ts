@@ -2,16 +2,6 @@ export type HapticKind = 'tick' | 'click' | 'heavy';
 
 const HAPTICS_KEY = 'gk_haptics_enabled';
 
-declare global {
-  interface Window {
-    GhostkitAndroid?: {
-      saveFile: (fileName: string, mimeType: string, base64Data: string) => void;
-      vibrate?: (ms: number) => void;
-      vibrateType?: (type: string) => void;
-    };
-  }
-}
-
 export function getHapticsEnabled(): boolean {
   try {
     const saved = localStorage.getItem(HAPTICS_KEY);

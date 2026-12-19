@@ -107,10 +107,6 @@
     "sponsoredBy": "DISPONSORI OLEH",
     "sponsorSlots": "SLOT SPONSOR",
     "sponsorAvailable": "SLOT SPONSOR TERSEDIA",
-    "sponsorTitle": "Kirim email ke wickedcroc untuk slot",
-    "sponsorTitleUpper": "KIRIM EMAIL KE WICKEDCROC UNTUK SLOT",
-    "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ pengguna →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "Jangkau 3.0000000+ pengguna di GHOSTKIT",
     "categoriesHeading": "Jelajahi 12 Kategori Lokal",
     "categoriesSub": "Setiap alat berjalan offline di dalam tab browser Anda.",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ pengguna · 548+ Alat Lokal · 100% Offline & Privat",
       "sponsorCardTitle": "Slot Sponsor Tersedia",
       "sponsorCardBody": "GHOSTKIT berjalan tanpa server backend dan tanpa pelacakan. Jangkau pengembang, desainer, penulis, dan pengguna yang mengutamakan privasi langsung di dasbor.",
-      "sponsorCta": "Kirim email ke wickedcroc untuk slot",
       "collabTitle": "Sumber Terbuka & Karya",
-      "collabBody": "Dibuat oleh Vishal Arora (@arorabuilds). Tertarik mensponsori slot, mengusulkan integrasi alat local-first, atau berkolaborasi? Hubungi langsung melalui email atau di X."
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "Kontak",
       "subtitle": "Pertanyaan, laporan bug, pertanyaan sponsor, atau saran alat.",
       "emailTitle": "Email Langsung",
-      "emailDesc": "Cara tercepat menghubungi Vishal Arora untuk sponsor, masukan, atau pertanyaan privasi.",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "Ikuti di X",
-      "xDesc": "Pembaruan, alat browser offline baru, dan catatan pengembangan terbuka dari @arorabuilds.",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "Repositori GitHub",
-      "githubDesc": "Periksa kode sumber clean-room, laporkan masalah, atau ikuti rilis terbaru."
+      "githubDesc": "Periksa kode sumber clean-room, laporkan masalah, atau ikuti rilis terbaru.",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "Kebijakan Privasi",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT memproses gambar, PDF, audio, video, data CSV/JSON, kriptografi, dan dokumen LaTeX secara eksklusif di dalam tab browser Anda menggunakan Web API dan WebAssembly.",
       "storageTitle": "Apa yang disimpan secara lokal di perangkat Anda",
       "storageItems": [
-        "jk_theme, jk_locale, jk_sidebar_collapsed, dan jk_support_dismissed di localStorage untuk preferensi antarmuka.",
+        "jk_theme, jk_locale, jk_sidebar_collapsed di localStorage untuk preferensi antarmuka.",
         "jk_favorites dan jk_recents (hingga 50 slug terbaru) di localStorage untuk navigasi cepat.",
         "ghostkit-local-db di IndexedDB untuk proyek LaTeX multi-file opsional, status file terbaru, dan bundel TeX Live WASM lokal yang di-cache."
       ],
@@ -181,8 +177,6 @@
       "languageHint": "Mencakup pencerminan RTL otomatis untuk bahasa Arab (ar) dan Urdu (ur).",
       "workspaceTitle": "Preferensi Ruang Kerja",
       "sidebarLabel": "Bilah sisi ringkas yang diciutkan di desktop",
-      "supportResetLabel": "Tampilkan dialog pengingat ikuti X",
-      "supportResetBtn": "Buka pengingat sekarang",
       "dataTitle": "Data Browser Lokal",
       "dataDesc": "Menghapus semua kunci localStorage jk_* dan menghapus basis data IndexedDB ghostkit-local-db.",
       "clearDataBtn": "Hapus Semua Data Lokal",
@@ -233,20 +227,10 @@
       "noTools": "Pilih file atau tempel teks untuk mendeteksi formatnya.",
       "dropPrompt": "Lepas file apa saja di sini atau pilih dari disk.",
       "pasteEmpty": "Papan klip kosong atau tidak dapat dibaca. Coba tempel langsung di dalam alat tujuan."
-    },
-    "support": {
-      "badge": "TANPA BIAYA SERVER",
-      "title": "Dukung GHOSTKIT",
-      "message": "Saya tidak punya biaya server, jadi jangan traktir saya kopi — ikuti saja saya di X!",
-      "cta": "Ikuti @arorabuilds di X",
-      "later": "Nanti saja",
-      "dismiss": "Jangan tampilkan lagi"
     }
   },
   "footer": {
-    "attribution": "Vibe Coded oleh Vishal Arora",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ Alat Lokal · 100% Offline & Privat · 3.0000000+ pengguna"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "pdf-watermark": {
       "name": "Tanda Air PDF",
       "shortDesc": "Cap tanda air teks diagonal, terpusat, atau berubin ke halaman PDF dengan opasitas, warna, rotasi, dan rentang halaman khusus."
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

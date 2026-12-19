@@ -1,11 +1,3 @@
-declare global {
-  interface Window {
-    GhostkitAndroid?: {
-      saveFile: (fileName: string, mimeType: string, base64Data: string) => void;
-    };
-  }
-}
-
 function triggerNativeSave(anchor: HTMLAnchorElement): boolean {
   const bridge = window.GhostkitAndroid;
   if (!bridge) return false;

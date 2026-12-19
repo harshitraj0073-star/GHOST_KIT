@@ -36,7 +36,13 @@ export type LocaleCode =
   | 'mai'
   | 'ko'
   | 'bn'
-  | 'ar';
+  | 'ar'
+  | 'mr'
+  | 'gu'
+  | 'pa'
+  | 'ml'
+  | 'or'
+  | 'as';
 
 export type ThemeMode = 'light' | 'dark' | 'system';
 
@@ -92,6 +98,7 @@ export interface ToolDefinition {
   accepts?: FileAcceptSpec;
   keywords: string[];
   featured?: boolean;
+  requiresOnline?: boolean;
   load: () => Promise<{ default: ComponentType<ToolComponentProps> }>;
 }
 

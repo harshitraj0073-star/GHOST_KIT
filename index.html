@@ -1,7 +1,9 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="dark">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <script src="%BASE_URL%theme-boot.js"></script>
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
@@ -16,17 +18,30 @@
       name="description"
       content="Photos, PDFs, audio, data, and files processed 100% locally on your phone. Zero uploads, zero internet permission."
     />
-    <link rel="icon" type="image/png" href="./ghostkit-logo.png" />
+    <link rel="icon" type="image/png" href="%BASE_URL%ghostkit-logo.png" />
     <style>
+      :root,
+      html[data-theme="light"] {
+        --boot-bg: #eef2f7;
+        --boot-ink: #0f172a;
+        color-scheme: light;
+      }
+      html[data-theme="dark"],
+      html:not([data-theme]) {
+        --boot-bg: #06070d;
+        --boot-ink: #f4f6ff;
+        color-scheme: dark;
+      }
       html, body {
         margin: 0;
-        background: var(--bg, #06070d);
+        background-color: var(--bg, var(--boot-bg));
+        color: var(--ink, var(--boot-ink));
       }
       #gk-splash {
         position: fixed;
         inset: 0;
         z-index: 9999;
-        background: #06070d;
+        background-color: var(--bg, var(--boot-bg));
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -40,7 +55,7 @@
         border-radius: 24px;
       }
       #gk-splash span {
-        color: #f4f6ff;
+        color: var(--ink, var(--boot-ink));
         font-family: system-ui, -apple-system, sans-serif;
         font-size: 16px;
         font-weight: 800;
@@ -50,7 +65,7 @@
   </head>
   <body>
     <div id="gk-splash" aria-hidden="true">
-      <img src="./ghostkit-logo.png" alt="GHOSTKIT" width="96" height="96" />
+      <img src="%BASE_URL%ghostkit-logo.png" alt="GHOSTKIT" width="96" height="96" />
       <span>GHOSTKIT</span>
     </div>
     <div id="root"></div>

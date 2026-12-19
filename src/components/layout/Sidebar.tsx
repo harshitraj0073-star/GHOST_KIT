@@ -5,7 +5,6 @@ import {
   Clock,
   GraduationCap,
   Home,
-  Mail,
   PanelLeftClose,
   PanelLeftOpen,
   Search,
@@ -18,7 +17,7 @@ import { useT } from '../../i18n';
 import { setSidebarCollapsed, usePreferences } from '../../state/preferences';
 import { CATEGORY_METAS, getToolsByCategory } from '../../tools/registry';
 import { resolveAssetUrl } from '../../utils/assets';
-import { CategoryIcon, XLogoIcon } from './Icons';
+import { CategoryIcon } from './Icons';
 
 export interface SidebarProps {
   route: ParsedRoute;

@@ -44,9 +44,7 @@ test('M12.1 offline full crawl of all 568 routes, localized/RTL routes, and bran
   await expect(page.locator('h1')).toBeVisible();
 
   await expect(page.getByText('ToolBox').first()).toBeVisible();
-  await expect(page.locator('footer')).toContainText('Vishal Arora');
-  await expect(page.locator('footer')).toContainText('@arorabuilds');
-  await expect(page.locator('footer')).toContainText('wickedcroc@gmail.com');
+  await expect(page.locator('footer')).toContainText('GHOSTKIT');
   await expect(page.getByText(/3\.0000000\+/).first()).toBeVisible();
 
   await page.evaluate(async () => {

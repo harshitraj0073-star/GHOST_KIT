@@ -184,7 +184,7 @@ describe('M4.1 HTML Entities, URL, Morse, ROT13 & Unicode Engines', () => {
 
     expect(transformRot13('Hello World!')).toBe('Uryyb Jbeyq!');
     expect(transformRot13('Uryyb Jbeyq!')).toBe('Hello World!');
-    expect(transformRot47(transformRot47('Jellykit! 123 ~'))).toBe('Jellykit! 123 ~');
+    expect(transformRot47(transformRot47('GHOSTKIT! 123 ~'))).toBe('GHOSTKIT! 123 ~');
   });
 
   it('converts Unicode escapes, code points, and inspects characters accurately', () => {

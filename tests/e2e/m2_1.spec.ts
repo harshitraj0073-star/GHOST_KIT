@@ -58,7 +58,7 @@ test('M2.1 verifies all 19 non-tool routes, Cmd+K search, ?support=1, theme pers
   await expect(page.getByRole('heading', { name: /EVERYTHING YOU NEED/i })).toBeVisible();
   await expect(page.getByText('DROP ANYTHING', { exact: true })).toBeVisible();
   await expect(page.getByText('548+', { exact: true })).toBeVisible();
-  await expect(page.getByText('Vibe Coded By Vishal Arora')).toBeVisible();
+  await expect(page.locator('footer')).toContainText('GHOSTKIT');
 
   // 3. Verify Command Palette (Ctrl+K / Cmd+K) opens, filters, and navigates
   await page.keyboard.press('Control+k');

@@ -21,7 +21,13 @@ export const NON_EN_LOCALES: readonly LocaleCode[] = [
   'mai',
   'ko',
   'bn',
-  'ar'
+  'ar',
+  'mr',
+  'gu',
+  'pa',
+  'ml',
+  'or',
+  'as'
 ] as const;
 
 export const ALL_LOCALE_CODES: readonly LocaleCode[] = ['en', ...NON_EN_LOCALES] as const;

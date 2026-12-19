@@ -1,3 +1,15 @@
 /// <reference types="vite/client" />
 
-declare const __BUILD_TARGET__: 'web' | 'ext';
+export interface GhostkitAndroidBridge {
+  saveFile: (fileName: string, mimeType: string, base64Data: string) => void;
+  vibrate?: (ms: number) => void;
+  vibrateType?: (type: string) => void;
+  setTheme?: (theme: 'light' | 'dark') => void;
+}
+
+declare global {
+  const __BUILD_TARGET__: 'web' | 'ext';
+  interface Window {
+    GhostkitAndroid?: GhostkitAndroidBridge;
+  }
+}

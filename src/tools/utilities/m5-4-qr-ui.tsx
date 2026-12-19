@@ -29,12 +29,12 @@ export function M54QrUi({
   const [wifiEnc, setWifiEnc] = useState<'WPA' | 'WEP' | 'nopass'>('WPA');
   const [wifiHidden, setWifiHidden] = useState(false);
 
-  const [vcFirst, setVcFirst] = useState('Vishal');
-  const [vcLast, setVcLast] = useState('Arora');
-  const [vcOrg, setVcOrg] = useState('GHOSTKIT Site');
+  const [vcFirst, setVcFirst] = useState('Alex');
+  const [vcLast, setVcLast] = useState('Rivera');
+  const [vcOrg, setVcOrg] = useState('GHOSTKIT');
   const [vcPhone, setVcPhone] = useState('+1-555-0199');
-  const [vcEmail, setVcEmail] = useState('wickedcroc@gmail.com');
-  const [vcUrl, setVcUrl] = useState('https://ghostkit.github.io/');
+  const [vcEmail, setVcEmail] = useState('alex@example.com');
+  const [vcUrl, setVcUrl] = useState('https://example.com/');
 
   const [qrOutput, setQrOutput] = useState<QrRenderResult | null>(null);
   const [qrError, setQrError] = useState<string | null>(null);

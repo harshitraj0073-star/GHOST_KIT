@@ -1,24 +1,114 @@
 {
-  "en": {"name":"Excel to PDF","shortDesc":"Convert XLSX and CSV spreadsheets to PDF on your device."},
-  "ar": {"name":"Excel إلى PDF","shortDesc":"حوّل جداول XLSX وCSV إلى PDF على جهازك."},
-  "bho": {"name":"Excel से PDF","shortDesc":"अपना डिवाइस पर XLSX आ CSV के PDF में बदलीं।"},
-  "bn": {"name":"Excel থেকে PDF","shortDesc":"আপনার ডিভাইসেই XLSX ও CSV ফাইল PDF-এ রূপান্তর করুন।"},
-  "de": {"name":"Excel zu PDF","shortDesc":"XLSX- und CSV-Tabellen lokal in PDF umwandeln."},
-  "es": {"name":"Excel a PDF","shortDesc":"Convierte hojas XLSX y CSV a PDF en tu dispositivo."},
-  "fr": {"name":"Excel en PDF","shortDesc":"Convertissez vos feuilles XLSX et CSV en PDF sur votre appareil."},
-  "hi": {"name":"Excel से PDF","shortDesc":"अपने डिवाइस पर XLSX और CSV स्प्रेडशीट को PDF में बदलें।"},
-  "id": {"name":"Excel ke PDF","shortDesc":"Konversi spreadsheet XLSX dan CSV ke PDF di perangkat Anda."},
-  "ja": {"name":"Excel から PDF","shortDesc":"XLSX と CSV の表を端末上で PDF に変換します。"},
-  "kn": {"name":"Excel ನಿಂದ PDF","shortDesc":"ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ XLSX ಮತ್ತು CSV ಹಾಳೆಗಳನ್ನು PDF ಗೆ ಪರಿವರ್ತಿಸಿ."},
-  "ko": {"name":"Excel을 PDF로","shortDesc":"기기에서 XLSX 및 CSV 스프레드시트를 PDF로 변환합니다."},
-  "mai": {"name":"Excel सँ PDF","shortDesc":"अपन डिवाइस पर XLSX आ CSV पत्रककेँ PDF मे बदलू।"},
-  "nl": {"name":"Excel naar PDF","shortDesc":"Zet XLSX- en CSV-spreadsheets op je apparaat om naar PDF."},
-  "pl": {"name":"Excel do PDF","shortDesc":"Konwertuj arkusze XLSX i CSV na PDF na swoim urządzeniu."},
-  "pt": {"name":"Excel para PDF","shortDesc":"Converta planilhas XLSX e CSV em PDF no seu dispositivo."},
-  "ru": {"name":"Excel в PDF","shortDesc":"Преобразуйте таблицы XLSX и CSV в PDF на своём устройстве."},
-  "ta": {"name":"Excel முதல் PDF வரை","shortDesc":"உங்கள் சாதனத்தில் XLSX மற்றும் CSV கோப்புகளை PDF ஆக மாற்றுங்கள்."},
-  "te": {"name":"Excel నుంచి PDF","shortDesc":"మీ పరికరంలో XLSX మరియు CSV షీట్‌లను PDFగా మార్చండి."},
-  "ur": {"name":"Excel سے PDF","shortDesc":"اپنے آلے پر XLSX اور CSV شیٹس کو PDF میں بدلیں۔"},
-  "vi": {"name":"Excel sang PDF","shortDesc":"Chuyển bảng tính XLSX và CSV thành PDF ngay trên thiết bị."},
-  "zh": {"name":"Excel 转 PDF","shortDesc":"在设备上将 XLSX 和 CSV 电子表格转换为 PDF。"}
+  "en": {
+    "name": "Excel to PDF",
+    "shortDesc": "Convert XLSX and CSV spreadsheets to PDF on your device."
+  },
+  "ar": {
+    "name": "Excel إلى PDF",
+    "shortDesc": "حوّل جداول XLSX وCSV إلى PDF على جهازك."
+  },
+  "bho": {
+    "name": "Excel से PDF",
+    "shortDesc": "अपना डिवाइस पर XLSX आ CSV के PDF में बदलीं।"
+  },
+  "bn": {
+    "name": "Excel থেকে PDF",
+    "shortDesc": "আপনার ডিভাইসেই XLSX ও CSV ফাইল PDF-এ রূপান্তর করুন।"
+  },
+  "de": {
+    "name": "Excel zu PDF",
+    "shortDesc": "XLSX- und CSV-Tabellen lokal in PDF umwandeln."
+  },
+  "es": {
+    "name": "Excel a PDF",
+    "shortDesc": "Convierte hojas XLSX y CSV a PDF en tu dispositivo."
+  },
+  "fr": {
+    "name": "Excel en PDF",
+    "shortDesc": "Convertissez vos feuilles XLSX et CSV en PDF sur votre appareil."
+  },
+  "hi": {
+    "name": "Excel से PDF",
+    "shortDesc": "अपने डिवाइस पर XLSX और CSV स्प्रेडशीट को PDF में बदलें।"
+  },
+  "id": {
+    "name": "Excel ke PDF",
+    "shortDesc": "Konversi spreadsheet XLSX dan CSV ke PDF di perangkat Anda."
+  },
+  "ja": {
+    "name": "Excel から PDF",
+    "shortDesc": "XLSX と CSV の表を端末上で PDF に変換します。"
+  },
+  "kn": {
+    "name": "Excel ನಿಂದ PDF",
+    "shortDesc": "ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ XLSX ಮತ್ತು CSV ಹಾಳೆಗಳನ್ನು PDF ಗೆ ಪರಿವರ್ತಿಸಿ."
+  },
+  "ko": {
+    "name": "Excel을 PDF로",
+    "shortDesc": "기기에서 XLSX 및 CSV 스프레드시트를 PDF로 변환합니다."
+  },
+  "mai": {
+    "name": "Excel सँ PDF",
+    "shortDesc": "अपन डिवाइस पर XLSX आ CSV पत्रककेँ PDF मे बदलू।"
+  },
+  "nl": {
+    "name": "Excel naar PDF",
+    "shortDesc": "Zet XLSX- en CSV-spreadsheets op je apparaat om naar PDF."
+  },
+  "pl": {
+    "name": "Excel do PDF",
+    "shortDesc": "Konwertuj arkusze XLSX i CSV na PDF na swoim urządzeniu."
+  },
+  "pt": {
+    "name": "Excel para PDF",
+    "shortDesc": "Converta planilhas XLSX e CSV em PDF no seu dispositivo."
+  },
+  "ru": {
+    "name": "Excel в PDF",
+    "shortDesc": "Преобразуйте таблицы XLSX и CSV в PDF на своём устройстве."
+  },
+  "ta": {
+    "name": "Excel முதல் PDF வரை",
+    "shortDesc": "உங்கள் சாதனத்தில் XLSX மற்றும் CSV கோப்புகளை PDF ஆக மாற்றுங்கள்."
+  },
+  "te": {
+    "name": "Excel నుంచి PDF",
+    "shortDesc": "మీ పరికరంలో XLSX మరియు CSV షీట్‌లను PDFగా మార్చండి."
+  },
+  "ur": {
+    "name": "Excel سے PDF",
+    "shortDesc": "اپنے آلے پر XLSX اور CSV شیٹس کو PDF میں بدلیں۔"
+  },
+  "vi": {
+    "name": "Excel sang PDF",
+    "shortDesc": "Chuyển bảng tính XLSX và CSV thành PDF ngay trên thiết bị."
+  },
+  "zh": {
+    "name": "Excel 转 PDF",
+    "shortDesc": "在设备上将 XLSX 和 CSV 电子表格转换为 PDF。"
+  },
+  "mr": {
+    "name": "स्प्रेडशीट ते PDF",
+    "shortDesc": "XLSX, CSV आणि TSV फाइल्स स्थानिक पातळीवर उच्च गुणवत्तेच्या PDF मध्ये रूपांतरित करा."
+  },
+  "gu": {
+    "name": "સ્પ્રેડશીટ થી PDF",
+    "shortDesc": "XLSX, CSV અને TSV ફાઇલોને સ્થાનિક રીતે ઉચ્ચ ગુણવત્તાવાળા PDF માં કન્વર્ટ કરો."
+  },
+  "pa": {
+    "name": "ਸਪ੍ਰੈਡਸ਼ੀਟ ਤੋਂ PDF",
+    "shortDesc": "XLSX, CSV ਅਤੇ TSV ਫਾਈਲਾਂ ਨੂੰ ਸਥਾਨਕ ਤੌਰ 'ਤੇ ਉੱਚ ਗੁਣਵੱਤਾ ਵਾਲੇ PDF ਵਿੱਚ ਬਦਲੋ।"
+  },
+  "ml": {
+    "name": "സ്പ്രെഡ്ഷീറ്റ് മുതൽ PDF വരെ",
+    "shortDesc": "XLSX, CSV, TSV ഫയലുകൾ പ്രാദേശികമായി ഉയർന്ന നിലവാരമുള്ള PDF-ലേക്ക് മാറ്റുക."
+  },
+  "or": {
+    "name": "ସ୍ପ୍ରେଡ୍‌ସିଟ୍ ରୁ PDF",
+    "shortDesc": "XLSX, CSV ଏବଂ TSV ଫାଇଲ୍‌ଗୁଡ଼ିକୁ ସ୍ଥାନୀୟ ଭାବେ ଉଚ୍ଚ ଗୁଣବତ୍ତାର PDF ରେ ରୂପାନ୍ତର କରନ୍ତୁ।"
+  },
+  "as": {
+    "name": "স্প্ৰেডশ্বীটৰ পৰা PDF",
+    "shortDesc": "XLSX, CSV আৰু TSV ফাইলসমূহ স্থানীয়ভাৱে উচ্চ মানৰ PDF-লৈ ৰূপান্তৰ কৰক।"
+  }
 }

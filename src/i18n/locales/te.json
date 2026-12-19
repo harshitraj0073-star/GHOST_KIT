@@ -107,10 +107,6 @@
     "sponsoredBy": "స్పాన్సర్ చేసినవారు",
     "sponsorSlots": "స్పాన్సర్ స్థానాలు",
     "sponsorAvailable": "స్పాన్సర్ స్థానం అందుబాటులో ఉంది",
-    "sponsorTitle": "స్థానం కోసం wickedcroc కు ఇమెయిల్ చేయండి",
-    "sponsorTitleUpper": "స్థానం కోసం WICKEDCROC కు ఇమెయిల్ చేయండి",
-    "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ వినియోగదారులు →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "GHOSTKIT పై 3.0000000+ వినియోగదారులను చేరుకోండి",
     "categoriesHeading": "12 లోకల్ వర్గాలను చూడండి",
     "categoriesSub": "ప్రతి టూల్ మీ బ్రౌజర్ ట్యాబ్ లోపల ఆఫ్‌లైన్‌లో నడుస్తుంది.",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ వినియోగదారులు · 548+ లోకల్ టూల్స్ · 100% ఆఫ్‌లైన్ & ప్రైవేట్",
       "sponsorCardTitle": "స్పాన్సర్ స్థానం అందుబాటులో ఉంది",
       "sponsorCardBody": "GHOSTKIT ఎలాంటి బ్యాకెండ్ సర్వర్లు మరియు ట్రాకింగ్ లేకుండా నడుస్తుంది. డ్యాష్‌బోర్డ్‌పైనే నేరుగా డెవలపర్లు, డిజైనర్లు, రచయితలు మరియు గోప్యతకు ప్రాధాన్యత ఇచ్చే వినియోగదారులను చేరుకోండి.",
-      "sponsorCta": "స్థానం కోసం wickedcroc కు ఇమెయిల్ చేయండి",
       "collabTitle": "ఓపెన్ సోర్స్ & నైపుణ్యం",
-      "collabBody": "Vishal Arora (@arorabuilds) చే నిర్మించబడింది. ఒక స్థానానికి స్పాన్సర్ చేయడానికి, లోకల్-ఫస్ట్ టూల్ ఇంటిగ్రేషన్‌ను ప్రతిపాదించడానికి లేదా సహకరించడానికి ఆసక్తి ఉందా? ఇమెయిల్ లేదా X ద్వారా నేరుగా సంప్రదించండి."
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "సంప్రదించండి",
       "subtitle": "ప్రశ్నలు, బగ్ నివేదికలు, స్పాన్సర్‌షిప్ విచారణలు లేదా టూల్ సూచనలు.",
       "emailTitle": "నేరుగా ఇమెయిల్",
-      "emailDesc": "స్పాన్సర్‌షిప్‌లు, అభిప్రాయాలు లేదా గోప్యత విచారణల కోసం Vishal Arora ను సంప్రదించడానికి వేగవంతమైన మార్గం.",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "X లో ఫాలో అవ్వండి",
-      "xDesc": "@arorabuilds నుండి అప్‌డేట్‌లు, కొత్త ఆఫ్‌లైన్ బ్రౌజర్ టూల్స్ మరియు బిల్డ్-ఇన్-పబ్లిక్ నోట్స్.",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "GitHub రిపోజిటరీ",
-      "githubDesc": "క్లీన్-రూమ్ సోర్స్ కోడ్‌ను పరిశీలించండి, సమస్యలను నివేదించండి లేదా విడుదలలను అనుసరించండి."
+      "githubDesc": "క్లీన్-రూమ్ సోర్స్ కోడ్‌ను పరిశీలించండి, సమస్యలను నివేదించండి లేదా విడుదలలను అనుసరించండి.",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "గోప్యతా విధానం",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT Web APIs మరియు WebAssembly ఉపయోగించి చిత్రాలు, PDFలు, ఆడియో, వీడియో, CSV/JSON డేటా, క్రిప్టోగ్రఫీ మరియు LaTeX పత్రాలను పూర్తిగా మీ బ్రౌజర్ ట్యాబ్ లోపలే ప్రాసెస్ చేస్తుంది.",
       "storageTitle": "మీ పరికరంలో లోకల్‌గా ఏమి నిల్వ చేయబడుతుంది",
       "storageItems": [
-        "UI ప్రాధాన్యతల కోసం localStorage లో jk_theme, jk_locale, jk_sidebar_collapsed మరియు jk_support_dismissed నిల్వ ఉంటాయి.",
+        "UI ప్రాధాన్యతల కోసం localStorage లో jk_theme, jk_locale, jk_sidebar_collapsed నిల్వ ఉంటాయి.",
         "వేగవంతమైన నావిగేషన్ కోసం localStorage లో jk_favorites మరియు jk_recents (గరిష్టంగా 50 ఇటీవలి స్లగ్‌లు) నిల్వ ఉంటాయి.",
         "ఐచ్ఛిక మల్టీ-ఫైల్ LaTeX ప్రాజెక్టులు, ఇటీవలి ఫైల్ స్థితి మరియు క్యాష్ చేయబడిన లోకల్ TeX Live WASM బండిల్స్ కోసం IndexedDB లో ghostkit-local-db ఉంటుంది."
       ],
@@ -181,8 +177,6 @@
       "languageHint": "అరబిక్ (ar) మరియు ఉర్దూ (ur) కోసం ఆటోమేటిక్ RTL మిర్రరింగ్‌ను కలిగి ఉంటుంది.",
       "workspaceTitle": "వర్క్‌స్పేస్ ప్రాధాన్యతలు",
       "sidebarLabel": "డెస్క్‌టాప్‌లో కాంపాక్ట్ కుదించిన సైడ్‌బార్",
-      "supportResetLabel": "X ఫాలో రిమైండర్ డైలాగ్‌ను చూపించు",
-      "supportResetBtn": "ఇప్పుడే రిమైండర్ తెరవండి",
       "dataTitle": "లోకల్ బ్రౌజర్ డేటా",
       "dataDesc": "అన్ని jk_* localStorage కీలను తొలగిస్తుంది మరియు ghostkit-local-db IndexedDB డేటాబేస్‌ను డిలీట్ చేస్తుంది.",
       "clearDataBtn": "అన్ని లోకల్ డేటాను క్లియర్ చేయండి",
@@ -233,20 +227,10 @@
       "noTools": "దాని ఫార్మాట్‌ను గుర్తించడానికి ఒక ఫైల్‌ను ఎంచుకోండి లేదా టెక్స్ట్‌ను పేస్ట్ చేయండి.",
       "dropPrompt": "ఏదైనా ఫైల్‌ను ఇక్కడ వేయండి లేదా డిస్క్ నుండి ఎంచుకోండి.",
       "pasteEmpty": "క్లిప్‌బోర్డ్ ఖాళీగా ఉంది లేదా చదవలేకపోయింది. నేరుగా లక్ష్య టూల్ లోపల పేస్ట్ చేయడానికి ప్రయత్నించండి."
-    },
-    "support": {
-      "badge": "సర్వర్ ఖర్చులు లేవు",
-      "title": "GHOSTKIT కు మద్దతు ఇవ్వండి",
-      "message": "నాకు సర్వర్ ఖర్చులు లేవు, కాబట్టి నాకు కాఫీ కొనకండి — బదులుగా X లో నన్ను ఫాలో అవ్వండి!",
-      "cta": "X లో @arorabuilds ను ఫాలో అవ్వండి",
-      "later": "తర్వాత చూద్దాం",
-      "dismiss": "మళ్లీ చూపించవద్దు"
     }
   },
   "footer": {
-    "attribution": "Vishal Arora ద్వారా వైబ్ కోడ్ చేయబడింది",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ లోకల్ టూల్స్ · 100% ఆఫ్‌లైన్ & ప్రైవేట్ · 3.0000000+ వినియోగదారులు"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "webcam-recorder": {
       "name": "వెబ్‌క్యామ్ వీడియో రికార్డర్",
       "shortDesc": "మిర్రర్ ప్రివ్యూ మరియు WebM డౌన్‌లోడ్‌తో నేరుగా మీ బ్రౌజర్‌లో మీ వెబ్‌క్యామ్ నుండి వీడియో మరియు మైక్రోఫోన్ ఆడియోను రికార్డ్ చేయండి."
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

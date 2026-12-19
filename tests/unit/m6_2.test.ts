@@ -149,7 +149,7 @@ function buildTestPngWithMetadata(): Uint8Array {
   const sig = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
   const ihdr = makePngChunk('IHDR', new Uint8Array(13));
   const exif = makePngChunk('eXIf', new Uint8Array([0x49, 0x49, 0x2a, 0x00]));
-  const text = makePngChunk('tEXt', new TextEncoder().encode('Author\0Vishal'));
+  const text = makePngChunk('tEXt', new TextEncoder().encode('Author\0Alex'));
   const ztxt = makePngChunk('zTXt', new Uint8Array([0x41, 0x00, 0x00, 0x78]));
   const itxt = makePngChunk('iTXt', new TextEncoder().encode('Comment\0\0\0\0hello'));
   const idat = makePngChunk('IDAT', new Uint8Array([0x08, 0xd7, 0x63, 0x00, 0x00]));

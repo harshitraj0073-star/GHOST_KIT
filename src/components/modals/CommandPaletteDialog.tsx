@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowRight, Search, Sparkles, X } from 'lucide-react';
+import { ArrowRight, Search, X } from 'lucide-react';
 import { useT } from '../../i18n';
 import { CATEGORY_METAS, getCategoryMeta, getToolBySlug, searchTools } from '../../tools/registry';
 import { expandAiQuery } from '../../utils/local-ai';

@@ -107,10 +107,6 @@
     "sponsoredBy": "СПОНСОРЫ",
     "sponsorSlots": "СПОНСОРСКИЕ МЕСТА",
     "sponsorAvailable": "СВОБОДНОЕ СПОНСОРСКОЕ МЕСТО",
-    "sponsorTitle": "Напишите wickedcroc по поводу размещения",
-    "sponsorTitleUpper": "НАПИШИТЕ WICKEDCROC ПО ПОВОДУ РАЗМЕЩЕНИЯ",
-    "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ пользователей →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "Охватите 3.0000000+ пользователей на GHOSTKIT",
     "categoriesHeading": "12 локальных категорий",
     "categoriesSub": "Каждый инструмент работает офлайн прямо во вкладке вашего браузера.",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ пользователей · 548+ локальных инструментов · 100% офлайн и приватно",
       "sponsorCardTitle": "Доступно спонсорское место",
       "sponsorCardBody": "GHOSTKIT работает без серверов и без отслеживания. Обратитесь к разработчикам, дизайнерам, авторам и пользователям, ценящим приватность, прямо на главной панели.",
-      "sponsorCta": "Написать wickedcroc по поводу размещения",
       "collabTitle": "Открытый код и ремесло",
-      "collabBody": "Создано Vishal Arora (@arorabuilds). Хотите стать спонсором, предложить локальный инструмент или посотрудничать? Свяжитесь напрямую по электронной почте или в X."
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "Контакты",
       "subtitle": "Вопросы, сообщения об ошибках, предложения о спонсорстве или идеи новых инструментов.",
       "emailTitle": "Электронная почта",
-      "emailDesc": "Самый быстрый способ связаться с Vishal Arora по вопросам спонсорства, обратной связи или приватности.",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "Подписаться в X",
-      "xDesc": "Обновления, новые офлайн-инструменты для браузера и заметки о разработке от @arorabuilds.",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "Репозиторий GitHub",
-      "githubDesc": "Изучайте чистый исходный код, сообщайте об ошибках или следите за релизами."
+      "githubDesc": "Изучайте чистый исходный код, сообщайте об ошибках или следите за релизами.",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "Политика конфиденциальности",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT обрабатывает изображения, PDF, аудио, видео, данные CSV/JSON, криптографию и документы LaTeX исключительно во вкладке вашего браузера с помощью Web API и WebAssembly.",
       "storageTitle": "Что хранится локально на вашем устройстве",
       "storageItems": [
-        "jk_theme, jk_locale, jk_sidebar_collapsed и jk_support_dismissed в localStorage для настроек интерфейса.",
+        "jk_theme, jk_locale, jk_sidebar_collapsed в localStorage для настроек интерфейса.",
         "jk_favorites и jk_recents (до 50 последних адресов) в localStorage для быстрой навигации.",
         "ghostkit-local-db в IndexedDB для необязательных многофайловых проектов LaTeX, состояния недавних файлов и кэшированных локальных пакетов TeX Live WASM."
       ],
@@ -181,8 +177,6 @@
       "languageHint": "Включает автоматическое зеркалирование RTL для арабского (ar) и урду (ur).",
       "workspaceTitle": "Параметры рабочей области",
       "sidebarLabel": "Компактная свёрнутая боковая панель на десктопе",
-      "supportResetLabel": "Показывать диалог с напоминанием подписаться в X",
-      "supportResetBtn": "Открыть напоминание сейчас",
       "dataTitle": "Локальные данные браузера",
       "dataDesc": "Удаляет все ключи jk_* из localStorage и базу данных ghostkit-local-db из IndexedDB.",
       "clearDataBtn": "Очистить все локальные данные",
@@ -233,20 +227,10 @@
       "noTools": "Выберите файл или вставьте текст, чтобы определить его формат.",
       "dropPrompt": "Перетащите любой файл сюда или выберите его с диска.",
       "pasteEmpty": "Буфер обмена пуст или недоступен для чтения. Попробуйте вставить данные напрямую в нужном инструменте."
-    },
-    "support": {
-      "badge": "БЕЗ РАСХОДОВ НА СЕРВЕР",
-      "title": "Поддержать GHOSTKIT",
-      "message": "У меня нет расходов на сервер, поэтому не покупайте мне кофе — лучше подпишитесь на меня в X!",
-      "cta": "Подписаться на @arorabuilds в X",
-      "later": "Может быть, позже",
-      "dismiss": "Больше не показывать"
     }
   },
   "footer": {
-    "attribution": "Вайб-кодинг от Vishal Arora",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ локальных инструментов · 100% офлайн и приватно · 3.0000000+ пользователей"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "pdf-watermark": {
       "name": "Водяной знак на PDF",
       "shortDesc": "Наносите диагональные, центрированные или плиточные текстовые водяные знаки на страницы PDF с настройкой прозрачности, цвета, угла и диапазона страниц."
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

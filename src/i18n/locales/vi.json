@@ -107,10 +107,6 @@
     "sponsoredBy": "ĐƯỢC TÀI TRỢ BỞI",
     "sponsorSlots": "VỊ TRÍ TÀI TRỢ",
     "sponsorAvailable": "CÒN TRỐNG VỊ TRÍ TÀI TRỢ",
-    "sponsorTitle": "Gửi email cho wickedcroc để đặt vị trí",
-    "sponsorTitleUpper": "GỬI EMAIL CHO WICKEDCROC ĐỂ ĐẶT VỊ TRÍ",
-    "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ người dùng →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "Tiếp cận 3.0000000+ người dùng trên GHOSTKIT",
     "categoriesHeading": "Khám phá 12 danh mục cục bộ",
     "categoriesSub": "Mọi công cụ đều chạy ngoại tuyến ngay trong tab trình duyệt của bạn.",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ người dùng · 548+ Công cụ cục bộ · 100% Ngoại tuyến & Riêng tư",
       "sponsorCardTitle": "Còn trống vị trí tài trợ",
       "sponsorCardBody": "GHOSTKIT vận hành không máy chủ phụ trợ và không theo dõi. Tiếp cận trực tiếp các lập trình viên, nhà thiết kế, người viết lách và người dùng đề cao quyền riêng tư ngay trên bảng điều khiển.",
-      "sponsorCta": "Gửi email cho wickedcroc để đặt vị trí",
       "collabTitle": "Mã nguồn mở & Chế tác",
-      "collabBody": "Được xây dựng bởi Vishal Arora (@arorabuilds). Bạn muốn tài trợ vị trí, đề xuất tích hợp công cụ ưu tiên cục bộ hoặc hợp tác? Hãy liên hệ trực tiếp qua email hoặc trên X."
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "Liên hệ",
       "subtitle": "Câu hỏi, báo lỗi, yêu cầu tài trợ hoặc đề xuất công cụ mới.",
       "emailTitle": "Email trực tiếp",
-      "emailDesc": "Cách nhanh nhất để liên hệ với Vishal Arora về tài trợ, góp ý hoặc vấn đề quyền riêng tư.",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "Theo dõi trên X",
-      "xDesc": "Cập nhật mới, công cụ trình duyệt ngoại tuyến mới và nhật ký phát triển công khai từ @arorabuilds.",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "Kho lưu trữ GitHub",
-      "githubDesc": "Kiểm tra mã nguồn sạch, gửi báo cáo lỗi hoặc theo dõi các bản phát hành."
+      "githubDesc": "Kiểm tra mã nguồn sạch, gửi báo cáo lỗi hoặc theo dõi các bản phát hành.",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "Chính sách quyền riêng tư",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT xử lý hình ảnh, PDF, âm thanh, video, dữ liệu CSV/JSON, mật mã học và tài liệu LaTeX hoàn toàn bên trong tab trình duyệt của bạn bằng Web API và WebAssembly.",
       "storageTitle": "Những gì được lưu trữ cục bộ trên thiết bị của bạn",
       "storageItems": [
-        "jk_theme, jk_locale, jk_sidebar_collapsed và jk_support_dismissed trong localStorage cho tùy chọn giao diện.",
+        "jk_theme, jk_locale, jk_sidebar_collapsed trong localStorage cho tùy chọn giao diện.",
         "jk_favorites và jk_recents (tối đa 50 slug gần đây) trong localStorage để điều hướng nhanh.",
         "ghostkit-local-db trong IndexedDB cho các dự án LaTeX nhiều tệp tùy chọn, trạng thái tệp gần đây và các gói TeX Live WASM cục bộ đã lưu đệm."
       ],
@@ -181,8 +177,6 @@
       "languageHint": "Bao gồm tự động đảo chiều RTL cho tiếng Ả Rập (ar) và tiếng Urdu (ur).",
       "workspaceTitle": "Tùy chọn không gian làm việc",
       "sidebarLabel": "Thu gọn thanh bên nhỏ gọn trên máy tính",
-      "supportResetLabel": "Hiển thị hộp thoại nhắc theo dõi X",
-      "supportResetBtn": "Mở lời nhắc ngay",
       "dataTitle": "Dữ liệu trình duyệt cục bộ",
       "dataDesc": "Xóa toàn bộ các khóa jk_* trong localStorage và xóa cơ sở dữ liệu IndexedDB ghostkit-local-db.",
       "clearDataBtn": "Xóa toàn bộ dữ liệu cục bộ",
@@ -233,20 +227,10 @@
       "noTools": "Chọn một tệp hoặc dán văn bản để nhận diện định dạng.",
       "dropPrompt": "Thả bất kỳ tệp nào vào đây hoặc chọn từ thiết bị.",
       "pasteEmpty": "Bảng nhớ tạm trống hoặc không thể đọc. Hãy thử dán trực tiếp vào trong công cụ đích."
-    },
-    "support": {
-      "badge": "KHÔNG PHÍ MÁY CHỦ",
-      "title": "Ủng hộ GHOSTKIT",
-      "message": "Tôi không tốn chi phí máy chủ nên đừng mua cà phê cho tôi — hãy theo dõi tôi trên X nhé!",
-      "cta": "Theo dõi @arorabuilds trên X",
-      "later": "Để sau",
-      "dismiss": "Không hiển thị lại"
     }
   },
   "footer": {
-    "attribution": "Vibe Code bởi Vishal Arora",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ Công cụ cục bộ · 100% Ngoại tuyến & Riêng tư · 3.0000000+ người dùng"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "pdf-watermark": {
       "name": "Đóng dấu bản quyền PDF (Watermark)",
       "shortDesc": "Đóng dấu chữ mờ chéo, căn giữa hoặc lặp lưới lên các trang PDF với độ mờ, màu sắc, góc xoay và phạm vi trang tùy chỉnh."
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

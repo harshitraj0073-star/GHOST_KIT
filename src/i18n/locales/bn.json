@@ -107,10 +107,6 @@
     "sponsoredBy": "স্পনসর করেছে",
     "sponsorSlots": "স্পনসর স্লট",
     "sponsorAvailable": "স্পনসর স্লট খালি আছে",
-    "sponsorTitle": "স্লটের জন্য wickedcroc-কে ইমেল করুন",
-    "sponsorTitleUpper": "স্লটের জন্য WICKEDCROC-কে ইমেল করুন",
-    "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ ব্যবহারকারী →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "GHOSTKIT-এ 3.0000000+ ব্যবহারকারীর কাছে পৌঁছান",
     "categoriesHeading": "১২টি লোকাল বিভাগ দেখুন",
     "categoriesSub": "প্রতিটি টুল আপনার ব্রাউজার ট্যাবের ভেতরেই অফলাইনে চলে।",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ ব্যবহারকারী · 548+ লোকাল টুল · ১০০% অফলাইন ও ব্যক্তিগত",
       "sponsorCardTitle": "স্পনসর স্লট খালি আছে",
       "sponsorCardBody": "GHOSTKIT কোনো ব্যাকএন্ড সার্ভার এবং কোনো ট্র্যাকিং ছাড়াই চলে। ড্যাশবোর্ডে সরাসরি ডেভেলপার, ডিজাইনার, লেখক এবং গোপনীয়তা-সচেতন ব্যবহারকারীদের কাছে পৌঁছান।",
-      "sponsorCta": "স্লটের জন্য wickedcroc-কে ইমেল করুন",
       "collabTitle": "ওপেন সোর্স ও নৈপুণ্য",
-      "collabBody": "নির্মাতা Vishal Arora (@arorabuilds)। কোনো স্লট স্পনসর করতে, লোকাল-ফার্স্ট টুল ইন্টিগ্রেশনের প্রস্তাব দিতে বা সহযোগিতা করতে চান? সরাসরি ইমেল বা X-এ যোগাযোগ করুন।"
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "যোগাযোগ",
       "subtitle": "প্রশ্ন, বাগ রিপোর্ট, স্পনসরশিপ অনুসন্ধান বা নতুন টুলের পরামর্শ।",
       "emailTitle": "সরাসরি ইমেল",
-      "emailDesc": "স্পনসরশিপ, মতামত বা গোপনীয়তা সংক্রান্ত প্রশ্নের জন্য Vishal Arora-র সাথে যোগাযোগের দ্রুততম উপায়।",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "X-এ ফলো করুন",
-      "xDesc": "@arorabuilds-এর পক্ষ থেকে আপডেট, নতুন অফলাইন ব্রাউজার টুল এবং প্রকাশ্য নির্মাণ নোট।",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "GitHub রিপোজিটরি",
-      "githubDesc": "ক্লিন-রুম সোর্স কোড দেখুন, সমস্যা রিপোর্ট করুন অথবা রিলিজ অনুসরণ করুন।"
+      "githubDesc": "ক্লিন-রুম সোর্স কোড দেখুন, সমস্যা রিপোর্ট করুন অথবা রিলিজ অনুসরণ করুন।",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "গোপনীয়তা নীতি",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT Web API এবং WebAssembly ব্যবহার করে শুধুমাত্র আপনার ব্রাউজার ট্যাবের ভেতরেই ছবি, PDF, অডিও, ভিডিও, CSV/JSON ডেটা, ক্রিপ্টোগ্রাফি এবং LaTeX ডকুমেন্ট প্রসেস করে।",
       "storageTitle": "আপনার ডিভাইসে স্থানীয়ভাবে যা সংরক্ষিত থাকে",
       "storageItems": [
-        "UI পছন্দের জন্য localStorage-এ jk_theme, jk_locale, jk_sidebar_collapsed এবং jk_support_dismissed।",
+        "UI পছন্দের জন্য localStorage-এ jk_theme, jk_locale, jk_sidebar_collapsed।",
         "দ্রুত নেভিগেশনের জন্য localStorage-এ jk_favorites এবং jk_recents (সর্বোচ্চ ৫০টি সাম্প্রতিক স্লাগ)।",
         "ঐচ্ছিক মাল্টি-ফাইল LaTeX প্রজেক্ট, সাম্প্রতিক ফাইলের অবস্থা এবং ক্যাশ করা লোকাল TeX Live WASM বান্ডেলের জন্য IndexedDB-তে ghostkit-local-db।"
       ],
@@ -181,8 +177,6 @@
       "languageHint": "আরবি (ar) এবং উর্দু (ur)-এর জন্য স্বয়ংক্রিয় RTL মিররিং অন্তর্ভুক্ত রয়েছে।",
       "workspaceTitle": "ওয়ার্কস্পেস পছন্দসমূহ",
       "sidebarLabel": "ডেস্কটপে সংকুচিত কমপ্যাক্ট সাইডবার ব্যবহার করুন",
-      "supportResetLabel": "X ফলো অনুস্মারক ডায়ালগ দেখান",
-      "supportResetBtn": "এখনই অনুস্মারক খুলুন",
       "dataTitle": "লোকাল ব্রাউজার ডেটা",
       "dataDesc": "সমস্ত jk_* localStorage কী মুছে ফেলে এবং ghostkit-local-db IndexedDB ডেটাবেস অপসারণ করে।",
       "clearDataBtn": "সমস্ত লোকাল ডেটা মুছুন",
@@ -233,20 +227,10 @@
       "noTools": "ফরম্যাট শনাক্ত করতে একটি ফাইল নির্বাচন করুন বা টেক্সট পেস্ট করুন।",
       "dropPrompt": "যেকোনো ফাইল এখানে ছাড়ুন বা ডিস্ক থেকে বেছে নিন।",
       "pasteEmpty": "ক্লিপবোর্ড খালি ছিল অথবা পড়া যায়নি। সরাসরি কাঙ্ক্ষিত টুলের ভেতরে পেস্ট করার চেষ্টা করুন।"
-    },
-    "support": {
-      "badge": "কোনো সার্ভার খরচ নেই",
-      "title": "GHOSTKIT-কে সমর্থন করুন",
-      "message": "আমার কোনো সার্ভার খরচ নেই, তাই আমাকে কফি খাওয়ানোর দরকার নেই — বরং X-এ আমাকে ফলো করুন!",
-      "cta": "X-এ @arorabuilds ফলো করুন",
-      "later": "পরে করব",
-      "dismiss": "আর দেখাবেন না"
     }
   },
   "footer": {
-    "attribution": "ভাইব কোডেড: Vishal Arora",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ লোকাল টুল · ১০০% অফলাইন ও ব্যক্তিগত · 3.0000000+ ব্যবহারকারী"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "pdf-watermark": {
       "name": "PDF ওয়াটারমার্ক",
       "shortDesc": "কাস্টম স্বচ্ছতা, রঙ, ঘূর্ণন এবং পৃষ্ঠার পরিসরসহ PDF পৃষ্ঠায় কোণাকুণি, কেন্দ্রীভূত বা টাইল করা টেক্সট ওয়াটারমার্ক বসান।"
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

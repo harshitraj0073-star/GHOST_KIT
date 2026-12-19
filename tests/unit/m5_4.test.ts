@@ -167,12 +167,12 @@ describe('M5.4 QR & Barcode engine', () => {
     expect(wifi).toBe('WIFI:T:WPA;S:Office\\;Net;P:p@ss\\:word;H:true;;');
 
     const vcard = buildVcardPayload({
-      firstName: 'Vishal',
-      lastName: 'Arora',
-      email: 'wickedcroc@gmail.com'
+      firstName: 'Alex',
+      lastName: 'Rivera',
+      email: 'alex@example.com'
     });
     expect(vcard).toContain('BEGIN:VCARD');
-    expect(vcard).toContain('FN:Vishal Arora');
+    expect(vcard).toContain('FN:Alex Rivera');
 
     const qr = await generateQrOutputs(wifi, { errorCorrectionLevel: 'M' });
     expect(qr.svg).toContain('<svg');

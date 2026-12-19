@@ -14,7 +14,6 @@ import {
 import { getHapticsEnabled, hapticTick, setHapticsEnabled } from '../../lib/haptics';
 import {
   clearAllLocalData,
-  resetSupportDismissed,
   setSidebarCollapsed,
   setTheme,
   usePreferences
@@ -22,12 +21,10 @@ import {
 
 export interface SettingsPageProps {
   onChangeLocale: (locale: LocaleCode) => void;
-  onOpenSupportDialog: () => void;
 }
 
 export function SettingsPage({
-  onChangeLocale,
-  onOpenSupportDialog
+  onChangeLocale
 }: SettingsPageProps) {
   const { t } = useT();
   const { theme, locale, sidebarCollapsed } = usePreferences();
@@ -256,20 +253,6 @@ export function SettingsPage({
           />
         </label>
 
-        <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
-          <span className="text-sm font-semibold">{t('pages.settings.supportResetLabel')}</span>
-          <button
-            type="button"
-            onClick={() => {
-              resetSupportDismissed();
-              onOpenSupportDialog();
-            }}
-            className="px-3.5 py-2 text-xs font-extrabold bg-[var(--accent-yellow)] text-[#111111] jk-tactile-sm cursor-pointer"
-            style={{ border: '2px solid #111111', borderRadius: 'var(--radius-sm)' }}
-          >
-            {t('pages.settings.supportResetBtn')}
-          </button>
-        </div>
       </section>
 
       {/* Data Wipe */}

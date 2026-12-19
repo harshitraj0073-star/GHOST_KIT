@@ -1,0 +1,14 @@
+{
+  "photo-studio": {
+    "name": "Photo Studio",
+    "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+  },
+  "prompting-studio": {
+    "name": "Prompting Studio",
+    "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+  },
+  "youtube-downloader": {
+    "name": "YouTube Downloader",
+    "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
+  }
+}

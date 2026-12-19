@@ -70,7 +70,7 @@ export function SocialCanvasWorkspace({
   const [ogUrl, setOgUrl] = useState('https://ghostkit.github.io/');
   const [ogImageUrl, setOgImageUrl] = useState('https://ghostkit.github.io/og.png');
   const [ogSiteName, setOgSiteName] = useState('GHOSTKIT Site');
-  const [ogTwitter, setOgTwitter] = useState('@arorabuilds');
+  const [ogTwitter, setOgTwitter] = useState('@ghostkit');
   const [copiedOg, setCopiedOg] = useState(false);
 
   const isAvatar = toolKind === 'profile-picture-maker';

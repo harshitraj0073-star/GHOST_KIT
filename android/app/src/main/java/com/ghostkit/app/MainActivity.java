@@ -22,7 +22,9 @@ import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import com.getcapacitor.BridgeActivity;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -75,7 +77,37 @@ public class MainActivity extends BridgeActivity {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
                 settings.setOffscreenPreRaster(true);
             }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                settings.setAlgorithmicDarkeningAllowed(false);
+            } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                @SuppressWarnings("deprecation")
+                int forceDarkOff = WebSettings.FORCE_DARK_OFF;
+                settings.setForceDark(forceDarkOff);
+            }
             webView.addJavascriptInterface(new GhostkitBridge(), "GhostkitAndroid");
+        }
+    }
+
+    private void applyNativeTheme(boolean isLight) {
+        int bgColor = Color.parseColor(isLight ? "#EEF2F7" : "#06070D");
+        View rootView = findViewById(android.R.id.content);
+        if (rootView != null) {
+            rootView.setBackgroundColor(bgColor);
+        }
+        if (this.bridge != null && this.bridge.getWebView() != null) {
+            this.bridge.getWebView().setBackgroundColor(bgColor);
+        }
+        if (getWindow() != null) {
+            getWindow().setStatusBarColor(bgColor);
+            getWindow().setNavigationBarColor(bgColor);
+            WindowInsetsControllerCompat controller = WindowCompat.getInsetsController(
+                getWindow(),
+                getWindow().getDecorView()
+            );
+            if (controller != null) {
+                controller.setAppearanceLightStatusBars(isLight);
+                controller.setAppearanceLightNavigationBars(isLight);
+            }
         }
     }
 
@@ -106,6 +138,12 @@ public class MainActivity extends BridgeActivity {
             } catch (Exception ignored) {
                 return false;
             }
+        }
+
+        @JavascriptInterface
+        public void setTheme(String theme) {
+            final boolean isLight = "light".equalsIgnoreCase(theme);
+            runOnUiThread(() -> applyNativeTheme(isLight));
         }
 
         @JavascriptInterface

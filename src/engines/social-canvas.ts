@@ -90,7 +90,7 @@ export const SOCIAL_CANVAS_PRESETS: readonly SocialCanvasPreset[] = [
     aspectLabel: '4:1',
     defaultHeadline: 'Building Privacy-First Developer Tools',
     defaultSubhead: 'Open source · Local-first · Zero server uploads',
-    defaultBadge: '@ARORABUILDS',
+    defaultBadge: 'GHOSTKIT',
     safeZones: [
       { label: 'Text Safe Area (Right of Avatar)', x: 460, y: 40, width: 1060, height: 316, color: '#6ee7b7' },
       { label: 'Avatar Overlap Zone', x: 48, y: 180, width: 280, height: 216, color: '#ff6b5e', shape: 'circle' }
@@ -150,7 +150,7 @@ export const SOCIAL_CANVAS_PRESETS: readonly SocialCanvasPreset[] = [
     height: 500,
     aspectLabel: '3:1',
     defaultHeadline: 'Crafting Fast Local-First Software',
-    defaultSubhead: 'Follow @arorabuilds for weekly browser tool releases',
+    defaultSubhead: '100% local, offline utility tools',
     defaultBadge: 'BUILDER',
     safeZones: [
       { label: 'Header Safe Area', x: 80, y: 60, width: 1340, height: 360, color: '#6ee7b7' },

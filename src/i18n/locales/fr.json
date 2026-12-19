@@ -107,10 +107,6 @@
     "sponsoredBy": "SPONSORISÉ PAR",
     "sponsorSlots": "EMPLACEMENTS SPONSORS",
     "sponsorAvailable": "EMPLACEMENT SPONSOR DISPONIBLE",
-    "sponsorTitle": "Écrivez à wickedcroc pour un emplacement",
-    "sponsorTitleUpper": "ÉCRIVEZ À WICKEDCROC POUR UN EMPLACEMENT",
-    "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ utilisateurs →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "Touchez 3.0000000+ utilisateurs sur GHOSTKIT",
     "categoriesHeading": "Parcourir les 12 catégories locales",
     "categoriesSub": "Chaque outil fonctionne hors ligne dans votre onglet de navigateur.",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ utilisateurs · 548+ outils locaux · 100 % hors ligne et privé",
       "sponsorCardTitle": "Emplacement sponsor disponible",
       "sponsorCardBody": "GHOSTKIT fonctionne sans aucun serveur backend et sans aucun suivi. Touchez développeurs, designers, rédacteurs et utilisateurs soucieux de leur confidentialité directement sur le tableau de bord.",
-      "sponsorCta": "Écrivez à wickedcroc pour un emplacement",
       "collabTitle": "Open source & savoir-faire",
-      "collabBody": "Créé par Vishal Arora (@arorabuilds). Envie de sponsoriser un emplacement, de proposer l'intégration d'un outil local-first ou de collaborer ? Contactez-moi directement par e-mail ou sur X."
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "Contact",
       "subtitle": "Questions, signalements de bugs, demandes de sponsoring ou suggestions d'outils.",
       "emailTitle": "E-mail direct",
-      "emailDesc": "Le moyen le plus rapide de contacter Vishal Arora pour du sponsoring, des retours ou des questions sur la confidentialité.",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "Suivre sur X",
-      "xDesc": "Nouveautés, nouveaux outils hors ligne dans le navigateur et notes de création en public de @arorabuilds.",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "Dépôt GitHub",
-      "githubDesc": "Inspectez le code source clean-room, ouvrez des tickets ou suivez les versions."
+      "githubDesc": "Inspectez le code source clean-room, ouvrez des tickets ou suivez les versions.",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "Politique de confidentialité",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT traite images, PDF, audio, vidéo, données CSV/JSON, cryptographie et documents LaTeX exclusivement dans votre onglet de navigateur grâce aux API Web et à WebAssembly.",
       "storageTitle": "Ce qui est stocké localement sur votre appareil",
       "storageItems": [
-        "jk_theme, jk_locale, jk_sidebar_collapsed et jk_support_dismissed dans localStorage pour les préférences d'interface.",
+        "jk_theme, jk_locale, jk_sidebar_collapsed dans localStorage pour les préférences d'interface.",
         "jk_favorites et jk_recents (jusqu'à 50 identifiants récents) dans localStorage pour une navigation rapide.",
         "ghostkit-local-db dans IndexedDB pour les projets LaTeX multi-fichiers optionnels, l'état des fichiers récents et les paquets TeX Live WASM mis en cache localement."
       ],
@@ -181,8 +177,6 @@
       "languageHint": "Inclut la mise en miroir RTL automatique pour l'arabe (ar) et l'ourdou (ur).",
       "workspaceTitle": "Préférences de l'espace de travail",
       "sidebarLabel": "Barre latérale compacte réduite sur ordinateur",
-      "supportResetLabel": "Afficher la boîte de rappel pour suivre sur X",
-      "supportResetBtn": "Ouvrir le rappel maintenant",
       "dataTitle": "Données locales du navigateur",
       "dataDesc": "Supprime toutes les clés jk_* de localStorage et efface la base IndexedDB ghostkit-local-db.",
       "clearDataBtn": "Effacer toutes les données locales",
@@ -233,20 +227,10 @@
       "noTools": "Sélectionnez un fichier ou collez du texte pour détecter son format.",
       "dropPrompt": "Déposez n'importe quel fichier ici ou choisissez-en un sur le disque.",
       "pasteEmpty": "Le presse-papiers était vide ou illisible. Essayez de coller directement dans l'outil cible."
-    },
-    "support": {
-      "badge": "ZÉRO COÛT SERVEUR",
-      "title": "Soutenir GHOSTKIT",
-      "message": "Je n'ai aucun coût de serveur, alors ne m'offrez pas de café — suivez-moi plutôt sur X !",
-      "cta": "Suivre @arorabuilds sur X",
-      "later": "Plus tard",
-      "dismiss": "Ne plus afficher"
     }
   },
   "footer": {
-    "attribution": "Vibe Coded par Vishal Arora",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ outils locaux · 100 % hors ligne et privé · 3.0000000+ utilisateurs"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "pdf-watermark": {
       "name": "Filigrane PDF",
       "shortDesc": "Ajoutez un filigrane texte diagonal, centré ou en mosaïque sur vos pages PDF avec opacité, couleur, rotation et plage."
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

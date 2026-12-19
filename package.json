@@ -1,6 +1,6 @@
 {
   "name": "ghostkit",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -13,8 +13,9 @@
     "package:ext": "npm run build:ext && node scripts/build-ext-zip.mjs",
     "check:progress": "node scripts/check-progress.mjs",
     "check:i18n": "node scripts/generate-i18n-check.mjs",
+    "audit:i18n": "node scripts/i18n-audit.mjs",
     "verify:milestone": "node scripts/verify-milestone.mjs",
-    "test:unit": "vitest run",
+    "test:unit": "NODE_OPTIONS='--no-experimental-webstorage' vitest run",
     "test:e2e": "HTTP_PROXY= HTTPS_PROXY= http_proxy= https_proxy= NO_PROXY=127.0.0.1,localhost playwright test"
   },
   "dependencies": {
@@ -24,6 +25,12 @@
     "@fontsource-variable/jetbrains-mono": "latest",
     "@fontsource-variable/noto-sans": "latest",
     "@fontsource-variable/space-grotesk": "latest",
+    "@fontsource/noto-sans-bengali": "^5.3.1",
+    "@fontsource/noto-sans-devanagari": "^5.3.2",
+    "@fontsource/noto-sans-gujarati": "^5.3.1",
+    "@fontsource/noto-sans-gurmukhi": "^5.3.1",
+    "@fontsource/noto-sans-malayalam": "^5.3.1",
+    "@fontsource/noto-sans-oriya": "^5.3.1",
     "@pdfsmaller/pdf-encrypt-lite": "latest",
     "@siglum/engine": "latest",
     "dompurify": "latest",

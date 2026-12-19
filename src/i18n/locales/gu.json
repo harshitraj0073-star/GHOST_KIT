@@ -1,0 +1,2523 @@
+{
+  "meta": {
+    "homeTitle": "GHOSTKIT — 548+ Free Offline Browser Tools",
+    "homeDescription": "Images, PDFs, data, code, files, and LaTeX processed 100% locally in your browser. Zero uploads, zero tracking."
+  },
+  "nav": {
+    "brand": "GHOSTKIT",
+    "searchPlaceholder": "Search everything",
+    "home": "હોમ",
+    "recent": "તાજેતરનું",
+    "favorites": "મનપસંદ",
+    "career": "વિશે",
+    "contact": "માહિતી",
+    "privacy": "ગોપનીયતા",
+    "settings": "સેટિંગ્સ",
+    "toolsHeading": "TOOLS",
+    "followOnX": "Follow me on X",
+    "collapseSidebar": "Collapse sidebar",
+    "expandSidebar": "Expand sidebar",
+    "allCount": "ALL {count} →",
+    "openCategory": "Open {name} →"
+  },
+  "topBar": {
+    "dashboard": "DASHBOARD",
+    "searchHint": "શોધો",
+    "openFileHint": "ફાઇલ ખોલો",
+    "pasteHint": "પેસ્ટ કરો",
+    "localPill": "૧૦૦% લોકલ",
+    "toggleTheme": "થીમ બદલો",
+    "settingsLabel": "સેટિંગ્સ",
+    "languageLabel": "ભાષા",
+    "openMenu": "મેનુ ખોલો"
+  },
+  "categories": {
+    "images": {
+      "name": "છબીઓ",
+      "description": "માપ બદલો, કન્વર્ટ, કોમ્પ્રેસ અને એડિટ કરો"
+    },
+    "pdf": {
+      "name": "PDF",
+      "description": "મર્જ, સ્પ્લિટ, સહી અને કોમ્પ્રેસ કરો"
+    },
+    "data": {
+      "name": "ડેટા",
+      "description": "JSON, CSV, YAML, XML અને SQL સાધનો"
+    },
+    "developer": {
+      "name": "ડેવલપર",
+      "description": "ફોર્મેટર, એન્કોડર, Regex અને જનરેટર"
+    },
+    "text": {
+      "name": "ટેક્સ્ટ",
+      "description": "શબ્દ ગણતરી, તફાવત અને સ્વચ્છતા"
+    },
+    "design": {
+      "name": "ડિઝાઇન",
+      "description": "રંગ, CSS, SVG અને લેઆઉટ સાધનો"
+    },
+    "files": {
+      "name": "ફાઇલો",
+      "description": "ZIP, નિરીક્ષણ અને ફાઇલ કન્વર્ઝન"
+    },
+    "utilities": {
+      "name": "ઉપયોગી સાધનો",
+      "description": "QR કોડ, કેલ્ક્યુલેટર અને રોજિંદા સાધનો"
+    },
+    "media": {
+      "name": "મીડિયા",
+      "description": "ઓડિયો, વિડિયો અને GIF પ્રોસેસિંગ"
+    },
+    "business": {
+      "name": "વ્યવસાય",
+      "description": "ઇન્વોઇસ, ROI અને નાણાકીય કેલ્ક્યુલેટર"
+    },
+    "security": {
+      "name": "સુરક્ષા",
+      "description": "હેશ, એન્ક્રિપ્શન અને પાસવર્ડ"
+    },
+    "social": {
+      "name": "સોશિયલ",
+      "description": "પોસ્ટ પૂર્વાવલોકન, OG ટૅગ્સ અને કાઉન્ટર"
+    }
+  },
+  "home": {
+    "eyebrow": "GHOSTKIT · RUNS IN YOUR BROWSER",
+    "usersBadge": "3.0000000+ USERS",
+    "headlinePart1": "EVERYTHING YOU NEED.",
+    "headlinePart2": "RIGHT IN YOUR",
+    "headlineHighlight": "BROWSER.",
+    "subcopyPrefix": "Images. PDFs. Data. Code. Files.",
+    "subcopyBold": "All processed directly inside your browser,",
+    "subcopySuffix": "your files never leave this device.",
+    "ctaFollowX": "No server costs — Follow me on X",
+    "ctaContact": "Contact",
+    "dropBadge": "UNIVERSAL DROP",
+    "dropTitle": "DROP ANYTHING",
+    "dropSubtitle": "We'll figure out what it is.",
+    "chooseFile": "Choose file",
+    "pasteBtn": "Paste",
+    "nothingLeaves": "NOTHING LEAVES THIS DEVICE",
+    "statToolsLabel": "TOOLS",
+    "statToolsValue": "548+",
+    "statCategoriesLabel": "CATEGORIES",
+    "statCategoriesValue": "12",
+    "statUploadsLabel": "UPLOADS",
+    "statUploadsValue": "0",
+    "sponsoredBy": "SPONSORED BY",
+    "sponsorSlots": "SPONSOR SLOTS",
+    "sponsorAvailable": "SPONSOR SPOT AVAILABLE",
+    "sponsorReach": "Reach 3.0000000+ users on GHOSTKIT",
+    "categoriesHeading": "Browse 12 Local Categories",
+    "categoriesSub": "Every tool runs offline inside your browser tab.",
+    "popularHeading": "Featured Local Tools"
+  },
+  "pages": {
+    "category": {
+      "filterPlaceholder": "Filter tools in {category}...",
+      "toolsCount": "{count} tools",
+      "emptyFilter": "No tools matched \"{query}\".",
+      "emptyBatch": "Tools in this category load lazily as category packs are registered."
+    },
+    "recent": {
+      "title": "Recent Tools",
+      "subtitle": "Your last 50 locally opened tools, stored only in this browser.",
+      "clearBtn": "Clear recent history",
+      "emptyTitle": "No recent tools yet",
+      "emptyDesc": "Open any tool from the sidebar, category grid, or ⌘K search to see it here."
+    },
+    "favorites": {
+      "title": "Favorite Tools",
+      "subtitle": "Star any tool to pin it here for instant one-click access.",
+      "clearBtn": "Clear favorites",
+      "emptyTitle": "No favorites yet",
+      "emptyDesc": "Click the star icon on any tool header or card to save it locally."
+    },
+    "career": {
+      "title": "Career & Sponsors",
+      "subtitle": "Sponsor GHOSTKIT or collaborate on zero-server browser software.",
+      "reachBadge": "3.0000000+ users · 548+ Local Tools · 100% Offline & Private",
+      "sponsorCardTitle": "Sponsor Spot Available",
+      "sponsorCardBody": "GHOSTKIT runs with zero backend servers and zero tracking. Reach developers, designers, writers, and privacy-focused users directly on the dashboard.",
+      "collabTitle": "Open Source & Craft",
+      "collabBody": "100% local, offline utility suite."
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Questions, bug reports, sponsorship inquiries, or tool suggestions.",
+      "emailTitle": "Direct Email",
+      "emailDesc": "100% offline — no external support server.",
+      "xTitle": "Follow on X",
+      "xDesc": "Open-source on GitHub.",
+      "githubTitle": "GitHub Repository",
+      "githubDesc": "Inspect the clean-room source code, file issues, or follow releases.",
+      "collabBody": "100% local, offline utility suite."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "100% client-side execution. Zero uploads, zero analytics, zero tracking.",
+      "promiseTitle": "Your files never leave this device",
+      "promiseBody": "GHOSTKIT processes images, PDFs, audio, video, CSV/JSON data, cryptography, and LaTeX documents exclusively inside your browser tab using Web APIs and WebAssembly.",
+      "storageTitle": "What is stored locally on your device",
+      "storageItems": [
+        "jk_theme, jk_locale, jk_sidebar_collapsed in localStorage for UI preferences.",
+        "jk_favorites and jk_recents (up to 50 recent slugs) in localStorage for quick navigation.",
+        "ghostkit-local-db in IndexedDB for optional multi-file LaTeX projects, recent file state, and cached local TeX Live WASM bundles."
+      ],
+      "manageBtn": "Manage or clear local data in Settings"
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Customize theme, language, layout, and local browser storage.",
+      "appearanceTitle": "Appearance",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "System",
+      "languageTitle": "Language (22 Locales)",
+      "languageHint": "Includes automatic RTL mirroring for Arabic (ar) and Urdu (ur).",
+      "workspaceTitle": "Workspace Preferences",
+      "sidebarLabel": "Compact collapsed sidebar on desktop",
+      "dataTitle": "Local Browser Data",
+      "dataDesc": "Wipes all jk_* localStorage keys and deletes the ghostkit-local-db IndexedDB database.",
+      "clearDataBtn": "Clear All Local Data",
+      "clearedNotice": "All local preferences, favorites, recents, and IndexedDB data have been cleared."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "desc": "The requested route is not registered in this workspace.",
+      "backHome": "Back to Dashboard",
+      "openSearch": "Search tools (⌘K)"
+    }
+  },
+  "toolShell": {
+    "relatedBtn": "RELATED",
+    "relatedHeading": "Related Tools",
+    "howToUseHeading": "How to use",
+    "step1Title": "1. Add your input",
+    "step1Desc": "Paste text, drop a file, or pick from your device — everything stays inside this browser tab.",
+    "step2Title": "2. Adjust options locally",
+    "step2Desc": "Configure formatting, conversion, or inspection settings with instant client-side processing.",
+    "step3Title": "3. Copy or export",
+    "step3Desc": "Copy results to your clipboard or download the generated file directly to disk.",
+    "statusFooter": "Runs in this browser · nothing uploaded",
+    "statusReady": "Ready · local execution",
+    "loadingTool": "Loading local tool module...",
+    "toolUnavailableTitle": "Tool module pending batch load",
+    "toolUnavailableDesc": "This tool route is reserved in the GHOSTKIT catalog and activates when its category batch is loaded.",
+    "favoriteAdd": "Add to favorites",
+    "favoriteRemove": "Remove from favorites"
+  },
+  "dialogs": {
+    "commandPalette": {
+      "title": "Search tools & pages",
+      "placeholder": "Search by tool name, slug, keyword, or extension (.pdf, .json, .png)...",
+      "empty": "No matching tools or pages found.",
+      "pagesGroup": "Pages & Categories",
+      "toolsGroup": "Tools",
+      "navHint": "↑↓ navigate · ↵ open · Esc close"
+    },
+    "universalFile": {
+      "title": "Universal File Router",
+      "subtitle": "Magic-byte inspection runs locally. Choose a tool to open your file immediately.",
+      "chooseAnother": "Choose another file",
+      "detectedLabel": "Detected format",
+      "sizeLabel": "Size",
+      "mimeLabel": "MIME",
+      "suggestedTools": "Matching local tools",
+      "noTools": "Select a file or paste text to detect its format.",
+      "dropPrompt": "Drop any file here or pick one from disk.",
+      "pasteEmpty": "Clipboard was empty or unreadable. Try pasting directly inside the target tool."
+    }
+  },
+  "footer": {
+    "attribution": "GHOSTKIT",
+    "tagline": "548+ Local Tools · 100% Offline & Private · 3.0000000+ users"
+  },
+  "tools": {
+    "audio-converter": {
+      "name": "ઓડિયો Format કન્વર્ટર",
+      "shortDesc": "Convert audio tracks between 16-bit, 24-bit, and 32-bit float WAV PCM or browser-supported WebM/Opus offline."
+    },
+    "audio-fade": {
+      "name": "ઓડિયો Fade In & Out",
+      "shortDesc": "Apply smooth linear, exponential, or S-curve fade-in and fade-out envelopes to any audio track."
+    },
+    "audio-inspector": {
+      "name": "ઓડિયો ફાઇલ ઇન્સ્પેક્ટર",
+      "shortDesc": "Inspect WAV, MP3, FLAC, OGG, and M4A container headers alongside peak, RMS, and LUFS loudness metrics."
+    },
+    "audio-joiner": {
+      "name": "ઓડિયો Joiner & મર્જર",
+      "shortDesc": "Concatenate multiple audio files into a seamless track with optional equal-power crossfade transitions."
+    },
+    "audio-pitch": {
+      "name": "ઓડિયો Pitch Shifter",
+      "shortDesc": "Shift audio pitch up or down in semitones using WSOLA overlap-add synthesis without changing duration."
+    },
+    "audio-spectrogram": {
+      "name": "ઓડિયો Spectrogram Visualizer",
+      "shortDesc": "Compute a Hann-windowed radix-2 FFT spectrogram and export high-resolution Viridis or Magma PNG charts."
+    },
+    "audio-speed": {
+      "name": "ઓડિયો Playback Speed Changer",
+      "shortDesc": "Speed up or slow down audio playback via cubic-interpolated resampling and export as WAV."
+    },
+    "audio-tempo": {
+      "name": "ઓડિયો Tempo Time-Stretcher",
+      "shortDesc": "Adjust audio tempo independently of pitch using waveform similarity overlap-add (WSOLA) time-stretching."
+    },
+    "audio-trimmer": {
+      "name": "ઓડિયો Trimmer & Cutter",
+      "shortDesc": "Trim audio tracks to exact start and end timestamps with an interactive waveform preview and WAV export."
+    },
+    "audio-volume": {
+      "name": "ઓડિયો Volume & Peak Limiter",
+      "shortDesc": "Boost or attenuate audio gain in decibels with an integrated peak limiter to prevent digital clipping."
+    },
+    "audio-waveform": {
+      "name": "ઓડિયો Waveform છબી જનરેટર",
+      "shortDesc": "Render customizable waveform bars or line art from any audio file and export crisp PNG graphics."
+    },
+    "binaural-beats": {
+      "name": "Binaural Beats Synthesizer (સ્થાનિક)",
+      "shortDesc": "Generate stereo binaural beat frequencies from configurable carrier and beat Hz values with WAV export."
+    },
+    "dtmf-generator": {
+      "name": "DTMF Tone Keypad જનરેટર",
+      "shortDesc": "Synthesize standard ITU-T dual-tone multi-frequency keypad sequences (0-9, *, #, A-D) as playable WAV audio."
+    },
+    "extract-audio": {
+      "name": "Extract ઓડિયો from વિડિયો",
+      "shortDesc": "Decode audio tracks directly from local video or media files via Web ઓડિયો API and export lossless WAV."
+    },
+    "frequency-sweep": {
+      "name": "Frequency Sweep & Chirp જનરેટર",
+      "shortDesc": "Synthesize linear or logarithmic frequency sweeps from 20 Hz to 20 kHz for speaker and acoustic testing."
+    },
+    "metronome": {
+      "name": "Online Metronome & Tap Tempo (સ્થાનિક)",
+      "shortDesc": "Keep steady time with customizable BPM, accented time signatures, tap-tempo detection, and Web ઓડિયો clicks."
+    },
+    "noise-generator": {
+      "name": "White, Pink & Brown Noise જનરેટર",
+      "shortDesc": "Synthesize deterministic white, pink, or brown noise for focus, masking, or acoustic calibration with WAV export."
+    },
+    "normalize-audio": {
+      "name": "ઓડિયો Loudness Normalizer",
+      "shortDesc": "Normalize audio levels by peak or RMS target dBFS locally in your browser without clipping."
+    },
+    "remove-silence": {
+      "name": "Silence Remover & Auto-Trimmer (સ્થાનિક)",
+      "shortDesc": "Automatically detect and trim quiet pauses below a decibel threshold and minimum duration."
+    },
+    "reverse-audio": {
+      "name": "Reverse ઓડિયો",
+      "shortDesc": "Reverse any audio sample buffer backward in time with instant playback preview and WAV download."
+    },
+    "stereo-to-mono": {
+      "name": "Stereo to Mono કન્વર્ટર",
+      "shortDesc": "Downmix stereo audio to mono using L+R sum, left-only, right-only, or L-R difference channels."
+    },
+    "tone-generator": {
+      "name": "Signal & Tone જનરેટર",
+      "shortDesc": "Generate pure sine, square, sawtooth, or triangle oscillator waveforms at exact frequencies with WAV export."
+    },
+    "voice-recorder": {
+      "name": "બ્રાઉઝર Voice Recorder",
+      "shortDesc": "Record microphone audio with a live waveform scope and export WAV or WebM recordings offline."
+    },
+    "gif-frames": {
+      "name": "GIF Frame Extractor (સ્થાનિક)",
+      "shortDesc": "Decode animated GIFs frame by frame into individual PNG images with timestamps, delays, and one-click ZIP download."
+    },
+    "gif-maker-media": {
+      "name": "GIF Maker Studio (સ્થાનિક)",
+      "shortDesc": "Assemble multiple images or frames into a looping animated GIF with custom frame rate, width, and palette colors."
+    },
+    "mute-video": {
+      "name": "Mute વિડિયો (Remove ઓડિયો)",
+      "shortDesc": "Strip the audio track from any video locally in your browser and export a silent WebM or MP4 file."
+    },
+    "screen-recorder": {
+      "name": "Screen Recorder (સ્થાનિક)",
+      "shortDesc": "Record your screen, window, or browser tab locally with optional microphone audio and instant WebM download."
+    },
+    "video-compress": {
+      "name": "વિડિયો કોમ્પ્રેસર",
+      "shortDesc": "Reduce video file size directly in your browser by adjusting target bitrate, resolution scale, and frame rate."
+    },
+    "video-converter": {
+      "name": "વિડિયો Format કન્વર્ટર",
+      "shortDesc": "Re-encode videos between browser-supported WebM (VP9/VP8) and MP4 containers locally with zero uploads."
+    },
+    "video-crop": {
+      "name": "વિડિયો Cropper",
+      "shortDesc": "Crop videos to custom pixel bounds or 16:9, 9:16, 1:1, and 4:3 aspect presets directly inside your browser."
+    },
+    "video-frames": {
+      "name": "વિડિયો Frame Extractor",
+      "shortDesc": "Capture high-resolution still frames across any video timestamp range as individual PNG/JPG files or a ZIP archive."
+    },
+    "video-inspector": {
+      "name": "વિડિયો Metadata & Box ઇન્સ્પેક્ટર",
+      "shortDesc": "Parse binary MP4/ISOBMFF boxes and WebM/EBML headers alongside resolution, duration, aspect ratio, and bitrate."
+    },
+    "video-resize": {
+      "name": "વિડિયો Resizer",
+      "shortDesc": "Scale videos to 1080p, 720p, 480p, 360p, or custom dimensions with aspect-ratio lock locally in your browser."
+    },
+    "video-rotate": {
+      "name": "વિડિયો Rotator & Flipper",
+      "shortDesc": "Rotate videos by 90°, 180°, or 270° and mirror horizontally or vertically with local canvas re-encoding."
+    },
+    "video-speed": {
+      "name": "વિડિયો Speed Changer",
+      "shortDesc": "Speed up or slow down video playback from 0.25x to 4x and export the retimed clip directly in your browser."
+    },
+    "video-thumbnails": {
+      "name": "વિડિયો Thumbnail & Contact Sheet",
+      "shortDesc": "Generate timestamped video thumbnail grids and downloadable contact sheets or ZIP bundles locally."
+    },
+    "video-to-gif": {
+      "name": "વિડિયો to GIF કન્વર્ટર",
+      "shortDesc": "Convert any video clip or trimmed range into an optimized animated GIF with custom FPS, width, and palette colors."
+    },
+    "video-trim": {
+      "name": "વિડિયો Trimmer",
+      "shortDesc": "Trim video clips to exact start and end timestamps locally in your browser and download the clipped video."
+    },
+    "webcam-photo": {
+      "name": "Webcam Photo Booth (સ્થાનિક)",
+      "shortDesc": "Snap photos from your webcam locally with mirror toggle, live visual filters, countdown timer, and PNG/JPG export."
+    },
+    "webcam-recorder": {
+      "name": "Webcam વિડિયો Recorder",
+      "shortDesc": "Record video and microphone audio from your webcam directly in your browser with mirror preview and WebM download."
+    },
+    "camel-case": {
+      "name": "camelCase કન્વર્ટર",
+      "shortDesc": "Convert phrases, snake_case, or PascalCase strings into clean camelCase identifiers."
+    },
+    "case-converter": {
+      "name": "Case કન્વર્ટર",
+      "shortDesc": "Switch any text between camelCase, snake_case, Title Case, UPPERCASE, and more in one workspace."
+    },
+    "constant-case": {
+      "name": "CONSTANT_CASE કન્વર્ટર",
+      "shortDesc": "Format variable names and phrases into uppercase CONSTANT_CASE tokens for configs and constants."
+    },
+    "dot-case": {
+      "name": "dot.case કન્વર્ટર",
+      "shortDesc": "Transform words and identifiers into lowercase dot.case keys for config paths and namespaces."
+    },
+    "kebab-case": {
+      "name": "kebab-case કન્વર્ટર",
+      "shortDesc": "Convert headings and variable names into lowercase hyphen-separated kebab-case strings."
+    },
+    "lowercase": {
+      "name": "Lowercase કન્વર્ટર",
+      "shortDesc": "Convert every character in your text or document to lowercase locally in one click."
+    },
+    "pascal-case": {
+      "name": "PascalCase કન્વર્ટર",
+      "shortDesc": "Turn words, kebab-case, or snake_case into PascalCase class and component names."
+    },
+    "path-case": {
+      "name": "path/case કન્વર્ટર",
+      "shortDesc": "Convert phrases and identifiers into lowercase forward-slash path/case segments."
+    },
+    "sentence-case": {
+      "name": "Sentence case કન્વર્ટર",
+      "shortDesc": "Capitalize the first letter of each sentence while keeping the remaining prose lowercase."
+    },
+    "slug-generator": {
+      "name": "URL Slug જનરેટર",
+      "shortDesc": "Generate clean, SEO-friendly URL slugs with diacritic folding, custom separators, and length limits."
+    },
+    "snake-case": {
+      "name": "snake_case કન્વર્ટર",
+      "shortDesc": "Split camelCase, spaces, or hyphens into clean lowercase snake_case identifiers."
+    },
+    "title-case": {
+      "name": "Title Case કન્વર્ટર",
+      "shortDesc": "Capitalize headings using editorial Title Case rules while keeping minor connecting words lowercase."
+    },
+    "uppercase": {
+      "name": "UPPERCASE કન્વર્ટર",
+      "shortDesc": "Transform all letters in your text or uploaded file into uppercase characters instantly."
+    },
+    "bold-text-generator": {
+      "name": "Bold ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Style copyable Unicode bold serif, bold sans, and bold italic text for bios and posts."
+    },
+    "bubble-text": {
+      "name": "Bubble ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Wrap letters and numbers into outlined ⓑⓤⓑⓑⓛⓔ or filled 🅑🅤🅑🅑🅛🅔 Unicode glyphs."
+    },
+    "cursive-text-generator": {
+      "name": "Cursive ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Convert plain text into flowing Unicode mathematical script and bold calligraphy letters."
+    },
+    "fancy-text-generator": {
+      "name": "Fancy ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Preview and copy 20 Unicode text styles including script, gothic fraktur, double-struck, and monospace."
+    },
+    "fancy-to-plain-text": {
+      "name": "Fancy to Plain ટેક્સ્ટ",
+      "shortDesc": "Normalize styled mathematical, enclosed, fullwidth, and combining-mark Unicode back into plain ASCII text."
+    },
+    "italic-text-generator": {
+      "name": "Italic ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Generate copy-paste Unicode italic serif and sans-serif text that works anywhere plain text is supported."
+    },
+    "small-caps-text": {
+      "name": "Small Caps ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Transform regular text into crisp Unicode ꜱᴍᴀʟʟ ᴄᴀᴘꜱ typography for headings and captions."
+    },
+    "strikethrough-text": {
+      "name": "Strikethrough ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Add Unicode combining strikethrough, slash, or tilde overlays across characters for plain-text fields."
+    },
+    "upside-down-text": {
+      "name": "Upside Down ટેક્સ્ટ જનરેટર",
+      "shortDesc": "Flip letters, numbers, and punctuation upside down with reversed or in-place character order."
+    },
+    "character-counter": {
+      "name": "Character કાઉન્ટર",
+      "shortDesc": "Count Unicode graphemes, characters without spaces, UTF-8 bytes, and character types in real time."
+    },
+    "duplicate-word-finder": {
+      "name": "Duplicate Word Finder (સ્થાનિક)",
+      "shortDesc": "Spot repeated words with occurrence counts, percentages, stop-word filtering, and CSV export."
+    },
+    "extract-emails": {
+      "name": "Extract Emails (સ્થાનિક)",
+      "shortDesc": "Pull all email addresses out of raw text with deduplication, sorting, and TXT or CSV export."
+    },
+    "extract-hashtags": {
+      "name": "Extract Hashtags (સ્થાનિક)",
+      "shortDesc": "Extract Unicode #hashtags from captions, notes, or transcripts with instant deduplication."
+    },
+    "extract-mentions": {
+      "name": "Extract Mentions (સ્થાનિક)",
+      "shortDesc": "Find @username handles and social mentions while cleanly ignoring email addresses."
+    },
+    "extract-numbers": {
+      "name": "Extract Numbers (સ્થાનિક)",
+      "shortDesc": "Extract integers and decimals from text with automatic sum, min, max, and average totals."
+    },
+    "extract-phone-numbers": {
+      "name": "Extract Phone Numbers (સ્થાનિક)",
+      "shortDesc": "Detect international and local phone numbers in messy text with deduplication and CSV export."
+    },
+    "extract-urls": {
+      "name": "Extract URLs (સ્થાનિક)",
+      "shortDesc": "Extract HTTP, HTTPS, and www web links cleanly without trailing sentence punctuation."
+    },
+    "line-counter": {
+      "name": "Line કાઉન્ટર",
+      "shortDesc": "Count total, non-empty, and blank lines along with max line length and LF/CRLF detection."
+    },
+    "paragraph-counter": {
+      "name": "Paragraph કાઉન્ટર",
+      "shortDesc": "Count paragraphs and inspect average words, sentences, and characters per block."
+    },
+    "reading-time": {
+      "name": "Reading Time કેલ્ક્યુલેટર",
+      "shortDesc": "Estimate silent reading and live speaking duration with customizable WPM speed presets."
+    },
+    "repeated-phrase-finder": {
+      "name": "Repeated Phrase Finder (સ્થાનિક)",
+      "shortDesc": "Discover recurring 2-to-8-word n-gram phrases across drafts with frequency tables and CSV export."
+    },
+    "sentence-counter": {
+      "name": "Sentence કાઉન્ટર",
+      "shortDesc": "Count sentences via locale-aware segmentation and inspect shortest, longest, and average lengths."
+    },
+    "text-analyzer": {
+      "name": "ટેક્સ્ટ વિશ્લેષક",
+      "shortDesc": "Run a full local text audit with readability scores, lexical diversity, and frequency tables."
+    },
+    "whitespace-visualizer": {
+      "name": "Whitespace Visualizer (સ્થાનિક)",
+      "shortDesc": "Reveal hidden spaces (·), tabs (→), line breaks (↵), non-breaking spaces, and zero-width chars."
+    },
+    "word-counter": {
+      "name": "Word કાઉન્ટર",
+      "shortDesc": "Count words, unique vocabulary, average word length, and longest words offline."
+    },
+    "find-replace": {
+      "name": "Find & Replace (સ્થાનિક)",
+      "shortDesc": "Search and replace plain text or guarded regular expressions across multiline text locally."
+    },
+    "line-numbers": {
+      "name": "Add Line Numbers (સ્થાનિક)",
+      "shortDesc": "Prefix lines with customizable starting numbers, separators, and zero padding."
+    },
+    "lorem-ipsum": {
+      "name": "Lorem Ipsum જનરેટર",
+      "shortDesc": "Generate placeholder paragraphs, sentences, or words offline in your browser."
+    },
+    "remove-duplicate-lines": {
+      "name": "Remove Duplicate Lines (સ્થાનિક)",
+      "shortDesc": "Deduplicate repeated lines while preserving original order and case options."
+    },
+    "remove-empty-lines": {
+      "name": "Remove Empty Lines (સ્થાનિક)",
+      "shortDesc": "Strip blank and whitespace-only lines cleanly from pasted text or logs."
+    },
+    "remove-extra-spaces": {
+      "name": "Remove Extra Spaces (સ્થાનિક)",
+      "shortDesc": "Collapse repeated spaces and tabs, trim line edges, and tidy blank lines."
+    },
+    "reverse-lines": {
+      "name": "Reverse Lines (સ્થાનિક)",
+      "shortDesc": "Flip the line order of any text block or list from bottom to top."
+    },
+    "shuffle-lines": {
+      "name": "Shuffle Lines (સ્થાનિક)",
+      "shortDesc": "Randomize line order using an unbiased Fisher-Yates shuffle."
+    },
+    "smart-quotes": {
+      "name": "Smart Quotes કન્વર્ટર",
+      "shortDesc": "Convert between straight ASCII quotes and typographic curly quotes and dashes."
+    },
+    "sort-lines": {
+      "name": "Sort Lines (સ્થાનિક)",
+      "shortDesc": "Sort lines alphabetically, naturally, numerically, or by character length."
+    },
+    "strip-html-tags": {
+      "name": "Strip HTML Tags (સ્થાનિક)",
+      "shortDesc": "Extract clean plain text from HTML markup while removing script and style blocks."
+    },
+    "text-cleaner": {
+      "name": "ટેક્સ્ટ Cleaner",
+      "shortDesc": "Normalize line endings, remove zero-width characters, and clean messy spacing."
+    },
+    "text-diff": {
+      "name": "ટેક્સ્ટ Diff",
+      "shortDesc": "Compare two text blocks side-by-side with line, word, or character diffs and patch export."
+    },
+    "trim-whitespace": {
+      "name": "Trim Whitespace (સ્થાનિક)",
+      "shortDesc": "Remove leading, trailing, or outer whitespace across every line."
+    },
+    "html-to-markdown": {
+      "name": "HTML to Markdown (સ્થાનિક)",
+      "shortDesc": "Convert sanitized HTML markup into clean ATX or Setext Markdown."
+    },
+    "latex-editor": {
+      "name": "LaTeX એડિટર",
+      "shortDesc": "Write and compile LaTeX projects to PDF 100% locally with BusyTeX WebAssembly."
+    },
+    "markdown-diff": {
+      "name": "Markdown Diff (સ્થાનિક)",
+      "shortDesc": "Compare two Markdown documents with source diffs and sanitized HTML previews."
+    },
+    "markdown-editor": {
+      "name": "Markdown એડિટર",
+      "shortDesc": "Edit GFM Markdown with KaTeX math and a DOMPurify-sanitized live preview."
+    },
+    "markdown-formatter": {
+      "name": "Markdown ફોર્મેટર",
+      "shortDesc": "Standardize heading spacing, list bullets, and fenced code blocks in Markdown."
+    },
+    "markdown-link-extractor": {
+      "name": "Markdown Link Extractor (સ્થાનિક)",
+      "shortDesc": "Extract inline links, images, autolinks, and reference URLs from Markdown."
+    },
+    "markdown-preview": {
+      "name": "Markdown Preview (સ્થાનિક)",
+      "shortDesc": "Preview Markdown and KaTeX equations safely with strict DOMPurify sanitization."
+    },
+    "markdown-to-html": {
+      "name": "Markdown to HTML (સ્થાનિક)",
+      "shortDesc": "Compile GitHub-flavored Markdown into clean, XSS-sanitized HTML."
+    },
+    "markdown-toc": {
+      "name": "Markdown TOC જનરેટર",
+      "shortDesc": "Generate nested table of contents links with deduplicated heading anchors."
+    },
+    "ascii-converter": {
+      "name": "ASCII કન્વર્ટર",
+      "shortDesc": "Convert between plain ASCII text and decimal, hex, octal, or binary character codes locally."
+    },
+    "ascii-table": {
+      "name": "ASCII Reference Table (સ્થાનિક)",
+      "shortDesc": "Browse and search the complete 0–127 ASCII character table with decimal, hex, octal, and binary values."
+    },
+    "base32-encoder": {
+      "name": "Base32 એન્કોડર & ડિકોડર",
+      "shortDesc": "Encode and decode UTF-8 text using RFC 4648 Base32 with optional padding and case controls."
+    },
+    "base64": {
+      "name": "Base64 એન્કોડર",
+      "shortDesc": "Encode UTF-8 text or local files to standard or URL-safe Base64 directly in your browser."
+    },
+    "base64-decode": {
+      "name": "Base64 ડિકોડર",
+      "shortDesc": "Decode standard or URL-safe Base64 strings back into readable UTF-8 text with zero uploads."
+    },
+    "binary-converter": {
+      "name": "Binary કન્વર્ટર",
+      "shortDesc": "Convert UTF-8 text to 8-bit binary bytes and decode binary sequences back to text."
+    },
+    "code-point-converter": {
+      "name": "Code Point કન્વર્ટર",
+      "shortDesc": "Translate text to U+XXXX or decimal Unicode code points and decode code-point lists back to text."
+    },
+    "hex-decoder": {
+      "name": "Hex ડિકોડર",
+      "shortDesc": "Decode hexadecimal byte sequences (space, colon, or 0x formatted) into UTF-8 text."
+    },
+    "hex-encoder": {
+      "name": "Hex એન્કોડર",
+      "shortDesc": "Encode UTF-8 text into hexadecimal bytes with configurable separators, prefixes, and casing."
+    },
+    "html-decode": {
+      "name": "HTML Entity ડિકોડર",
+      "shortDesc": "Decode named, decimal, and hexadecimal HTML character entities back into plain text."
+    },
+    "html-entities": {
+      "name": "HTML Entity એન્કોડર",
+      "shortDesc": "Escape special HTML characters and non-ASCII symbols into named or numeric HTML entities."
+    },
+    "morse-code": {
+      "name": "Morse Code Translator (સ્થાનિક)",
+      "shortDesc": "Translate text to ITU Morse code and back with live Web ઓડિયો tone playback."
+    },
+    "octal-converter": {
+      "name": "Octal કન્વર્ટર",
+      "shortDesc": "Convert UTF-8 text to base-8 octal byte representations and decode octal sequences to text."
+    },
+    "rot13": {
+      "name": "ROT13 / ROT47 Cipher (સ્થાનિક)",
+      "shortDesc": "Apply classic symmetric ROT13 letter rotation or full printable ASCII ROT47 transformation."
+    },
+    "unicode-converter": {
+      "name": "Unicode Escape કન્વર્ટર",
+      "shortDesc": "Convert between UTF-8 text and \\uXXXX, \\u{XXXXX}, or CSS Unicode escape sequences."
+    },
+    "unicode-inspector": {
+      "name": "Unicode ઇન્સ્પેક્ટર",
+      "shortDesc": "Inspect every character's code point, UTF-8 bytes, UTF-16 units, block, and escapes locally."
+    },
+    "url-decoder": {
+      "name": "URL ડિકોડર",
+      "shortDesc": "Decode percent-encoded URL components or full URIs back into readable UTF-8 strings."
+    },
+    "url-encoder": {
+      "name": "URL એન્કોડર",
+      "shortDesc": "Percent-encode query parameters or full URLs safely using UTF-8 encoding in-browser."
+    },
+    "css-formatter": {
+      "name": "CSS ફોર્મેટર",
+      "shortDesc": "Beautify minified or messy CSS stylesheets with clean indentation and rule spacing."
+    },
+    "css-minifier": {
+      "name": "CSS Minifier (સ્થાનિક)",
+      "shortDesc": "Compress CSS rules by removing comments and redundant whitespace while preserving calc()."
+    },
+    "csv-to-sql": {
+      "name": "CSV to SQL (સ્થાનિક)",
+      "shortDesc": "Convert CSV or TSV spreadsheets into SQL INSERT statements and optional CREATE TABLE DDL."
+    },
+    "html-formatter": {
+      "name": "HTML ફોર્મેટર",
+      "shortDesc": "Format HTML5 documents with accurate tag indentation while preserving raw pre and script blocks."
+    },
+    "html-minifier": {
+      "name": "HTML Minifier (સ્થાનિક)",
+      "shortDesc": "Strip comments and collapse excess whitespace in HTML markup without breaking inline text."
+    },
+    "json-escape": {
+      "name": "JSON Escape (સ્થાનિક)",
+      "shortDesc": "Escape raw text, quotes, newlines, and control characters into a JSON-safe string."
+    },
+    "json-flatten": {
+      "name": "JSON Flatten (સ્થાનિક)",
+      "shortDesc": "Flatten nested JSON objects and arrays into single-level delimiter-separated key paths."
+    },
+    "json-minifier": {
+      "name": "JSON Minifier (સ્થાનિક)",
+      "shortDesc": "Compact JSON payloads by stripping whitespace and validating syntax locally."
+    },
+    "json-path": {
+      "name": "JSONPath Tester (સ્થાનિક)",
+      "shortDesc": "Query JSON documents using JSONPath selectors, slices, recursive descent, and filters."
+    },
+    "json-sort-keys": {
+      "name": "JSON Sort Keys (સ્થાનિક)",
+      "shortDesc": "Alphabetically sort JSON object keys recursively in ascending or descending order."
+    },
+    "json-to-sql": {
+      "name": "JSON to SQL (સ્થાનિક)",
+      "shortDesc": "Generate SQL INSERT statements and table schemas directly from JSON objects or arrays."
+    },
+    "json-to-typescript": {
+      "name": "JSON to TypeScript (સ્થાનિક)",
+      "shortDesc": "Infer clean TypeScript interfaces and union types from sample JSON payloads."
+    },
+    "json-unescape": {
+      "name": "JSON Unescape (સ્થાનિક)",
+      "shortDesc": "Decode escaped JSON strings back into readable plain text with original line breaks."
+    },
+    "json-unflatten": {
+      "name": "JSON Unflatten (સ્થાનિક)",
+      "shortDesc": "Reconstruct nested JSON objects and arrays from flat delimiter-separated keys."
+    },
+    "sql-formatter": {
+      "name": "SQL ફોર્મેટર",
+      "shortDesc": "Pretty-print SQL queries across PostgreSQL, MySQL, SQLite, BigQuery, and T-SQL dialects."
+    },
+    "sql-in-clause": {
+      "name": "SQL IN Clause જનરેટર",
+      "shortDesc": "Turn lists of IDs or strings into ready-to-paste SQL IN or NOT IN filter clauses."
+    },
+    "sql-insert-generator": {
+      "name": "SQL INSERT જનરેટર",
+      "shortDesc": "Build batched SQL INSERT statements from tabular CSV, TSV, or JSON records."
+    },
+    "sql-minifier": {
+      "name": "SQL Minifier (સ્થાનિક)",
+      "shortDesc": "Compact SQL queries by stripping comments and extra whitespace while protecting string literals."
+    },
+    "xml-formatter": {
+      "name": "XML ફોર્મેટર",
+      "shortDesc": "Indent XML documents cleanly while preserving attributes, comments, and CDATA sections."
+    },
+    "xml-validator": {
+      "name": "XML વેલિડેટર",
+      "shortDesc": "Verify XML well-formedness with exact line and column diagnostics plus structure stats."
+    },
+    "yaml-formatter": {
+      "name": "YAML ફોર્મેટર",
+      "shortDesc": "Normalize YAML configuration files with consistent indentation, key sorting, and multi-doc support."
+    },
+    "yaml-json": {
+      "name": "YAML / JSON કન્વર્ટર",
+      "shortDesc": "Convert seamlessly between YAML and JSON with automatic input format detection."
+    },
+    "axios-generator": {
+      "name": "Axios Request જનરેટર",
+      "shortDesc": "Generate clean JavaScript or TypeScript Axios request snippets with headers, params, auth, and body."
+    },
+    "cidr-splitter": {
+      "name": "CIDR Subnet સ્પ્લિટર",
+      "shortDesc": "Divide IPv4 or IPv6 CIDR network blocks into smaller equal subnets with host ranges."
+    },
+    "curl-converter": {
+      "name": "cURL કન્વર્ટર",
+      "shortDesc": "Parse cURL commands locally and convert them into Fetch, Axios, and HTTPie snippets."
+    },
+    "curl-generator": {
+      "name": "cURL Command જનરેટર",
+      "shortDesc": "Build ready-to-run single-line or multiline cURL commands from methods, headers, auth, and payloads."
+    },
+    "fetch-generator": {
+      "name": "Fetch API જનરેટર",
+      "shortDesc": "Create standards-compliant JavaScript or TypeScript fetch() snippets with headers and JSON handling."
+    },
+    "github-url-parser": {
+      "name": "GitHub URL Parser (સ્થાનિક)",
+      "shortDesc": "Extract owner, repo, branch, path, raw file URL, API endpoint, and git clone commands from GitHub links."
+    },
+    "http-client": {
+      "name": "HTTP Request Client (સ્થાનિક)",
+      "shortDesc": "Compose and send local browser HTTP requests on demand with headers, query params, and cURL export."
+    },
+    "http-headers-reference": {
+      "name": "HTTP Headers Reference (સ્થાનિક)",
+      "shortDesc": "Search request and response HTTP headers covering CORS, caching, security, auth, and routing."
+    },
+    "http-status": {
+      "name": "HTTP Status Codes (સ્થાનિક)",
+      "shortDesc": "Browse and filter 1xx–5xx HTTP status codes with RFC notes, cacheability, and retry guidance."
+    },
+    "httpie-generator": {
+      "name": "HTTPie Command જનરેટર",
+      "shortDesc": "Generate concise HTTPie CLI commands with typed JSON fields, query params, headers, and auth."
+    },
+    "ip-converter": {
+      "name": "IP Address કન્વર્ટર",
+      "shortDesc": "Convert IPv4 and IPv6 addresses across dotted, 32/128-bit integer, hex, binary, octal, and PTR formats."
+    },
+    "ip-range-to-cidr": {
+      "name": "IP Range to CIDR (સ્થાનિક)",
+      "shortDesc": "Aggregate any start-to-end IPv4 or IPv6 address range into the minimal list of aligned CIDR blocks."
+    },
+    "ipv6-calculator": {
+      "name": "IPv6 Subnet કેલ્ક્યુલેટર",
+      "shortDesc": "Compress, expand, and subnet 128-bit IPv6 CIDR blocks using exact BigInt arithmetic."
+    },
+    "mime-lookup": {
+      "name": "MIME Type Lookup (સ્થાનિક)",
+      "shortDesc": "Look up MIME media types, file extensions, compressibility, and text/binary flags offline."
+    },
+    "query-string-builder": {
+      "name": "Query String Builder (સ્થાનિક)",
+      "shortDesc": "Assemble URL-encoded query strings and complete URLs from key-value pairs with sorting and spacing options."
+    },
+    "query-string-parser": {
+      "name": "Query String Parser (સ્થાનિક)",
+      "shortDesc": "Decode URL query strings into flat key-value tables, repeated arrays, and nested bracket JSON."
+    },
+    "subnet-calculator": {
+      "name": "IPv4 Subnet કેલ્ક્યુલેટર",
+      "shortDesc": "Compute IPv4 network, broadcast, wildcard mask, usable host range, class, and binary layout from CIDR or netmask."
+    },
+    "url-cleaner": {
+      "name": "URL Tracking Cleaner (સ્થાનિક)",
+      "shortDesc": "Strip UTM, fbclid, gclid, and custom tracking parameters from single or multi-line URL lists."
+    },
+    "url-parser": {
+      "name": "URL Parser (સ્થાનિક)",
+      "shortDesc": "Break any URL into scheme, credentials, host, port, path segments, query parameters, and fragment."
+    },
+    "utm-builder": {
+      "name": "UTM Campaign Builder (સ્થાનિક)",
+      "shortDesc": "Build campaign-tagged marketing URLs with utm_source, utm_medium, utm_campaign, term, and content."
+    },
+    "utm-cleaner": {
+      "name": "UTM Parameter Cleaner (સ્થાનિક)",
+      "shortDesc": "Remove utm_* campaign tags cleanly across one or many URLs while keeping functional query parameters."
+    },
+    "chmod-calculator": {
+      "name": "Chmod કેલ્ક્યુલેટર",
+      "shortDesc": "Convert Unix file permissions between octal (755), symbolic (rwxr-xr-x), and interactive checkboxes."
+    },
+    "conventional-commit": {
+      "name": "Conventional Commit Builder (સ્થાનિક)",
+      "shortDesc": "Compose and validate Conventional Commits v1.0.0 headers, scopes, breaking changes, and footers."
+    },
+    "cron-helper": {
+      "name": "Cron Expression Helper (સ્થાનિક)",
+      "shortDesc": "Parse 5-field cron schedules into plain English and preview upcoming execution timestamps."
+    },
+    "diff-checker": {
+      "name": "Diff ચેકર",
+      "shortDesc": "Compare two text or code snippets side-by-side, inline, or as a unified patch locally."
+    },
+    "git-branch-name": {
+      "name": "Git Branch Name જનરેટર",
+      "shortDesc": "Turn issue IDs and task titles into clean, Git-valid branch names and checkout commands."
+    },
+    "git-commands": {
+      "name": "Git Commands Reference (સ્થાનિક)",
+      "shortDesc": "Search common Git workflows and customize commands interactively for branches, stashes, and resets."
+    },
+    "gitignore-generator": {
+      "name": ".gitignore જનરેટર",
+      "shortDesc": "Combine curated .gitignore templates for languages, frameworks, IDEs, and operating systems."
+    },
+    "hash-generator": {
+      "name": "Hash & HMAC જનરેટર",
+      "shortDesc": "Compute MD5, SHA-1, SHA-256, SHA-384, SHA-512, and HMAC digests for text or local files."
+    },
+    "jwt-decoder": {
+      "name": "JWT ડિકોડર",
+      "shortDesc": "Inspect JSON Web Token headers, claims, expiry times, and verify HS256/384/512 signatures offline."
+    },
+    "jwt-generator": {
+      "name": "JWT જનરેટર",
+      "shortDesc": "Create and sign HMAC JSON Web Tokens (HS256, HS384, HS512) with custom claims locally."
+    },
+    "nanoid-generator": {
+      "name": "NanoID જનરેટર",
+      "shortDesc": "Generate cryptographically strong NanoID strings with custom lengths, alphabets, and entropy stats."
+    },
+    "regex-escape": {
+      "name": "Regex Escape & Unescape (સ્થાનિક)",
+      "shortDesc": "Safely escape literal strings for regular expressions or unescape regex literals back to text."
+    },
+    "regex-library": {
+      "name": "Regex Pattern Library (સ્થાનિક)",
+      "shortDesc": "Browse tested, ReDoS-safe regular expressions for emails, URLs, IPv4, UUIDs, SemVer, and more."
+    },
+    "regex-match-extractor": {
+      "name": "Regex Match Extractor (સ્થાનિક)",
+      "shortDesc": "Extract all regex matches or capture groups into deduplicated lists, JSON arrays, or CSV."
+    },
+    "regex-splitter": {
+      "name": "Regex સ્પ્લિટર",
+      "shortDesc": "Split raw text using regular expressions with trimming, empty-item filtering, and JSON/CSV export."
+    },
+    "regex-tester": {
+      "name": "Regex Tester (સ્થાનિક)",
+      "shortDesc": "Test regular expressions with live match highlighting, capture groups, replacement preview, and ReDoS protection."
+    },
+    "semver-calculator": {
+      "name": "SemVer Range કેલ્ક્યુલેટર",
+      "shortDesc": "Bump semantic versions and evaluate caret, tilde, hyphen, and OR ranges against version lists."
+    },
+    "semver-parser": {
+      "name": "SemVer Parser & Comparator (સ્થાનિક)",
+      "shortDesc": "Parse SemVer 2.0.0 strings into major, minor, patch, prerelease, and build components and compare precedence."
+    },
+    "timestamp-converter": {
+      "name": "Timestamp કન્વર્ટર",
+      "shortDesc": "Convert between Unix epochs (s/ms/us/ns), ISO 8601, RFC 2822, relative time, and global timezones."
+    },
+    "uuid-generator": {
+      "name": "UUID જનરેટર & ઇન્સ્પેક્ટર",
+      "shortDesc": "Generate batches of RFC 4122 v4 and timestamp-ordered RFC 9562 v7 UUIDs or inspect existing UUIDs."
+    },
+    "browser-info": {
+      "name": "બ્રાઉઝર Info ઇન્સ્પેક્ટર",
+      "shortDesc": "Inspect your local browser engine, viewport, screen metrics, hardware concurrency, and Web APIs with zero network requests."
+    },
+    "code-to-image": {
+      "name": "Code to છબી",
+      "shortDesc": "Render syntax-highlighted code snippets onto a customizable canvas with themes, window frames, and PNG export."
+    },
+    "css-playground": {
+      "name": "CSS Playground (સ્થાનિક)",
+      "shortDesc": "Experiment with CSS rules and HTML markup live inside a strict sandboxed iframe preview."
+    },
+    "html-playground": {
+      "name": "HTML Playground (સ્થાનિક)",
+      "shortDesc": "Author and preview HTML, CSS, and JavaScript safely inside a network-isolated sandboxed iframe."
+    },
+    "javascript-playground": {
+      "name": "JavaScript Playground (સ્થાનિક)",
+      "shortDesc": "Run JavaScript snippets locally in an isolated sandbox with captured console logs and return value inspection."
+    },
+    "keyboard-tester": {
+      "name": "Keyboard Tester (સ્થાનિક)",
+      "shortDesc": "Verify keycaps and inspect real-time KeyboardEvent key, code, location, and modifier states locally."
+    },
+    "mock-csv": {
+      "name": "Mock CSV જનરેટર",
+      "shortDesc": "Generate realistic local CSV datasets with customizable columns, delimiters, seeds, and instant file download."
+    },
+    "mock-data-generator": {
+      "name": "Mock Data જનરેટર",
+      "shortDesc": "Build custom schemas with names, emails, UUIDs, prices, and timestamps to export JSON, CSV, or SQL locally."
+    },
+    "mock-json": {
+      "name": "Mock JSON જનરેટર",
+      "shortDesc": "Create structured mock JSON arrays or wrapped API payloads locally with optional reproducible seeds."
+    },
+    "user-agent": {
+      "name": "User-Agent Parser (સ્થાનિક)",
+      "shortDesc": "Parse your current or custom User-Agent strings locally to identify browser, engine, OS, and device details."
+    },
+    "area-converter": {
+      "name": "Area કન્વર્ટર",
+      "shortDesc": "Convert square meters, square feet, acres, hectares, and square kilometers with instant side-by-side comparison."
+    },
+    "bytes-converter": {
+      "name": "Bytes & Storage કન્વર્ટર",
+      "shortDesc": "Convert bits and bytes across both SI decimal (KB, MB, GB, TB) and IEC binary (KiB, MiB, GiB, TiB) units."
+    },
+    "dpi-calculator": {
+      "name": "DPI & PPI કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate screen PPI/DPI, dot pitch, megapixels, aspect ratio, diagonal pixels, and print dimensions."
+    },
+    "length-converter": {
+      "name": "Length કન્વર્ટર",
+      "shortDesc": "Convert metric, imperial, nautical, and astronomical length units with high-precision comparison cards."
+    },
+    "number-base-converter": {
+      "name": "Number Base કન્વર્ટર",
+      "shortDesc": "Convert integers and fractions across any base from 2 to 36 with BigInt precision for arbitrarily large values."
+    },
+    "resolution-calculator": {
+      "name": "Resolution કેલ્ક્યુલેટર",
+      "shortDesc": "Analyze pixel dimensions for megapixel count, simplified aspect ratio, diagonal pixels, scaling, and print size."
+    },
+    "speed-converter": {
+      "name": "Speed કન્વર્ટર",
+      "shortDesc": "Convert m/s, km/h, mph, knots, feet per second, Mach, and speed of light locally in real time."
+    },
+    "temperature-converter": {
+      "name": "Temperature કન્વર્ટર",
+      "shortDesc": "Convert Celsius, Fahrenheit, Kelvin, Rankine, and Réaumur with absolute-zero checks and exact formulas."
+    },
+    "unit-converter": {
+      "name": "Precision Unit કન્વર્ટર",
+      "shortDesc": "All-in-one offline converter for length, weight, temperature, area, volume, speed, and binary/SI bytes."
+    },
+    "volume-converter": {
+      "name": "Volume કન્વર્ટર",
+      "shortDesc": "Convert liters, milliliters, cubic meters, US/Imperial gallons, cups, pints, and fluid ounces accurately."
+    },
+    "weight-converter": {
+      "name": "Weight & Mass કન્વર્ટર",
+      "shortDesc": "Convert kilograms, grams, pounds, ounces, stones, carats, and metric or imperial tons instantly."
+    },
+    "aspect-ratio": {
+      "name": "Aspect Ratio કેલ્ક્યુલેટર",
+      "shortDesc": "Simplify image or screen aspect ratios, detect standard formats, and scale locked width or height dimensions."
+    },
+    "average-calculator": {
+      "name": "Average કેલ્ક્યુલેટર",
+      "shortDesc": "Compute arithmetic mean, median, mode, geometric and harmonic means, range, and standard deviation from any list."
+    },
+    "bmi-calculator": {
+      "name": "BMI કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate Body Mass Index, WHO classification, healthy weight range, BMI Prime, and Ponderal Index in metric or imperial."
+    },
+    "calorie-calculator": {
+      "name": "Calorie & TDEE કેલ્ક્યુલેટર",
+      "shortDesc": "Estimate BMR and daily calorie needs using Mifflin-St Jeor with weight loss, maintenance, gain targets, and macros."
+    },
+    "exponent-calculator": {
+      "name": "Exponent કેલ્ક્યુલેટર",
+      "shortDesc": "Raise any base to positive, negative, or fractional powers with scientific notation, reciprocal, and power tables."
+    },
+    "factorial-calculator": {
+      "name": "Factorial કેલ્ક્યુલેટર",
+      "shortDesc": "Compute exact arbitrary-precision BigInt factorials from 0! to 1000! with digit count, trailing zeros, and double factorial."
+    },
+    "fraction-calculator": {
+      "name": "Fraction કેલ્ક્યુલેટર",
+      "shortDesc": "Add, subtract, multiply, and divide fractions or mixed numbers with BigInt exactness, reduced form, and step breakdowns."
+    },
+    "gcd-lcm": {
+      "name": "GCD & LCM કેલ્ક્યુલેટર",
+      "shortDesc": "Find the Greatest Common Divisor and Least Common Multiple for multiple integers with Euclidean steps and prime factors."
+    },
+    "logarithm-calculator": {
+      "name": "Logarithm કેલ્ક્યુલેટર",
+      "shortDesc": "Evaluate base-b logarithms, natural log (ln), log10, log2, and antilogarithms locally using change-of-base precision."
+    },
+    "modulo-calculator": {
+      "name": "Modulo કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate truncated remainder, non-negative Euclidean modulo, quotient, divisibility, and modular inverse for integers."
+    },
+    "number-to-words": {
+      "name": "Number to Words કન્વર્ટર",
+      "shortDesc": "Spell out integers, decimals, negative numbers, and large international-scale values in English cardinal and ordinal words."
+    },
+    "pace-calculator": {
+      "name": "Running Pace કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate running pace, total time, or distance across km and miles with speed and race split projections up to marathon."
+    },
+    "percentage-calculator": {
+      "name": "Percentage કેલ્ક્યુલેટર",
+      "shortDesc": "Solve X% of Y, what percentage X is of Y, and find the original whole from a percentage with add/subtract totals."
+    },
+    "percentage-change": {
+      "name": "Percentage Change કેલ્ક્યુલેટર",
+      "shortDesc": "Measure percentage increase or decrease, absolute delta, multiplier factor, and symmetric percentage difference."
+    },
+    "prime-checker": {
+      "name": "Prime Number ચેકર",
+      "shortDesc": "Test primality with deterministic BigInt checks, extract prime factorization, divisor counts, and previous or next primes."
+    },
+    "proportion-calculator": {
+      "name": "Proportion Solver (સ્થાનિક)",
+      "shortDesc": "Solve A/B = C/D ratios for any missing variable using exact cross-multiplication and step-by-step arithmetic."
+    },
+    "quadratic-solver": {
+      "name": "Quadratic Equation Solver (સ્થાનિક)",
+      "shortDesc": "Solve ax² + bx + c = 0 for real or complex conjugate roots, discriminant, vertex coordinates, and y-intercept."
+    },
+    "ratio-calculator": {
+      "name": "Ratio કેલ્ક્યુલેટર",
+      "shortDesc": "Simplify A:B ratios, generate scaled equivalent ratios, compute percentage shares, and split totals proportionally."
+    },
+    "roman-numerals": {
+      "name": "Roman Numerals કન્વર્ટર",
+      "shortDesc": "Convert bidirectionally between Arabic integers and canonical Roman numerals including extended thousands notation."
+    },
+    "scientific-calculator": {
+      "name": "Scientific કેલ્ક્યુલેટર",
+      "shortDesc": "Evaluate mathematical expressions locally using a safe recursive-descent parser with DEG/RAD trig, logs, powers, and constants."
+    },
+    "scientific-calculator-pro": {
+      "name": "Scientific કેલ્ક્યુલેટર Pro",
+      "shortDesc": "Full programmable scientific keypad with history tape, Ans recall, memory registers (MR/MC/M+/M-), hyperbolic trig, and nCr/nPr."
+    },
+    "weighted-average": {
+      "name": "Weighted Average કેલ્ક્યુલેટર",
+      "shortDesc": "Compute weighted means across custom labeled rows or bulk text with per-item weight percentages and contributions."
+    },
+    "amount-in-words": {
+      "name": "Amount in Words (સ્થાનિક)",
+      "shortDesc": "Spell out currency amounts in words for USD, EUR, GBP, INR (lakh/crore & paise), and JPY locally."
+    },
+    "cagr-calculator": {
+      "name": "CAGR કેલ્ક્યુલેટર",
+      "shortDesc": "Compute Compound Annual Growth Rate, total return percentage, doubling time, and yearly growth projections."
+    },
+    "compound-interest": {
+      "name": "Compound Interest કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate compound growth with custom compounding frequencies, monthly deposits, and exportable schedules."
+    },
+    "discount-calculator": {
+      "name": "Discount કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate sale prices, stacked coupon discounts, total savings, and optional sales tax instantly."
+    },
+    "electricity-cost-calculator": {
+      "name": "Electricity Cost કેલ્ક્યુલેટર",
+      "shortDesc": "Estimate daily, monthly, and annual kWh usage and electricity cost from appliance wattage and tariff rate."
+    },
+    "emi-calculator": {
+      "name": "EMI કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate monthly loan EMIs, total interest, prepayment savings, and full amortization schedules with CSV export."
+    },
+    "fuel-cost-calculator": {
+      "name": "Fuel Cost કેલ્ક્યુલેટર",
+      "shortDesc": "Estimate trip fuel volume and cost across km/miles, MPG or L/100km efficiency, and local fuel prices."
+    },
+    "inflation-calculator": {
+      "name": "Inflation કેલ્ક્યુલેટર",
+      "shortDesc": "Project future cost equivalents and purchasing power erosion over time with a year-by-year table."
+    },
+    "loan-calculator": {
+      "name": "Loan કેલ્ક્યુલેટર",
+      "shortDesc": "Compute monthly, biweekly, or weekly loan payments, APR interest totals, and exportable amortization tables."
+    },
+    "mortgage-calculator": {
+      "name": "Mortgage કેલ્ક્યુલેટર",
+      "shortDesc": "Estimate monthly PITI mortgage payments including property tax, insurance, PMI, HOA, and full amortization."
+    },
+    "rule-of-72": {
+      "name": "Rule of 72 કેલ્ક્યુલેટર",
+      "shortDesc": "Estimate investment doubling and tripling times using the Rule of 72 alongside exact logarithmic formulas."
+    },
+    "savings-goal": {
+      "name": "Savings Goal કેલ્ક્યુલેટર",
+      "shortDesc": "Find the monthly or weekly deposit needed to reach a savings target with interactive progress schedules."
+    },
+    "simple-interest": {
+      "name": "Simple Interest કેલ્ક્યુલેટર",
+      "shortDesc": "Compute simple interest accrual, daily and monthly interest rates, and total maturity value."
+    },
+    "sip-calculator": {
+      "name": "SIP કેલ્ક્યુલેટર",
+      "shortDesc": "Project Systematic Investment Plan wealth growth with optional annual step-up and exportable schedules."
+    },
+    "split-bill": {
+      "name": "Split Bill કેલ્ક્યુલેટર",
+      "shortDesc": "Divide shared restaurant or group bills evenly with tax, tip, extra fees, and clean rounding options."
+    },
+    "tip-calculator": {
+      "name": "Tip કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate restaurant tips, pre-tax or post-tax gratuity, and per-person split amounts with quick presets."
+    },
+    "unit-price": {
+      "name": "Unit Price Comparator (સ્થાનિક)",
+      "shortDesc": "Compare multiple package sizes and units (g, kg, oz, lb, mL, L, gal, items) to spot the best value."
+    },
+    "vat-calculator": {
+      "name": "VAT & GST કેલ્ક્યુલેટર",
+      "shortDesc": "Add VAT/GST to net prices or extract tax from gross totals with common global tax rate presets."
+    },
+    "add-days": {
+      "name": "Add or Subtract Days (સ્થાનિક)",
+      "shortDesc": "Add or subtract years, months, weeks, and days from any calendar date with ISO week and weekday details."
+    },
+    "age-calculator": {
+      "name": "Age કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate exact chronological age in years, months, days, total weeks, hours, and countdown to next birthday."
+    },
+    "barcode-generator": {
+      "name": "Barcode જનરેટર",
+      "shortDesc": "Generate crisp CODE128, CODE39, ITF, and MSI barcodes locally with instant SVG and PNG export."
+    },
+    "countdown-timer": {
+      "name": "Countdown Timer (સ્થાનિક)",
+      "shortDesc": "Track a live countdown to any future date and time with days, hours, minutes, seconds, and completion alert."
+    },
+    "date-difference": {
+      "name": "Date Difference કેલ્ક્યુલેટર",
+      "shortDesc": "Measure the exact span between two dates in years, months, days, weeks, weekdays, and weekend days."
+    },
+    "dice-roller": {
+      "name": "Dice Roller (સ્થાનિક)",
+      "shortDesc": "Roll standard tabletop dice or custom NdS+M expressions using cryptographic browser randomness."
+    },
+    "duration-calculator": {
+      "name": "Duration કેલ્ક્યુલેટર",
+      "shortDesc": "Compute elapsed duration between two timestamps across weeks, days, hours, minutes, and seconds."
+    },
+    "ean-barcode": {
+      "name": "EAN-13 & EAN-8 Barcode (સ્થાનિક)",
+      "shortDesc": "Create retail EAN-13 and EAN-8 barcodes with automatic check digit calculation and SVG/PNG download."
+    },
+    "iso-8601-formatter": {
+      "name": "ISO-8601 ફોર્મેટર",
+      "shortDesc": "Format any timestamp into UTC, local offset, compact basic, week-date, ordinal, and RFC-2822 strings."
+    },
+    "pomodoro-timer": {
+      "name": "Pomodoro Timer (સ્થાનિક)",
+      "shortDesc": "Stay focused with customizable work, short-break, and long-break intervals plus optional Web ઓડિયો chime."
+    },
+    "qr-generator": {
+      "name": "QR Code જનરેટર",
+      "shortDesc": "Generate customizable QR codes for URLs or text with error correction controls and SVG/PNG export."
+    },
+    "qr-scanner": {
+      "name": "QR Code Scanner (સ્થાનિક)",
+      "shortDesc": "Decode QR codes locally from uploaded images or live webcam video with zero external uploads."
+    },
+    "random-color": {
+      "name": "Random રંગ જનરેટર",
+      "shortDesc": "Generate cryptographically random colors and palettes with HEX, RGB, HSL values and contrast hints."
+    },
+    "random-name": {
+      "name": "Random Name જનરેટર",
+      "shortDesc": "Generate realistic full names, first names, and social handles locally using Web Crypto randomness."
+    },
+    "random-number": {
+      "name": "Random Number જનરેટર",
+      "shortDesc": "Generate unbiased integers or decimals with custom bounds, uniqueness, and sorting via crypto.getRandomValues."
+    },
+    "random-picker": {
+      "name": "Random Picker & Shuffler (સ્થાનિક)",
+      "shortDesc": "Fairly pick one or more winners or shuffle any custom list using cryptographically uniform sampling."
+    },
+    "relative-time": {
+      "name": "Relative Time ફોર્મેટર",
+      "shortDesc": "Format timestamps into localized relative time phrases (long, short, narrow) using Intl.RelativeTimeFormat."
+    },
+    "stopwatch": {
+      "name": "Stopwatch & Lap Timer (સ્થાનિક)",
+      "shortDesc": "High-precision browser stopwatch with split times, lap deltas, and CSV/JSON export."
+    },
+    "time-calculator": {
+      "name": "Time કેલ્ક્યુલેટર",
+      "shortDesc": "Add and subtract multiple HH:MM:SS or HH:MM durations with total hours and decimal hour output."
+    },
+    "timer": {
+      "name": "Timer (સ્થાનિક)",
+      "shortDesc": "Simple countdown timer with quick presets, pause/resume controls, and optional Web ઓડિયો chime."
+    },
+    "timezone-converter": {
+      "name": "Time Zone કન્વર્ટર",
+      "shortDesc": "Convert dates and times across IANA time zones with DST-aware offsets and hour-difference display."
+    },
+    "unix-timestamp": {
+      "name": "Unix Timestamp કન્વર્ટર",
+      "shortDesc": "Convert Unix epoch seconds, milliseconds, microseconds, and nanoseconds to UTC and local dates."
+    },
+    "upc-barcode": {
+      "name": "UPC-A Barcode જનરેટર",
+      "shortDesc": "Generate North American 12-digit UPC-A barcodes with automatic check digit calculation and SVG/PNG export."
+    },
+    "vcard-qr": {
+      "name": "vCard Contact QR (સ્થાનિક)",
+      "shortDesc": "Encode contact details into a scannable vCard 3.0 QR code with SVG and PNG downloads."
+    },
+    "week-number": {
+      "name": "ISO Week Number Lookup (સ્થાનિક)",
+      "shortDesc": "Look up ISO-8601 week number, week-year, Monday–Sunday range, day of year, and quarter for any date."
+    },
+    "wifi-qr": {
+      "name": "Wi-Fi QR જનરેટર",
+      "shortDesc": "Create instant scan-to-join Wi-Fi QR codes for WPA/WPA2, WEP, or open networks offline."
+    },
+    "working-days": {
+      "name": "Working Days કેલ્ક્યુલેટર",
+      "shortDesc": "Count business days between two dates with customizable weekend days and custom holiday exclusions."
+    },
+    "world-clock": {
+      "name": "World Clock (સ્થાનિક)",
+      "shortDesc": "Monitor live local times, dates, and UTC offsets across customizable global cities in real time."
+    },
+    "bill-generator": {
+      "name": "Bill જનરેટર",
+      "shortDesc": "Create clean itemized billing statements with credits, taxes, live A4 preview, and direct PDF export."
+    },
+    "break-even-calculator": {
+      "name": "Break-Even કેલ્ક્યુલેટર",
+      "shortDesc": "Find break-even units, revenue threshold, contribution margin, and target profit volume scenarios."
+    },
+    "commission-calculator": {
+      "name": "Commission કેલ્ક્યુલેટર",
+      "shortDesc": "Compute flat or tiered progressive sales commissions, attainment bonuses, and effective payout rates."
+    },
+    "conversion-rate": {
+      "name": "Conversion Rate કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate visitor-to-customer conversion rates, revenue per visitor, and conversion lift projections."
+    },
+    "cpc-calculator": {
+      "name": "CPC કેલ્ક્યુલેટર",
+      "shortDesc": "Measure cost per click, cost per acquisition, click efficiency, and bid sensitivity across ad budgets."
+    },
+    "cpm-calculator": {
+      "name": "CPM કેલ્ક્યુલેટર",
+      "shortDesc": "Solve for cost per thousand impressions, total campaign spend, or impression volume with scale tables."
+    },
+    "credit-note": {
+      "name": "Credit Note જનરેટર",
+      "shortDesc": "Issue formal credit memos referencing original invoices with tax adjustments and instant PDF download."
+    },
+    "ctr-calculator": {
+      "name": "CTR કેલ્ક્યુલેટર",
+      "shortDesc": "Compute click-through rates, effective CPC/CPM metrics, and campaign click projections locally."
+    },
+    "expense-report": {
+      "name": "Expense Report જનરેટર",
+      "shortDesc": "Compile itemized employee expense claims with advance deductions, mileage, and printable PDF reports."
+    },
+    "freelance-rate-calculator": {
+      "name": "Freelance Rate કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate minimum hourly, daily, and retainer rates factoring expenses, taxes, profit buffer, and PTO."
+    },
+    "invoice-generator": {
+      "name": "Invoice જનરેટર",
+      "shortDesc": "Design printable neo-brutalist A4 invoices with line items, taxes, discounts, and client-side PDF export."
+    },
+    "invoice-hours": {
+      "name": "Hourly Invoice જનરેટર",
+      "shortDesc": "Turn billable project hours and hourly rates into clean timesheet invoices with instant PDF download."
+    },
+    "markup-calculator": {
+      "name": "Markup કેલ્ક્યુલેટર",
+      "shortDesc": "Convert between cost, markup percentage, selling price, and equivalent gross margin with pricing tiers."
+    },
+    "packing-slip": {
+      "name": "Packing Slip જનરેટર",
+      "shortDesc": "Produce warehouse packing slips with SKU quantities, carton counts, item weights, and printable PDF."
+    },
+    "profit-margin": {
+      "name": "Profit Margin કેલ્ક્યુલેટર",
+      "shortDesc": "Analyze gross profit, gross margin, net margin after operating expenses, and target-margin pricing tiers."
+    },
+    "proforma-invoice": {
+      "name": "Proforma Invoice જનરેટર",
+      "shortDesc": "Generate pre-shipment proforma invoices with Incoterms, freight, HS details, and multi-page PDF export."
+    },
+    "purchase-order": {
+      "name": "Purchase Order જનરેટર",
+      "shortDesc": "Draft formal vendor purchase orders with SKUs, delivery dates, shipping terms, and downloadable PDFs."
+    },
+    "quote-generator": {
+      "name": "Quote જનરેટર",
+      "shortDesc": "Build itemized project estimates and client quotes with validity dates, live A4 preview, and PDF export."
+    },
+    "receipt-generator": {
+      "name": "Receipt જનરેટર",
+      "shortDesc": "Issue paid-in-full payment receipts with payment method references, tax totals, and printable PDFs."
+    },
+    "revenue-calculator": {
+      "name": "Revenue કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate gross and net sales revenue, discounts, taxes, MRR/ARR run rate, and volume projections."
+    },
+    "roas-calculator": {
+      "name": "ROAS કેલ્ક્યુલેટર",
+      "shortDesc": "Evaluate Return on Ad Spend, ACoS, net profit after COGS, and break-even ROAS targets."
+    },
+    "roi-calculator": {
+      "name": "ROI કેલ્ક્યુલેટર",
+      "shortDesc": "Compute Return on Investment, annualized ROI, payback multiples, and multi-year compounding scenarios."
+    },
+    "salary-calculator": {
+      "name": "Salary કેલ્ક્યુલેટર",
+      "shortDesc": "Convert hourly, daily, weekly, bi-weekly, monthly, and annual pay with gross and net tax breakdowns."
+    },
+    "csv-analyzer": {
+      "name": "CSV વિશ્લેષક",
+      "shortDesc": "Profile CSV datasets locally with column type inference, null rates, unique counts, and numeric summaries."
+    },
+    "csv-chart": {
+      "name": "CSV Chart Builder (સ્થાનિક)",
+      "shortDesc": "Turn CSV columns into interactive bar, line, pie, and scatter charts with one-click SVG and PNG export."
+    },
+    "csv-cleaner": {
+      "name": "CSV Cleaner (સ્થાનિક)",
+      "shortDesc": "Trim whitespace, strip invisible characters, drop empty rows, and normalize missing values in CSV files."
+    },
+    "csv-delimiter-converter": {
+      "name": "CSV Delimiter કન્વર્ટર",
+      "shortDesc": "Convert between comma, tab, semicolon, pipe, or custom delimiters using RFC 4180 CSV parsing."
+    },
+    "csv-duplicates": {
+      "name": "CSV Duplicate Remover (સ્થાનિક)",
+      "shortDesc": "Detect, extract, mark, or deduplicate repeated CSV rows across all columns or selected keys."
+    },
+    "csv-formatter": {
+      "name": "CSV ફોર્મેટર",
+      "shortDesc": "Reformat CSV files with aligned monospace columns, minimal quoting, or strict RFC 4180 quoting."
+    },
+    "csv-merge-columns": {
+      "name": "CSV Merge Columns (સ્થાનિક)",
+      "shortDesc": "Combine multiple CSV columns into a single field with custom separators and optional cleanup."
+    },
+    "csv-missing": {
+      "name": "CSV Missing Value Handler (સ્થાનિક)",
+      "shortDesc": "Inspect missing cells per column and drop rows or impute with constant, mean, median, mode, or fill."
+    },
+    "csv-sort-filter": {
+      "name": "CSV Sort & Filter (સ્થાનિક)",
+      "shortDesc": "Filter CSV rows by text, numeric, or regex rules and sort columns in ascending or descending order."
+    },
+    "csv-split-column": {
+      "name": "CSV Split Column (સ્થાનિક)",
+      "shortDesc": "Split a CSV column into multiple new columns using a delimiter or regular expression."
+    },
+    "csv-studio": {
+      "name": "CSV Studio (સ્થાનિક)",
+      "shortDesc": "All-in-one 3-column CSV workbench with live table grid, raw editor, JSON export, schema, and profiling."
+    },
+    "csv-to-json": {
+      "name": "CSV to JSON (સ્થાનિક)",
+      "shortDesc": "Convert CSV or TSV data into JSON arrays, keyed maps, 2D matrices, or NDJSON with type inference."
+    },
+    "csv-to-tsv": {
+      "name": "CSV to TSV (સ્થાનિક)",
+      "shortDesc": "Convert comma-separated CSV files into tab-separated TSV format cleanly in your browser."
+    },
+    "csv-validator": {
+      "name": "CSV વેલિડેટર",
+      "shortDesc": "Validate CSV syntax, RFC 4180 quoting, consistent column counts, duplicate headers, and empty cells."
+    },
+    "json-diff": {
+      "name": "JSON Diff (સ્થાનિક)",
+      "shortDesc": "Compare two JSON documents structurally by path and line with options to ignore key or array order."
+    },
+    "json-formatter": {
+      "name": "JSON ફોર્મેટર",
+      "shortDesc": "Format, minify, sort keys, inspect tree and table views, and convert JSON in a 3-column workbench."
+    },
+    "json-schema": {
+      "name": "JSON Schema વેલિડેટર & જનરેટર",
+      "shortDesc": "Validate JSON payloads against Draft-07 or 2020-12 schemas or infer a fresh schema from sample data."
+    },
+    "json-studio": {
+      "name": "JSON Studio (સ્થાનિક)",
+      "shortDesc": "Full 3-column JSON workbench with Raw, Tree, Table, Schema, YAML, and CSV tabs plus live inspector."
+    },
+    "json-to-csv": {
+      "name": "JSON to CSV (સ્થાનિક)",
+      "shortDesc": "Flatten nested JSON arrays and objects into clean RFC 4180 CSV spreadsheets ready for download."
+    },
+    "json-validator": {
+      "name": "JSON વેલિડેટર",
+      "shortDesc": "Check JSON syntax with exact line, column, and caret diagnostics plus optional JSONC comment mode."
+    },
+    "json-viewer": {
+      "name": "JSON વ્યુઅર",
+      "shortDesc": "Explore complex JSON payloads with an interactive collapsible tree, search, table view, and path copy."
+    },
+    "percentile-calculator": {
+      "name": "Percentile કેલ્ક્યુલેટર",
+      "shortDesc": "Compute any percentile with linear interpolation, quartiles, IQR, P1-P99 tables, and percentile ranks."
+    },
+    "standard-deviation": {
+      "name": "Standard Deviation કેલ્ક્યુલેટર",
+      "shortDesc": "Calculate sample and population standard deviation, variance, z-scores, and step-by-step deviations."
+    },
+    "statistics-calculator": {
+      "name": "Statistics કેલ્ક્યુલેટર",
+      "shortDesc": "Run descriptive statistics with mean, median, mode, variance, quartiles, outliers, and SVG histogram."
+    },
+    "tsv-to-csv": {
+      "name": "TSV to CSV (સ્થાનિક)",
+      "shortDesc": "Convert tab-separated TSV spreadsheets into RFC 4180 comma-separated CSV output locally."
+    },
+    "decrypt-file": {
+      "name": "Decrypt ફાઇલ",
+      "shortDesc": "Decrypt .jkenc binary archives locally using AES-256-GCM and PBKDF2-SHA256 with original filename restoration."
+    },
+    "decrypt-text": {
+      "name": "Decrypt ટેક્સ્ટ",
+      "shortDesc": "Decrypt Base64 or armored AES-256-GCM messages derived with PBKDF2-SHA256 completely inside your browser."
+    },
+    "encrypt-file": {
+      "name": "Encrypt ફાઇલ",
+      "shortDesc": "Encrypt any local file into a self-describing .jkenc archive with AES-256-GCM and 250,000 PBKDF2-SHA256 rounds."
+    },
+    "encrypt-text": {
+      "name": "Encrypt ટેક્સ્ટ",
+      "shortDesc": "Encrypt sensitive text locally using Web Crypto AES-256-GCM and PBKDF2-SHA256 with random salt and IV."
+    },
+    "exif-remover": {
+      "name": "EXIF Metadata Remover (સ્થાનિક)",
+      "shortDesc": "Losslessly strip JPEG APP1–APP15/COM segments and PNG metadata chunks (eXIf, tEXt, zTXt, iTXt) without re-compression."
+    },
+    "exif-viewer": {
+      "name": "EXIF Metadata વ્યુઅર",
+      "shortDesc": "Inspect EXIF, GPS coordinates, IPTC, XMP, and camera settings embedded inside photos locally."
+    },
+    "file-hash": {
+      "name": "ફાઇલ Checksum & Hash",
+      "shortDesc": "Compute MD5, SHA-1, SHA-256, SHA-384, and SHA-512 checksums on local files and verify against expected digests."
+    },
+    "jwt-inspect": {
+      "name": "JWT Security ઇન્સ્પેક્ટર",
+      "shortDesc": "Audit JSON Web Token headers, claims, security risks, and verify HMAC, RSA, ECDSA, or EdDSA signatures."
+    },
+    "key-pair-generator": {
+      "name": "Key Pair જનરેટર",
+      "shortDesc": "Generate RSA-OAEP, RSA-PSS, ECDSA (P-256/P-384), and Ed25519 key pairs in SPKI/PKCS#8 PEM and JWK formats."
+    },
+    "passphrase-generator": {
+      "name": "Passphrase જનરેટર",
+      "shortDesc": "Create high-entropy, memorable multi-word passphrases using crypto.getRandomValues and customizable separators."
+    },
+    "password-generator": {
+      "name": "પાસવર્ડ જનરેટર",
+      "shortDesc": "Generate cryptographically random passwords with character class guarantees, ambiguity filtering, and entropy meter."
+    },
+    "pin-generator": {
+      "name": "PIN જનરેટર",
+      "shortDesc": "Generate random numeric PIN codes with optional guards against repeated and sequential digit patterns."
+    },
+    "random-base64": {
+      "name": "Random Base64 જનરેટર",
+      "shortDesc": "Generate cryptographically random byte sequences formatted as standard Base64 or URL-safe Base64URL strings."
+    },
+    "random-hex": {
+      "name": "Random Hex જનરેટર",
+      "shortDesc": "Generate random hexadecimal keys, salts, and byte strings with uppercase, delimiter, and 0x prefix options."
+    },
+    "random-string": {
+      "name": "Random String જનરેટર",
+      "shortDesc": "Generate unbiased random strings from alphanumeric, Base58, Base32, URL-safe, or custom character sets."
+    },
+    "rsa-key-generator": {
+      "name": "RSA Key જનરેટર",
+      "shortDesc": "Generate 2048-bit or 4096-bit RSA-OAEP and RSA-PSS key pairs exported as PEM, JWK, and OpenSSH keys."
+    },
+    "secret-generator": {
+      "name": "API & Env Secret જનરેટર",
+      "shortDesc": "Generate API keys, JWT signing secrets, webhook secrets, AES-256 keys, and ready-to-use .env credential bundles."
+    },
+    "ssh-key-generator": {
+      "name": "SSH Key જનરેટર",
+      "shortDesc": "Generate OpenSSH Ed25519, RSA, and ECDSA public/private keys with SHA-256 and MD5 fingerprints offline."
+    },
+    "text-redactor": {
+      "name": "PII & Secret ટેક્સ્ટ Redactor",
+      "shortDesc": "Automatically mask emails, phones, SSNs, Luhn-checked cards, IPv4s, API keys, and ReDoS-safe custom regexes."
+    },
+    "totp-generator": {
+      "name": "TOTP 2FA જનરેટર",
+      "shortDesc": "Compute RFC 6238 SHA-1/256/512 TOTP codes with live countdown, otpauth:// QR code, and token verification."
+    },
+    "batch-images": {
+      "name": "Batch છબી કન્વર્ટર & Resizer",
+      "shortDesc": "Resize and convert multiple images between PNG, JPEG, and WebP locally and export as a ZIP."
+    },
+    "batch-rename": {
+      "name": "Batch ફાઇલ Renamer",
+      "shortDesc": "Rename multiple files using find/replace, regex, prefixes, numbering, and case rules with ZIP export."
+    },
+    "duplicate-files": {
+      "name": "Duplicate ફાઇલ Finder",
+      "shortDesc": "Detect exact duplicate files using streaming SHA-256 content hashes and measure reclaimable space."
+    },
+    "file-compare": {
+      "name": "ફાઇલ Compare (Binary & ટેક્સ્ટ)",
+      "shortDesc": "Compare two files side by side with windowed byte-level diffs and line-by-line text diffs."
+    },
+    "file-inspector": {
+      "name": "ફાઇલ ઇન્સ્પેક્ટર",
+      "shortDesc": "Inspect file magic bytes, Shannon entropy, printable text ratio, size, and SHA-256 checksum locally."
+    },
+    "file-size-analyzer": {
+      "name": "ફાઇલ Size વિશ્લેષક",
+      "shortDesc": "Analyze storage distribution across multiple files by size bucket, file extension, and largest items."
+    },
+    "file-type-detector": {
+      "name": "ફાઇલ Type & Magic-Byte Detector",
+      "shortDesc": "Identify true file formats via header magic bytes without loading large files completely into memory."
+    },
+    "folder-inspector": {
+      "name": "Folder ઇન્સ્પેક્ટર",
+      "shortDesc": "Explore directory trees, folder sizes, and extension breakdowns with CSV and JSON report export."
+    },
+    "hex-viewer": {
+      "name": "Hex વ્યુઅર & Binary ઇન્સ્પેક્ટર",
+      "shortDesc": "Page through huge binary files via ફાઇલ.slice() windows with ASCII sidebar and endian value decoding."
+    },
+    "zip-browser": {
+      "name": "ZIP Archive બ્રાઉઝર",
+      "shortDesc": "Browse ZIP folder trees, inspect compression ratios, preview entries, and extract individual files."
+    },
+    "zip-create": {
+      "name": "Create ZIP Archive (સ્થાનિક)",
+      "shortDesc": "Bundle files and custom text entries into a compressed ZIP archive with configurable Deflate level."
+    },
+    "zip-tool": {
+      "name": "ZIP Archive Toolkit (સ્થાનિક)",
+      "shortDesc": "Extract, add, remove, and re-compress ZIP archive entries locally in your browser."
+    },
+    "background-generator": {
+      "name": "CSS Background જનરેટર",
+      "shortDesc": "Compose layered CSS backgrounds combining solid base colors, gradients, patterns, and subtle grain with PNG export."
+    },
+    "border-radius": {
+      "name": "CSS Border Radius જનરેટર",
+      "shortDesc": "Sculpt standard 4-corner or 8-point organic fancy border-radius shapes with live preview and instant CSS output."
+    },
+    "clamp-generator": {
+      "name": "CSS Clamp જનરેટર",
+      "shortDesc": "Calculate fluid CSS clamp() typography and spacing formulas across custom minimum and maximum viewports."
+    },
+    "color-blindness-simulator": {
+      "name": "રંગ Blindness Simulator",
+      "shortDesc": "Preview colors and UI contrast under protanopia, deuteranopia, tritanopia, and achromatopsia using Brettel and Viénot models."
+    },
+    "color-tools": {
+      "name": "રંગ કન્વર્ટર & Mixer",
+      "shortDesc": "Convert and blend colors seamlessly across Hex, RGB, HSL, HSV, OKLCH, and CMYK spaces in your browser."
+    },
+    "contrast-checker": {
+      "name": "WCAG Contrast ચેકર",
+      "shortDesc": "Measure WCAG 2.1 relative luminance contrast ratios for AA/AAA text and UI targets with one-click OKLCH auto-fix suggestions."
+    },
+    "css-blob-generator": {
+      "name": "CSS & SVG Blob જનરેટર",
+      "shortDesc": "Generate smooth organic SVG and CSS clip-path blob shapes with adjustable complexity, contrast, seed, and PNG export."
+    },
+    "css-button-generator": {
+      "name": "CSS Button જનરેટર",
+      "shortDesc": "Design interactive buttons with custom padding, gradients, borders, shadows, and hover states plus clean HTML and CSS."
+    },
+    "css-noise-generator": {
+      "name": "CSS Noise Overlay જનરેટર",
+      "shortDesc": "Create lightweight SVG feTurbulence data-URI grain overlays with tunable frequency, octaves, and opacity."
+    },
+    "css-pattern-generator": {
+      "name": "CSS Pattern જનરેટર",
+      "shortDesc": "Build pure CSS geometric backgrounds including dots, grids, diagonal stripes, checkerboards, and isometric tiles."
+    },
+    "css-shadow": {
+      "name": "CSS Box Shadow જનરેટર",
+      "shortDesc": "Stack multiple inset or outer box-shadow layers with live offset, blur, spread, and opacity controls."
+    },
+    "font-inspector": {
+      "name": "સ્થાનિક Font ઇન્સ્પેક્ટર",
+      "shortDesc": "Inspect TTF, OTF, TTC, and WOFF1 font headers, SFNT table directories, metrics, and name records locally with zero uploads."
+    },
+    "font-pairing": {
+      "name": "Font Pairing Explorer (સ્થાનિક)",
+      "shortDesc": "Test curated self-hosted and native system font pairings for headings, body copy, and code without external requests."
+    },
+    "glassmorphism-generator": {
+      "name": "Glassmorphism CSS જનરેટર",
+      "shortDesc": "Craft frosted-glass cards with live backdrop blur, saturation, translucency, and crisp border highlights."
+    },
+    "golden-ratio": {
+      "name": "Golden Ratio કેલ્ક્યુલેટર",
+      "shortDesc": "Divide layout widths, heights, and type proportions by phi (1.618) with harmonic step sequences."
+    },
+    "gradient-generator": {
+      "name": "CSS Gradient જનરેટર",
+      "shortDesc": "Build multi-stop linear, radial, and conic CSS gradients with live angle controls and high-resolution PNG export."
+    },
+    "grid-calculator": {
+      "name": "CSS Grid & Column કેલ્ક્યુલેટર",
+      "shortDesc": "Compute column widths, span tables, gutters, and ready-to-paste CSS Grid templates from container specs."
+    },
+    "mesh-gradient-generator": {
+      "name": "Mesh Gradient જનરેટર",
+      "shortDesc": "Blend multi-point radial mesh gradients with editable color nodes and export to CSS, SVG, or PNG."
+    },
+    "neo-brutalism-generator": {
+      "name": "Neo-Brutalism CSS જનરેટર",
+      "shortDesc": "Generate bold neo-brutalist card styles with thick ink borders, hard offset shadows, and tactile hover states."
+    },
+    "neumorphism-generator": {
+      "name": "Neumorphism CSS જનરેટર",
+      "shortDesc": "Create soft-UI flat, concave, convex, and pressed surfaces with calibrated dual light and shadow elevations."
+    },
+    "noise-texture-generator": {
+      "name": "Noise Texture જનરેટર",
+      "shortDesc": "Synthesize monochrome or colored procedural grain textures on Canvas and export crisp PNG tiles."
+    },
+    "palette-generator": {
+      "name": "રંગ Palette જનરેટર",
+      "shortDesc": "Generate harmonious analogous, complementary, triadic, split, monochrome, and shade palettes with CSS and SVG export."
+    },
+    "pattern-generator": {
+      "name": "SVG Pattern જનરેટર",
+      "shortDesc": "Design seamless tileable SVG patterns with polka, stripe, crosshatch, wave, triangle, and hexagon motifs."
+    },
+    "px-to-rem": {
+      "name": "PX to REM કન્વર્ટર",
+      "shortDesc": "Convert between px, rem, em, pt, and percent units or batch-rewrite CSS pixel values with a custom root size."
+    },
+    "responsive-font-calculator": {
+      "name": "Responsive Font કેલ્ક્યુલેટર",
+      "shortDesc": "Generate mobile-to-desktop typographic scales with matching line heights and fluid CSS clamp() tokens."
+    },
+    "spacing-calculator": {
+      "name": "Spacing Scale કેલ્ક્યુલેટર",
+      "shortDesc": "Build consistent linear, geometric, Fibonacci, or utility spacing token systems as CSS custom properties."
+    },
+    "svg-inspector": {
+      "name": "SVG ઇન્સ્પેક્ટર",
+      "shortDesc": "Sanitize SVG markup via DOMPurify and inspect viewBox, element counts, path commands, IDs, and palette colors."
+    },
+    "svg-optimizer": {
+      "name": "SVG Optimizer (સ્થાનિક)",
+      "shortDesc": "Minify and sanitize SVG files locally by stripping metadata, rounding coordinates, and collapsing empty groups."
+    },
+    "svg-to-png": {
+      "name": "SVG to PNG કન્વર્ટર",
+      "shortDesc": "Sanitize SVG artwork with DOMPurify and rasterize it onto Canvas at 1x–4x scale for instant PNG download."
+    },
+    "svg-tools": {
+      "name": "SVG Studio & કન્વર્ટર",
+      "shortDesc": "All-in-one local SVG toolkit to sanitize, optimize, inspect, encode as CSS Data URIs, convert to React JSX, or export PNG."
+    },
+    "text-shadow-generator": {
+      "name": "CSS ટેક્સ્ટ Shadow જનરેટર",
+      "shortDesc": "Layer crisp, retro, or glowing CSS text-shadow effects with live typography controls and presets."
+    },
+    "type-scale": {
+      "name": "Modular Type Scale જનરેટર",
+      "shortDesc": "Build harmonious typographic hierarchies from Minor Second to Golden Ratio and export CSS variables."
+    },
+    "viewport-calculator": {
+      "name": "Viewport Unit કેલ્ક્યુલેટર",
+      "shortDesc": "Convert vw, vh, vmin, vmax, and px values across phone, tablet, and desktop viewport presets."
+    },
+    "instagram-post-image": {
+      "name": "Instagram Post છબી Maker",
+      "shortDesc": "Design crisp 1080×1080 square Instagram feed graphics with gradients, image overlays, safe margins, and PNG, JPG, or WebP export."
+    },
+    "instagram-story-image": {
+      "name": "Instagram Story છબી Maker",
+      "shortDesc": "Create vertical 1080×1920 Instagram Stories and Reels covers with UI safe-zone guides, custom typography, and local export."
+    },
+    "linkedin-banner-image": {
+      "name": "LinkedIn Banner છબી Maker",
+      "shortDesc": "Build 1584×396 LinkedIn profile cover banners with avatar-overlap safe guides, gradients, and instant high-res download."
+    },
+    "linkedin-post-image": {
+      "name": "LinkedIn Post છબી Maker",
+      "shortDesc": "Compose 1200×627 LinkedIn feed cards with headlines, subheads, badge pills, and local image overlays."
+    },
+    "og-image-maker": {
+      "name": "OG છબી Maker",
+      "shortDesc": "Design 1200×630 Open Graph link preview images and generate ready-to-paste HTML og: and twitter: meta tags."
+    },
+    "profile-picture-maker": {
+      "name": "Profile Picture Maker (સ્થાનિક)",
+      "shortDesc": "Frame circular 800×800 social avatars with customizable border rings, zoom and pan controls, and transparent PNG or JPG export."
+    },
+    "social-image-maker": {
+      "name": "Social છબી Maker",
+      "shortDesc": "Switch between social platform canvas presets or custom dimensions to craft shareable graphics with live safe-area previews."
+    },
+    "social-image-resizer": {
+      "name": "Social છબી Resizer",
+      "shortDesc": "Resize one image across multiple social media aspect ratios using cover, contain, or fill modes and export a ZIP bundle locally."
+    },
+    "x-header-image": {
+      "name": "X Header છબી Maker",
+      "shortDesc": "Create 1500×500 X profile header banners with avatar-safe placement guides, gradient backdrops, and local download."
+    },
+    "x-post-image": {
+      "name": "X Post છબી Maker",
+      "shortDesc": "Generate 1200×675 16:9 X timeline images with bold typography, badges, image scrims, and PNG, JPG, or WebP export."
+    },
+    "youtube-banner-image": {
+      "name": "YouTube Banner છબી Maker",
+      "shortDesc": "Design 2560×1440 YouTube channel art with toggleable TV, Desktop, Tablet, and Mobile safe-zone guides."
+    },
+    "youtube-thumbnail-image": {
+      "name": "YouTube Thumbnail Maker (સ્થાનિક)",
+      "shortDesc": "Craft high-contrast 1280×720 YouTube video thumbnails with timestamp safe-zone guides, badges, and instant image export."
+    },
+    "caption-formatter": {
+      "name": "Social Caption ફોર્મેટર",
+      "shortDesc": "Format social captions with Unicode bold or italic highlights, clean bullet styles, CTA blocks, and spacing preservation."
+    },
+    "hashtag-formatter": {
+      "name": "Hashtag ફોર્મેટર",
+      "shortDesc": "Clean, deduplicate, sort, and convert hashtag lists between lowercase, camelCase, and PascalCase with platform count hints."
+    },
+    "line-break-formatter": {
+      "name": "Line Break ફોર્મેટર",
+      "shortDesc": "Convert blank lines into invisible spacer characters so Instagram and LinkedIn keep your exact paragraph spacing."
+    },
+    "social-character-counter": {
+      "name": "Social Character કાઉન્ટર",
+      "shortDesc": "Check text length live against X, Instagram, LinkedIn, TikTok, YouTube, and Threads limits with weighted URL counting."
+    },
+    "thread-splitter": {
+      "name": "Thread સ્પ્લિટર",
+      "shortDesc": "Split long posts into numbered X or Threads posts at smart word boundaries with 1/N, (1), or 1. markers and one-click copy."
+    },
+    "avif-to-jpg": {
+      "name": "AVIF to JPG કન્વર્ટર",
+      "shortDesc": "Convert AVIF images to widely compatible JPG files with customizable quality and background fill."
+    },
+    "avif-to-png": {
+      "name": "AVIF to PNG કન્વર્ટર",
+      "shortDesc": "Convert AVIF images to lossless PNG files while preserving alpha transparency in your browser."
+    },
+    "batch-compress": {
+      "name": "Batch છબી કોમ્પ્રેસર",
+      "shortDesc": "Compress multiple PNG, JPG, and WebP images locally at once and download them in a single ZIP."
+    },
+    "batch-convert": {
+      "name": "Batch છબી કન્વર્ટર",
+      "shortDesc": "Convert multiple images across PNG, JPG, WebP, and AVIF formats locally and export as a ZIP."
+    },
+    "batch-crop": {
+      "name": "Batch છબી Cropper",
+      "shortDesc": "Crop multiple images to consistent aspect ratios or pixel margins in one pass and export as a ZIP."
+    },
+    "batch-resize": {
+      "name": "Batch છબી Resizer",
+      "shortDesc": "Resize multiple images together by width, height, percentage, or fit box and download as a ZIP."
+    },
+    "batch-rotate": {
+      "name": "Batch છબી Rotator",
+      "shortDesc": "Rotate and flip multiple images at once locally and package every output into a ZIP archive."
+    },
+    "bmp-to-png": {
+      "name": "BMP to PNG કન્વર્ટર",
+      "shortDesc": "Convert uncompressed BMP bitmap images into compact lossless PNG files directly in your browser."
+    },
+    "circle-crop": {
+      "name": "Circle Crop છબી",
+      "shortDesc": "Crop any photo or graphic into a crisp circular avatar with transparent PNG background."
+    },
+    "gif-maker": {
+      "name": "Animated GIF Maker (સ્થાનિક)",
+      "shortDesc": "Combine multiple image frames into an animated GIF with custom frame delays, loop count, and palette size."
+    },
+    "gif-to-png": {
+      "name": "GIF to PNG Frame Extractor (સ્થાનિક)",
+      "shortDesc": "Decode animated GIF files into individual PNG frames and download single frames or all frames as a ZIP."
+    },
+    "image-compress": {
+      "name": "છબી કોમ્પ્રેસર",
+      "shortDesc": "Reduce image file sizes locally with quality control and lossless or quantized PNG compression."
+    },
+    "image-convert": {
+      "name": "છબી Format કન્વર્ટર",
+      "shortDesc": "Convert images between PNG, JPG, WebP, and AVIF formats instantly in your browser with zero uploads."
+    },
+    "image-crop": {
+      "name": "છબી Cropper",
+      "shortDesc": "Crop images to exact pixel coordinates or preset aspect ratios like 1:1, 4:3, and 16:9 locally."
+    },
+    "image-dimensions": {
+      "name": "છબી Dimensions ઇન્સ્પેક્ટર",
+      "shortDesc": "Inspect image width, height, aspect ratio, megapixels, color depth, and alpha channel metadata locally."
+    },
+    "image-flip": {
+      "name": "છબી Flipper",
+      "shortDesc": "Mirror images horizontally or vertically with instant live preview and lossless local export."
+    },
+    "image-optimizer": {
+      "name": "છબી Optimizer",
+      "shortDesc": "Optimize images for the web using PNG palette quantization, dimension caps, and modern format export."
+    },
+    "image-resize": {
+      "name": "છબી Resizer",
+      "shortDesc": "Resize images by exact pixels, target width or height, percentage scale, or fit bounds locally."
+    },
+    "image-rotate": {
+      "name": "છબી Rotator",
+      "shortDesc": "Rotate images by 90°, 180°, 270°, or any custom angle with clean transparent or solid fill."
+    },
+    "image-split": {
+      "name": "છબી Grid સ્પ્લિટર",
+      "shortDesc": "Slice an image into rows and columns of equal tiles and download individual pieces or a ZIP archive."
+    },
+    "image-to-base64": {
+      "name": "છબી to Base64 કન્વર્ટર",
+      "shortDesc": "Encode any image into raw Base64, Data URL, CSS background-image url(), and HTML img tag snippets."
+    },
+    "image-to-ico": {
+      "name": "છબી to ICO કન્વર્ટર",
+      "shortDesc": "Generate multi-size Windows and favicon .ico bundles containing 16, 32, 48, and 256 px PNG icons."
+    },
+    "image-transform": {
+      "name": "છબી Transform Studio",
+      "shortDesc": "Crop, resize, rotate, flip, and convert an image in one unified non-destructive local studio."
+    },
+    "image-viewer": {
+      "name": "છબી વ્યુઅર & Transparency ઇન્સ્પેક્ટર",
+      "shortDesc": "Inspect images with smooth pan and zoom controls, checkered transparency grid, and pixel details."
+    },
+    "jpg-to-png": {
+      "name": "JPG to PNG કન્વર્ટર",
+      "shortDesc": "Convert JPEG photos into lossless PNG images locally in your browser with instant download."
+    },
+    "jpg-to-webp": {
+      "name": "JPG to WebP કન્વર્ટર",
+      "shortDesc": "Convert JPEG images into smaller, high-efficiency WebP files with adjustable compression quality."
+    },
+    "png-to-jpg": {
+      "name": "PNG to JPG કન્વર્ટર",
+      "shortDesc": "Convert PNG images to JPG with custom quality and selectable background fill for transparent areas."
+    },
+    "png-to-webp": {
+      "name": "PNG to WebP કન્વર્ટર",
+      "shortDesc": "Convert PNG images to WebP while preserving alpha transparency and reducing file size locally."
+    },
+    "rounded-corners": {
+      "name": "Rounded Corners છબી Maker",
+      "shortDesc": "Add smooth rounded corners to any image with transparent PNG output or custom background fill."
+    },
+    "sprite-sheet-generator": {
+      "name": "Sprite Sheet જનરેટર",
+      "shortDesc": "Pack multiple images into a single PNG sprite sheet with generated CSS positions and JSON frame map."
+    },
+    "webp-to-jpg": {
+      "name": "WebP to JPG કન્વર્ટર",
+      "shortDesc": "Convert WebP images into universal JPG files with configurable quality and background color."
+    },
+    "webp-to-png": {
+      "name": "WebP to PNG કન્વર્ટર",
+      "shortDesc": "Convert WebP images into lossless PNG files while preserving transparency directly in your browser."
+    },
+    "blur-image": {
+      "name": "Blur છબી",
+      "shortDesc": "Apply smooth Gaussian or fast box blur to images locally with live before/after comparison."
+    },
+    "color-extractor": {
+      "name": "છબી રંગ Extractor",
+      "shortDesc": "Extract dominant colors from any image using K-Means or Median-Cut clustering and export Hex, CSS, or JSON."
+    },
+    "colorize-image": {
+      "name": "Colorize છબી",
+      "shortDesc": "Tint monochrome or full-color photos with a custom HSL hue, saturation, and blend intensity."
+    },
+    "duotone-generator": {
+      "name": "Duotone છબી જનરેટર",
+      "shortDesc": "Map image shadows and highlights onto two custom colors with adjustable contrast."
+    },
+    "edge-detection": {
+      "name": "Edge Detection (Sobel) (સ્થાનિક)",
+      "shortDesc": "Highlight object contours and gradients using a 3x3 Sobel convolution kernel with threshold and color modes."
+    },
+    "emboss-image": {
+      "name": "Emboss છબી",
+      "shortDesc": "Create directional 3D bas-relief textures using a configurable 3x3 emboss convolution filter."
+    },
+    "film-grain": {
+      "name": "Film Grain Effect (સ્થાનિક)",
+      "shortDesc": "Add authentic analog monochrome or color film grain with tunable intensity and grain size."
+    },
+    "gamma-correction": {
+      "name": "Gamma Correction (સ્થાનિક)",
+      "shortDesc": "Adjust midtone luminance accurately using a 256-step gamma lookup table without clipping highlights."
+    },
+    "grayscale-image": {
+      "name": "Grayscale છબી કન્વર્ટર",
+      "shortDesc": "Convert photos to black and white using Rec.709 luminance, average, lightness, or single-channel modes."
+    },
+    "green-screen-remover": {
+      "name": "Green Screen Remover (સ્થાનિક)",
+      "shortDesc": "Remove chroma-key green or blue backdrops with edge feathering and spill suppression to transparent PNG."
+    },
+    "halftone-generator": {
+      "name": "Halftone Dot જનરેટર",
+      "shortDesc": "Transform photos into rotated monochrome or CMYK print halftone dot screens."
+    },
+    "hue-shift": {
+      "name": "Hue, Saturation & Lightness (સ્થાનિક)",
+      "shortDesc": "Rotate image hues across 360 degrees and fine-tune HSL saturation and lightness locally."
+    },
+    "image-color-blindness": {
+      "name": "છબી રંગ Blindness Simulator",
+      "shortDesc": "Preview how images appear under protanopia, deuteranopia, tritanopia, and achromatopsia."
+    },
+    "image-effects": {
+      "name": "છબી Effects Studio",
+      "shortDesc": "Combine brightness, contrast, saturation, blur, sharpen, sepia, vignette, and film grain in one pipeline."
+    },
+    "image-filters": {
+      "name": "છબી Filter Presets",
+      "shortDesc": "Apply curated one-click photo filters like Vivid, Noir, Vintage, Cyberpunk, and Blueprint with intensity control."
+    },
+    "image-palette": {
+      "name": "છબી Palette જનરેટર",
+      "shortDesc": "Build balanced color palettes from any picture and copy CSS custom properties or JSON swatches."
+    },
+    "image-pixelate": {
+      "name": "Pixelate છબી",
+      "shortDesc": "Create square or circular mosaic pixelation effects for censoring faces, text, or stylized graphics."
+    },
+    "invert-image": {
+      "name": "Invert છબી Colors",
+      "shortDesc": "Flip RGB channels to produce film negatives or high-contrast inverted graphics with blend control."
+    },
+    "photo-to-sketch": {
+      "name": "Photo to Pencil Sketch (સ્થાનિક)",
+      "shortDesc": "Convert photographs into hand-drawn pencil sketches using Gaussian blur and રંગ Dodge blending."
+    },
+    "pixel-art-maker": {
+      "name": "Pixel Art Maker (સ્થાનિક)",
+      "shortDesc": "Turn any image into retro 8-bit pixel art with median-cut palette quantization and Floyd-Steinberg dithering."
+    },
+    "posterize-image": {
+      "name": "Posterize છબી",
+      "shortDesc": "Reduce tonal steps per color channel for crisp graphic poster and pop-art banding effects."
+    },
+    "remove-background": {
+      "name": "Remove છબી Background",
+      "shortDesc": "Strip uniform or clicked background regions via corner sampling and feathered flood fill to transparent PNG."
+    },
+    "remove-white-background": {
+      "name": "Remove White Background (સ્થાનિક)",
+      "shortDesc": "Make white paper or studio backdrops transparent with contiguous flood-fill or global threshold modes."
+    },
+    "sepia-filter": {
+      "name": "Sepia Tone Filter (સ્થાનિક)",
+      "shortDesc": "Apply warm archival sepia toning to photos with adjustable blend intensity."
+    },
+    "sharpen-image": {
+      "name": "Sharpen છબી",
+      "shortDesc": "Enhance fine details and edge crispness using a tunable 3x3 sharpen convolution kernel."
+    },
+    "signature-extractor": {
+      "name": "Signature Extractor (સ્થાનિક)",
+      "shortDesc": "Isolate handwritten signatures from photographed paper onto a clean transparent PNG with optional ink recoloring."
+    },
+    "solarize-image": {
+      "name": "Solarize છબી",
+      "shortDesc": "Apply classic darkroom Sabattier solarization by inverting pixel channels past a luminance threshold."
+    },
+    "threshold-image": {
+      "name": "Threshold છબી (Binary & Otsu)",
+      "shortDesc": "Binarize images using manual, automatic Otsu variance, or adaptive local thresholding with custom colors."
+    },
+    "vignette-effect": {
+      "name": "Vignette Effect (સ્થાનિક)",
+      "shortDesc": "Add smooth radial edge shading with configurable intensity, inner radius, softness, and tint color."
+    },
+    "add-caption": {
+      "name": "Add Caption to છબી",
+      "shortDesc": "Attach a clean top or bottom caption bar with custom colors, padding, and font size to any photo."
+    },
+    "add-text-to-image": {
+      "name": "Add ટેક્સ્ટ to છબી",
+      "shortDesc": "Place multiple styled text overlays anywhere on an image with background badges and instant PNG/JPG export."
+    },
+    "app-icon-generator": {
+      "name": "App Icon જનરેટર",
+      "shortDesc": "Generate multi-size PNG app icons, web manifest, and favicon.ico bundled into a single ZIP archive."
+    },
+    "browser-mockup": {
+      "name": "બ્રાઉઝર Window Mockup",
+      "shortDesc": "Wrap screenshots in a crisp vector browser frame with custom URL bar, gradient backdrop, and PNG download."
+    },
+    "contact-sheet": {
+      "name": "Photo Contact Sheet Maker (સ્થાનિક)",
+      "shortDesc": "Arrange multiple images into a labeled grid contact sheet with configurable columns, gaps, and backgrounds."
+    },
+    "favicon-generator": {
+      "name": "Favicon જનરેટર",
+      "shortDesc": "Create standard favicon PNG sizes, multi-resolution favicon.ico, manifest, and HTML link tags in one ZIP."
+    },
+    "image-border": {
+      "name": "છબી Border & Frame",
+      "shortDesc": "Add neo-brutalist, gallery matte, or Polaroid-style borders with rounded corners and custom outer padding."
+    },
+    "image-combine": {
+      "name": "Combine Images (સ્થાનિક)",
+      "shortDesc": "Merge multiple images horizontally, vertically, or in a grid with alignment, spacing, and scale matching."
+    },
+    "image-compare": {
+      "name": "છબી Compare Slider",
+      "shortDesc": "Inspect two images side-by-side with an interactive split-slider overlay and exportable comparison PNG."
+    },
+    "image-metadata": {
+      "name": "છબી EXIF & Metadata વ્યુઅર",
+      "shortDesc": "Inspect camera, exposure, GPS, IPTC, XMP, and dimension metadata locally with zero file uploads."
+    },
+    "image-redact": {
+      "name": "છબી Redact Tool",
+      "shortDesc": "Draw solid black, blur, or pixelate redaction boxes directly onto images and bake them permanently into PNG."
+    },
+    "image-to-ascii": {
+      "name": "છબી to ASCII Art",
+      "shortDesc": "Convert photos and graphics into customizable ASCII character art with adjustable width, charset, and inversion."
+    },
+    "image-watermark": {
+      "name": "છબી Watermark Maker",
+      "shortDesc": "Protect images with tiled diagonal or corner text watermarks using custom opacity, angle, and spacing."
+    },
+    "laptop-mockup": {
+      "name": "Laptop Device Mockup (સ્થાનિક)",
+      "shortDesc": "Showcase app screenshots inside a vector laptop bezel and chassis over customizable gradient backdrops."
+    },
+    "macos-window-frame": {
+      "name": "macOS Window Frame (સ્થાનિક)",
+      "shortDesc": "Frame screenshots with a light or dark macOS titlebar, traffic-light controls, shadow, and backdrop gradient."
+    },
+    "meme-generator": {
+      "name": "Meme જનરેટર",
+      "shortDesc": "Create classic bold outlined top-and-bottom meme captions on uploaded or sample images in seconds."
+    },
+    "phone-mockup": {
+      "name": "Phone Device Mockup (સ્થાનિક)",
+      "shortDesc": "Place mobile screenshots into a vector smartphone frame with Dynamic Island, backdrop gradient, and PNG export."
+    },
+    "photo-editor": {
+      "name": "Photo એડિટર Studio",
+      "shortDesc": "Adjust brightness, contrast, saturation, blur, crop, rotate, flip, brush draw, and text annotations with undo/redo."
+    },
+    "placeholder-image": {
+      "name": "Placeholder છબી જનરેટર",
+      "shortDesc": "Generate custom-sized SVG and PNG placeholder graphics with solid, grid, diagonal, or checker patterns."
+    },
+    "remove-metadata": {
+      "name": "Remove છબી Metadata",
+      "shortDesc": "Strip EXIF, GPS, XMP, and PNG text chunks cleanly at the binary level or via fresh canvas re-encoding."
+    },
+    "screenshot-stitch-horizontal": {
+      "name": "Stitch Screenshots Horizontally (સ્થાનિક)",
+      "shortDesc": "Join multiple screenshots side-by-side horizontally with optional height matching, spacing, and alignment."
+    },
+    "screenshot-stitch-vertical": {
+      "name": "Stitch Screenshots Vertically (સ્થાનિક)",
+      "shortDesc": "Combine scrolling or multi-part screenshots vertically into one seamless image with clean alignment."
+    },
+    "screenshot-studio": {
+      "name": "Screenshot Studio (સ્થાનિક)",
+      "shortDesc": "Beautify screenshots with neo-brutalist frames, gradient backdrops, rounded corners, and deep shadows."
+    },
+    "text-favicon": {
+      "name": "ટેક્સ્ટ & Emoji Favicon Maker",
+      "shortDesc": "Design crisp text, monogram, or emoji favicons and export as SVG, PNG, and multi-size ICO."
+    },
+    "windows-window-frame": {
+      "name": "Windows Window Frame (સ્થાનિક)",
+      "shortDesc": "Wrap screenshots in a clean Windows 11 desktop window chrome with custom title, theme, and gradient backdrop."
+    },
+    "pdf-booklet": {
+      "name": "PDF Booklet Imposition (સ્થાનિક)",
+      "shortDesc": "Arrange PDF pages into saddle-stitch 2-up booklet signatures padded to multiples of four."
+    },
+    "pdf-crop": {
+      "name": "Crop PDF Pages (સ્થાનિક)",
+      "shortDesc": "Trim unwanted top, right, bottom, and left page margins cleanly in points, millimeters, or inches."
+    },
+    "pdf-delete-blank": {
+      "name": "Remove Blank PDF Pages (સ્થાનિક)",
+      "shortDesc": "Detect and delete empty or blank scanned pages using local text and pixel variance analysis."
+    },
+    "pdf-delete-pages": {
+      "name": "Delete PDF Pages (સ્થાનિક)",
+      "shortDesc": "Select specific pages or page ranges from a PDF thumbnail grid and export the remaining document."
+    },
+    "pdf-duplicate": {
+      "name": "Duplicate PDF Pages (સ્થાનિક)",
+      "shortDesc": "Clone selected PDF pages or repeat an entire document multiple times in one local pass."
+    },
+    "pdf-extract": {
+      "name": "Extract PDF Pages (સ્થાનિક)",
+      "shortDesc": "Pick individual pages or custom page ranges to build a clean standalone PDF document."
+    },
+    "pdf-extract-odd-even": {
+      "name": "Extract Odd or Even PDF Pages (સ્થાનિક)",
+      "shortDesc": "Separate odd-numbered and even-numbered PDF pages into individual files or a combined ZIP."
+    },
+    "pdf-flatten": {
+      "name": "Flatten PDF Forms & Layers (સ્થાનિક)",
+      "shortDesc": "Flatten interactive AcroForm fields or bake pages into static rasterized PDF sheets offline."
+    },
+    "pdf-interleave": {
+      "name": "Interleave Two PDFs (સ્થાનિક)",
+      "shortDesc": "Alternate pages from two PDF files with optional reverse-order B stream for duplex scanner feeds."
+    },
+    "pdf-margins": {
+      "name": "Add PDF Margins (સ્થાનિક)",
+      "shortDesc": "Expand PDF page canvases with custom top, right, bottom, and left padding and background fill."
+    },
+    "pdf-merge": {
+      "name": "Merge PDF Files (સ્થાનિક)",
+      "shortDesc": "Combine multiple PDF documents in custom order with optional per-file page range selection."
+    },
+    "pdf-n-up": {
+      "name": "PDF N-Up Grid Layout (સ્થાનિક)",
+      "shortDesc": "Impose 2, 4, 6, or 9 PDF pages per sheet on A4 or Letter paper with configurable gutters."
+    },
+    "pdf-organizer": {
+      "name": "Visual PDF Page Organizer (સ્થાનિક)",
+      "shortDesc": "Reorder, rotate, duplicate, insert blank pages, and remove pages using live local thumbnails."
+    },
+    "pdf-reorder": {
+      "name": "Reorder PDF Pages (સ્થાનિક)",
+      "shortDesc": "Drag and drop or step-move PDF page thumbnails into any custom sequence and save locally."
+    },
+    "pdf-resize": {
+      "name": "Resize PDF Page Dimensions (સ્થાનિક)",
+      "shortDesc": "Scale and center PDF pages to A4, Letter, Legal, A3, A5, Tabloid, or custom dimensions."
+    },
+    "pdf-reverse": {
+      "name": "Reverse PDF Page Order (સ્થાનિક)",
+      "shortDesc": "Flip all pages of a PDF document from last to first in a single instant local operation."
+    },
+    "pdf-rotate": {
+      "name": "Rotate PDF Pages (સ્થાનિક)",
+      "shortDesc": "Rotate all pages or individual pages by 90, 180, or 270 degrees with live angle previews."
+    },
+    "pdf-split": {
+      "name": "Split PDF Document (સ્થાનિક)",
+      "shortDesc": "Split a PDF by custom page ranges, every N pages, or into single pages with one-click ZIP export."
+    },
+    "docx-to-pdf": {
+      "name": "DOCX to PDF કન્વર્ટર",
+      "shortDesc": "Parse Word (.docx) files locally via Mammoth and typeset styled multi-page PDFs in your browser."
+    },
+    "html-to-pdf": {
+      "name": "HTML to PDF કન્વર્ટર",
+      "shortDesc": "Sanitize HTML with DOMPurify and convert headings, lists, quotes, and code blocks into a multi-page PDF."
+    },
+    "images-to-pdf": {
+      "name": "Images to PDF કન્વર્ટર",
+      "shortDesc": "Combine PNG, JPG, WebP, and other images into a multi-page PDF with custom page size, orientation, and margins."
+    },
+    "markdown-to-pdf": {
+      "name": "Markdown to PDF કન્વર્ટર",
+      "shortDesc": "Typeset Markdown documents with headings, inline emphasis, lists, and code blocks into downloadable PDFs."
+    },
+    "pdf-images": {
+      "name": "Extract Images from PDF (સ્થાનિક)",
+      "shortDesc": "Extract embedded raster images from PDF pages via PDF.js operator inspection and download individually or as ZIP."
+    },
+    "pdf-screenshot": {
+      "name": "PDF Page Screenshot (સ્થાનિક)",
+      "shortDesc": "Capture high-resolution PNG, JPG, or WebP snapshots of PDF pages at 1x, 2x, or 3x scale locally."
+    },
+    "pdf-to-html": {
+      "name": "PDF to HTML કન્વર્ટર",
+      "shortDesc": "Reconstruct headings, paragraphs, and lists from PDF text positions into sanitized, downloadable HTML."
+    },
+    "pdf-to-images": {
+      "name": "PDF to Images કન્વર્ટર",
+      "shortDesc": "Render PDF pages into PNG, JPG, or WebP images at selectable DPI scale and export all pages as a ZIP."
+    },
+    "pdf-to-jpg": {
+      "name": "PDF to JPG કન્વર્ટર",
+      "shortDesc": "Convert PDF pages into compressed JPEG images with adjustable quality and 1x/2x/3x scale plus ZIP export."
+    },
+    "pdf-to-png": {
+      "name": "PDF to PNG કન્વર્ટર",
+      "shortDesc": "Rasterize PDF pages into lossless PNG images with optional transparency and batch ZIP download."
+    },
+    "pdf-to-text": {
+      "name": "PDF to ટેક્સ્ટ Extractor",
+      "shortDesc": "Extract clean, reading-order plain text with paragraph reconstruction from any PDF locally."
+    },
+    "pdf-to-webp": {
+      "name": "PDF to WebP કન્વર્ટર",
+      "shortDesc": "Convert PDF pages into lightweight WebP images at 1x/2x/3x scale with quality control and ZIP archive export."
+    },
+    "pptx-to-pdf": {
+      "name": "PPTX to PDF કન્વર્ટર",
+      "shortDesc": "Unzip PowerPoint (.pptx) decks locally, parse slide XML and speaker notes, and export 16:9 PDF slides."
+    },
+    "text-to-pdf": {
+      "name": "ટેક્સ્ટ to PDF કન્વર્ટર",
+      "shortDesc": "Convert plain text into a paginated A4 or US Letter PDF with selectable fonts, margins, and line spacing."
+    },
+    "pdf-attachments": {
+      "name": "PDF Attachments Manager (સ્થાનિક)",
+      "shortDesc": "Inspect, extract, and download embedded files inside any PDF or attach new local files."
+    },
+    "pdf-change-password": {
+      "name": "Change PDF પાસવર્ડ",
+      "shortDesc": "Unlock an encrypted PDF with its current password and re-encrypt it with updated credentials and permissions."
+    },
+    "pdf-color-space": {
+      "name": "PDF રંગ Space ઇન્સ્પેક્ટર",
+      "shortDesc": "Detect DeviceRGB, DeviceCMYK, DeviceGray, ICCBased, and vector color operators across every page."
+    },
+    "pdf-compare": {
+      "name": "Compare Two PDFs (સ્થાનિક)",
+      "shortDesc": "Compare two PDF documents side-by-side with visual pixel-diff canvases and line-by-line text diffs."
+    },
+    "pdf-compress": {
+      "name": "Compress PDF (સ્થાનિક)",
+      "shortDesc": "Shrink PDF file size locally using Screen 72dpi, Ebook 150dpi, or lossless object-stream presets."
+    },
+    "pdf-fonts": {
+      "name": "PDF Font ઇન્સ્પેક્ટર",
+      "shortDesc": "List all embedded and subset fonts, subtypes, encodings, and page usage inside a PDF document."
+    },
+    "pdf-inspector": {
+      "name": "PDF ઇન્સ્પેક્ટર",
+      "shortDesc": "Run a comprehensive local audit of PDF metadata, structure, fonts, page sizes, colors, and stream bytes."
+    },
+    "pdf-page-counter": {
+      "name": "PDF Page કાઉન્ટર",
+      "shortDesc": "Count PDF pages instantly and review portrait, landscape, and file-size summaries offline."
+    },
+    "pdf-page-dimensions": {
+      "name": "PDF Page Dimensions (સ્થાનિક)",
+      "shortDesc": "Measure every page in points, millimeters, and inches with rotation, orientation, and paper size matching."
+    },
+    "pdf-presentation": {
+      "name": "PDF Presentation Mode (સ્થાનિક)",
+      "shortDesc": "Present PDF slides in distraction-free fullscreen with keyboard navigation and a built-in speaker timer."
+    },
+    "pdf-protect": {
+      "name": "Protect PDF with પાસવર્ડ",
+      "shortDesc": "Encrypt any PDF locally with an open user password, optional owner password, and permission flags."
+    },
+    "pdf-remove-metadata": {
+      "name": "Remove PDF Metadata (સ્થાનિક)",
+      "shortDesc": "Strip Info dictionary attributes and XMP metadata streams from PDFs for clean private sharing."
+    },
+    "pdf-restrict": {
+      "name": "Restrict PDF Permissions (સ્થાનિક)",
+      "shortDesc": "Lock printing, copying, editing, and form-filling permissions with an owner password and zero open prompt."
+    },
+    "pdf-size-analyzer": {
+      "name": "PDF Size વિશ્લેષક",
+      "shortDesc": "Break down how many bytes a PDF spends on images, fonts, page content streams, metadata, and structure."
+    },
+    "pdf-structure": {
+      "name": "PDF Structure Tree (સ્થાનિક)",
+      "shortDesc": "Explore the internal PDF Catalog, Pages tree, Outlines, AcroForm fields, and indirect object counts."
+    },
+    "pdf-unlock": {
+      "name": "Unlock PDF (સ્થાનિક)",
+      "shortDesc": "Authenticate a password-protected PDF locally and export a clean unlocked copy with no password prompt."
+    },
+    "pdf-version": {
+      "name": "PDF Version ચેકર",
+      "shortDesc": "Inspect the PDF header version, catalog /Version override, linearization, and XRef stream structure."
+    },
+    "pdf-viewer": {
+      "name": "PDF વ્યુઅર",
+      "shortDesc": "Read multi-page PDFs directly in your browser with zoom controls, page navigation, and full-text search."
+    },
+    "pdf-word-counter": {
+      "name": "PDF Word કાઉન્ટર",
+      "shortDesc": "Count words, characters, lines, and estimated reading time per page across any PDF document."
+    },
+    "pdf-add-date": {
+      "name": "Add Date to PDF (સ્થાનિક)",
+      "shortDesc": "Stamp formatted dates and custom labels onto selected PDF pages with configurable position, font size, and border box."
+    },
+    "pdf-annotate": {
+      "name": "PDF Annotator (સ્થાનિક)",
+      "shortDesc": "Highlight passages, sketch freehand ink, and draw rectangles, circles, arrows, and text notes directly onto PDF pages."
+    },
+    "pdf-bates": {
+      "name": "PDF Bates Numbering (સ્થાનિક)",
+      "shortDesc": "Apply sequential legal Bates numbers with custom prefix, zero-padded digits, suffix, and corner placement across PDF pages."
+    },
+    "pdf-editor": {
+      "name": "PDF એડિટર",
+      "shortDesc": "Add text boxes, freehand drawings, shapes, highlights, and signatures onto any PDF page with full undo/redo and clean export."
+    },
+    "pdf-header-footer": {
+      "name": "PDF Header & Footer (સ્થાનિક)",
+      "shortDesc": "Insert customizable left, center, and right headers and footers with dynamic page, total, date, and title tokens."
+    },
+    "pdf-page-numbers": {
+      "name": "PDF Page Numbers (સ્થાનિક)",
+      "shortDesc": "Add Arabic or Roman page numbers in 6 corner or center positions with start offset and first-page skip options."
+    },
+    "pdf-redact": {
+      "name": "PDF Redact (સ્થાનિક)",
+      "shortDesc": "Search text or draw redaction boxes and permanently rasterize redacted pages at 200+ DPI so zero hidden text remains."
+    },
+    "pdf-sign": {
+      "name": "Sign PDF (સ્થાનિક)",
+      "shortDesc": "Draw, type, or upload a PNG signature and place it accurately on any PDF page before exporting locally."
+    },
+    "pdf-studio": {
+      "name": "PDF Studio (સ્થાનિક)",
+      "shortDesc": "All-in-one PDF workspace to annotate, sign, add text, rotate, reorder, and delete pages offline in your browser."
+    },
+    "pdf-watermark": {
+      "name": "PDF Watermark (સ્થાનિક)",
+      "shortDesc": "Stamp diagonal, centered, or tiled text watermarks onto PDF pages with custom opacity, color, rotation, and page range."
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
+    }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
+  }
+}

@@ -1199,7 +1199,7 @@ export const M32_SAMPLE_TEXTS: Record<string, string> = {
   'extract-hashtags':
     'Building #LocalFirst tools with #WebAssembly and #TypeScript! Follow #localfirst updates or explore #CleanRoom2026.',
   'extract-mentions':
-    'Shoutout to @arorabuilds and @design_team for shipping v2! Note: alice@example.com is an email, not a mention, unlike @dev.ops.',
+    'Shoutout to @dev_team and @design_team for shipping v2! Note: alice@example.com is an email, not a mention, unlike @dev.ops.',
   'extract-numbers':
     'Q1 revenue reached $12,450.75 across 38 orders, with a -4.2% dip in returns and an average basket of 327.65.',
   'extract-phone-numbers':

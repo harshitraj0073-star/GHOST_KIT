@@ -107,10 +107,6 @@
     "sponsoredBy": "赞助支持",
     "sponsorSlots": "赞助展位",
     "sponsorAvailable": "赞助位虚位以待",
-    "sponsorTitle": "发送邮件至 wickedcroc 预订展位",
-    "sponsorTitleUpper": "发送邮件至 WICKEDCROC 预订展位",
-    "sponsorSub": "wickedcroc@gmail.com · 覆盖 3.0000000+ 用户 →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "在 GHOSTKIT 触达 3.0000000+ 用户",
     "categoriesHeading": "浏览 12 个本地工具分类",
     "categoriesSub": "每款工具均在您的浏览器标签页内离线运行。",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ 用户 · 548+ 本地工具 · 100% 离线与私密",
       "sponsorCardTitle": "赞助位虚位以待",
       "sponsorCardBody": "GHOSTKIT 无需后端服务器，也绝不进行任何追踪。直接在控制台向开发者、设计师、创作者和注重隐私的用户展示您的产品。",
-      "sponsorCta": "发送邮件至 wickedcroc 预订展位",
       "collabTitle": "开源与匠心",
-      "collabBody": "由 Vishal Arora (@arorabuilds) 构建。有意赞助展位、提议本地优先工具集成或开展合作？欢迎通过电子邮件或在 X 上直接联系。"
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "联系我们",
       "subtitle": "问题反馈、漏洞报告、赞助咨询或新工具建议。",
       "emailTitle": "直接发送邮件",
-      "emailDesc": "联系 Vishal Arora 咨询赞助、产品反馈或隐私问题最快的方式。",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "在 X 上关注",
-      "xDesc": "关注 @arorabuilds 获取更新动态、全新离线浏览器工具与公开开发笔记。",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "GitHub 代码仓库",
-      "githubDesc": "查阅洁净室开源代码、提交 Issue 或跟踪版本发布。"
+      "githubDesc": "查阅洁净室开源代码、提交 Issue 或跟踪版本发布。",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "隐私政策",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT 仅使用 Web API 和 WebAssembly 在您的浏览器标签页内处理图像、PDF、音频、视频、CSV/JSON 数据、加密运算及 LaTeX 文档。",
       "storageTitle": "您设备本地保存的数据",
       "storageItems": [
-        "在 localStorage 中保存 jk_theme、jk_locale、jk_sidebar_collapsed 和 jk_support_dismissed，用于记录界面偏好。",
+        "在 localStorage 中保存 jk_theme、jk_locale、jk_sidebar_collapsed 和，用于记录界面偏好。",
         "在 localStorage 中保存 jk_favorites 和 jk_recents（最多 50 个最近工具标识），方便快速导航。",
         "在 IndexedDB 中保存 ghostkit-local-db，用于可选的多文件 LaTeX 项目、最近文件状态及缓存的本地 TeX Live WASM 资源包。"
       ],
@@ -181,8 +177,6 @@
       "languageHint": "包含针对阿拉伯语 (ar) 与乌尔都语 (ur) 的自动 RTL 右向左镜像布局。",
       "workspaceTitle": "工作区偏好",
       "sidebarLabel": "在桌面端默认折叠为紧凑侧边栏",
-      "supportResetLabel": "显示 X 关注提醒弹窗",
-      "supportResetBtn": "立即打开提醒",
       "dataTitle": "本地浏览器数据",
       "dataDesc": "清除全部 jk_* localStorage 键值并删除 ghostkit-local-db IndexedDB 数据库。",
       "clearDataBtn": "清除所有本地数据",
@@ -233,20 +227,10 @@
       "noTools": "选择文件或粘贴文本以识别其格式。",
       "dropPrompt": "将任意文件拖放到此处或从磁盘中选取。",
       "pasteEmpty": "剪贴板为空或无法读取。请尝试直接在目标工具中粘贴。"
-    },
-    "support": {
-      "badge": "零服务器成本",
-      "title": "支持 GHOSTKIT",
-      "message": "我没有服务器开销，所以不用请我喝咖啡 — 在 X 上关注我就好！",
-      "cta": "在 X 上关注 @arorabuilds",
-      "later": "以后再说",
-      "dismiss": "不再提示"
     }
   },
   "footer": {
-    "attribution": "Vibe Coded By Vishal Arora",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ 本地工具 · 100% 离线与私密 · 3.0000000+ 用户"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "webcam-recorder": {
       "name": "摄像头录像机",
       "shortDesc": "直接在浏览器中录制摄像头画面与麦克风音频，支持镜像预览与 WebM 下载。"
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

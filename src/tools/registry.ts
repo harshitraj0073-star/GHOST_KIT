@@ -96,15 +96,19 @@ export function searchTools(query: string, limit = 40): ToolDefinition[] {
 
   for (const tool of all) {
     const meta = getToolMeta(tool.slug);
+    const enMeta = getToolMeta(tool.slug, 'en');
     const nameLower = meta.name.toLowerCase();
+    const enNameLower = enMeta.name.toLowerCase();
+    const descLower = meta.shortDesc.toLowerCase();
     const slugLower = tool.slug.toLowerCase();
     const keywordsLower = tool.keywords.map((k) => k.toLowerCase());
     const extsLower = (tool.accepts?.extensions ?? []).map((e) => e.replace(/^\./, '').toLowerCase());
 
     let score = 0;
-    if (slugLower === q || nameLower === q) score += 100;
-    else if (slugLower.startsWith(q) || nameLower.startsWith(q)) score += 60;
-    else if (nameLower.includes(q) || slugLower.includes(q)) score += 35;
+    if (slugLower === q || nameLower === q || enNameLower === q) score += 100;
+    else if (slugLower.startsWith(q) || nameLower.startsWith(q) || enNameLower.startsWith(q)) score += 60;
+    else if (nameLower.includes(q) || enNameLower.includes(q) || slugLower.includes(q)) score += 35;
+    else if (descLower.includes(q)) score += 15;
 
     if (tool.category.includes(q)) score += 20;
     if (keywordsLower.some((k) => k === q)) score += 45;

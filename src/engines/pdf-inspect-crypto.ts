@@ -200,7 +200,7 @@ export async function createSamplePdf(
         ? 'GHOSTKIT Q4 Engineering Summary (Revised)'
         : 'GHOSTKIT Q4 Engineering Summary'
   );
-  doc.setAuthor('Vishal Arora');
+  doc.setAuthor('GHOSTKIT');
   doc.setSubject('Offline Browser PDF Processing & Inspection');
   doc.setKeywords(['jellykit', 'offline', 'pdf', 'local']);
   doc.setCreator('GHOSTKIT Site Local Engine');
@@ -211,7 +211,7 @@ export async function createSamplePdf(
   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
     <rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/">
       <dc:title><rdf:Alt><rdf:li xml:lang="x-default">GHOSTKIT Local Sample PDF</rdf:li></rdf:Alt></dc:title>
-      <dc:creator><rdf:Seq><rdf:li>Vishal Arora</rdf:li></rdf:Seq></dc:creator>
+      <dc:creator><rdf:Seq><rdf:li>GHOSTKIT</rdf:li></rdf:Seq></dc:creator>
     </rdf:Description>
   </rdf:RDF>
 </x:xmpmeta>

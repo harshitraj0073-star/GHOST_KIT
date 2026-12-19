@@ -20,11 +20,9 @@ import {
 import {
   applyLocaleToDom,
   clearAllLocalData,
-  dismissSupportDialog,
   getSavedLocale,
   getSidebarCollapsed,
   getTheme,
-  isSupportDismissed,
   setSavedLocale,
   setSidebarCollapsed,
   setTheme
@@ -114,12 +112,8 @@ describe('M2.1 Preferences, Favorites & Recents State', () => {
     setSidebarCollapsed(true);
     expect(getSidebarCollapsed()).toBe(true);
 
-    dismissSupportDialog();
-    expect(isSupportDismissed()).toBe(true);
-
     await clearAllLocalData();
     expect(localStorage.getItem('jk_theme')).toBeNull();
-    expect(localStorage.getItem('jk_support_dismissed')).toBeNull();
   });
 
   it('manages favorites and caps recent tools at 50 entries', () => {
@@ -202,7 +196,7 @@ describe('M2.1 Router, Registry & i18n', () => {
       searchTools('unit-test-json-helper').some((t) => t.slug === 'unit-test-json-helper')
     ).toBe(true);
     expect(getRelatedTools(getToolsByCategory('data')[0], 6).length).toBeGreaterThanOrEqual(0);
-    expect(translate('en', 'home.usersBadge')).toBe('3.0000000+ USERS');
+    expect(translate('en', 'home.usersBadge')).toBe('548+ OFFLINE TOOLS');
     expect(getToolMeta('unit-test-json-helper').name).toBe('Unit Test JSON Helper');
   });
 });

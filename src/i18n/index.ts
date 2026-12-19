@@ -2,6 +2,7 @@ import { useCallback } from 'react';
 import enDict from './locales/en.json';
 import spreadsheetPdf from './spreadsheet-pdf.json';
 import type { LocaleCode } from '../types/tool';
+import { loadLocaleFont } from './fonts';
 import { setSavedLocale, usePreferences } from '../state/preferences';
 import { isRtlLocaleCode, isValidLocale } from '../utils/router';
 
@@ -34,7 +35,13 @@ export const SUPPORTED_LOCALES: readonly LocaleInfo[] = [
   { code: 'mai', nativeName: 'मैथिली', englishName: 'Maithili', dir: 'ltr' },
   { code: 'ko', nativeName: '한국어', englishName: 'Korean', dir: 'ltr' },
   { code: 'bn', nativeName: 'বাংলা', englishName: 'Bengali', dir: 'ltr' },
-  { code: 'ar', nativeName: 'العربية', englishName: 'Arabic', dir: 'rtl' }
+  { code: 'ar', nativeName: 'العربية', englishName: 'Arabic', dir: 'rtl' },
+  { code: 'mr', nativeName: 'मराठी', englishName: 'Marathi', dir: 'ltr' },
+  { code: 'gu', nativeName: 'ગુજરાતી', englishName: 'Gujarati', dir: 'ltr' },
+  { code: 'pa', nativeName: 'ਪੰਜਾਬੀ', englishName: 'Punjabi', dir: 'ltr' },
+  { code: 'ml', nativeName: 'മലയാളം', englishName: 'Malayalam', dir: 'ltr' },
+  { code: 'or', nativeName: 'ଓଡ଼ିଆ', englishName: 'Odia', dir: 'ltr' },
+  { code: 'as', nativeName: 'অসমীয়া', englishName: 'Assamese', dir: 'ltr' }
 ] as const;
 
 export type LocaleDict = typeof enDict & {
@@ -65,6 +72,7 @@ const localeImporters = import.meta.glob('./locales/*.json', { eager: false }) a
 >;
 
 export async function loadLocaleBundle(locale: LocaleCode): Promise<void> {
+  void loadLocaleFont(locale);
   if (loadedLocales.has(locale)) return;
   const importer = localeImporters[`./locales/${locale}.json`];
   if (!importer) return;

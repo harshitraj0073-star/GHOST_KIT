@@ -1,0 +1,32 @@
+{
+  "mr": {
+    "uiCore": "native-script",
+    "toolsCatalog": "english-fallback-flagged-for-native-review",
+    "machineTranslated": true
+  },
+  "gu": {
+    "uiCore": "native-script",
+    "toolsCatalog": "english-fallback-flagged-for-native-review",
+    "machineTranslated": true
+  },
+  "pa": {
+    "uiCore": "native-script",
+    "toolsCatalog": "english-fallback-flagged-for-native-review",
+    "machineTranslated": true
+  },
+  "ml": {
+    "uiCore": "native-script",
+    "toolsCatalog": "english-fallback-flagged-for-native-review",
+    "machineTranslated": true
+  },
+  "or": {
+    "uiCore": "native-script",
+    "toolsCatalog": "english-fallback-flagged-for-native-review",
+    "machineTranslated": true
+  },
+  "as": {
+    "uiCore": "native-script",
+    "toolsCatalog": "english-fallback-flagged-for-native-review",
+    "machineTranslated": true
+  }
+}

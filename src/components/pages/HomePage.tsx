@@ -1,7 +1,6 @@
 import { useRef, useState } from 'react';
-import { ArrowRight, ClipboardPaste, Mail, Plus, Star, Users } from 'lucide-react';
+import { ArrowRight, ClipboardPaste, Plus, Star, Users } from 'lucide-react';
 import { useT } from '../../i18n';
-import { hapticTick } from '../../lib/haptics';
 import { useRevealOnScroll } from '../../lib/reveal';
 import { toggleFavorite, useFavorites, useRecents } from '../../state/favorites-recents';
 import {
@@ -9,8 +8,7 @@ import {
   getFeaturedTools,
   getToolsByCategory
 } from '../../tools/registry';
-import { resolveAssetUrl } from '../../utils/assets';
-import { CategoryIcon, XLogoIcon } from '../layout/Icons';
+import { CategoryIcon } from '../layout/Icons';
 
 export interface HomePageProps {
   onNavigate: (canonicalPath: string) => void;

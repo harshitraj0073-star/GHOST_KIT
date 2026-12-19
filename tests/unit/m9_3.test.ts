@@ -150,8 +150,8 @@ describe('pdf-inspect-crypto engine', () => {
   it('strips Info dictionary & XMP metadata and manages embedded attachments', async () => {
     const sample = await createSamplePdf('metadata');
     const before = await inspectPdfMetadata(sample);
-    expect(before.title).toContain('Jellykit');
-    expect(before.author).toBe('Vishal Arora');
+    expect(before.title).toContain('GHOSTKIT');
+    expect(before.author).toBe('GHOSTKIT');
     expect(before.hasXmpMetadata).toBe(true);
 
     const stripped = await removePdfMetadata(sample);

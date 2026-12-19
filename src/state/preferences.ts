@@ -1,6 +1,10 @@
 import { useSyncExternalStore } from 'react';
 import type { LocaleCode, ThemeMode } from '../types/tool';
+import { canGoOnline } from '../platform/capabilities';
+import { setRustOnlineMode } from '../platform/online-bridge';
 import { isRtlLocaleCode, isValidLocale, parseRoutePath } from '../utils/router';
+
+export type NetworkMode = 'offline' | 'online';
 
 export const STORAGE_KEYS = {
   theme: 'jk_theme',
@@ -8,7 +12,7 @@ export const STORAGE_KEYS = {
   sidebarCollapsed: 'jk_sidebar_collapsed',
   favorites: 'jk_favorites',
   recents: 'jk_recents',
-  supportDismissed: 'jk_support_dismissed'
+  networkMode: 'jk_network_mode'
 } as const;
 
 export const LOCAL_DB_NAME = 'ghostkit-local-db';
@@ -20,7 +24,7 @@ export interface PreferencesSnapshot {
   resolvedTheme: 'light' | 'dark';
   locale: LocaleCode;
   sidebarCollapsed: boolean;
-  supportDismissed: boolean;
+  networkMode: NetworkMode;
 }
 
 const listeners = new Set<() => void>();
@@ -40,16 +44,6 @@ function safeStorageSet(key: string, value: string): void {
     }
   } catch {
     // Ignore storage quota or private-mode failures
-  }
-}
-
-function safeStorageRemove(key: string): void {
-  try {
-    if (typeof localStorage !== 'undefined') {
-      localStorage.removeItem(key);
-    }
-  } catch {
-    // Ignore
   }
 }
 
@@ -90,8 +84,16 @@ export function getSidebarCollapsed(): boolean {
   return safeStorageGet(STORAGE_KEYS.sidebarCollapsed) === '1';
 }
 
-export function isSupportDismissed(): boolean {
-  return safeStorageGet(STORAGE_KEYS.supportDismissed) === '1';
+export function getNetworkMode(): NetworkMode {
+  if (!canGoOnline()) return 'offline';
+  return safeStorageGet(STORAGE_KEYS.networkMode) === 'online' ? 'online' : 'offline';
+}
+
+export function setNetworkMode(mode: NetworkMode): void {
+  const next: NetworkMode = mode === 'online' && canGoOnline() ? 'online' : 'offline';
+  safeStorageSet(STORAGE_KEYS.networkMode, next);
+  void setRustOnlineMode(next === 'online').catch(() => undefined);
+  notifyListeners();
 }
 
 function buildSnapshot(): PreferencesSnapshot {
@@ -101,7 +103,7 @@ function buildSnapshot(): PreferencesSnapshot {
     resolvedTheme: resolveTheme(theme),
     locale: getSavedLocale(),
     sidebarCollapsed: getSidebarCollapsed(),
-    supportDismissed: isSupportDismissed()
+    networkMode: getNetworkMode()
   };
 }
 
@@ -118,6 +120,14 @@ export function applyThemeToDom(mode: ThemeMode): 'light' | 'dark' {
   const resolved = resolveTheme(mode);
   if (typeof document !== 'undefined') {
     document.documentElement.dataset.theme = resolved;
+    document.documentElement.style.colorScheme = resolved;
+    const bgEl = document.querySelector<HTMLElement>('.ghostkit-3d-bg');
+    if (bgEl) {
+      bgEl.dataset.themeActive = resolved;
+    }
+  }
+  if (typeof window !== 'undefined') {
+    window.GhostkitAndroid?.setTheme?.(resolved);
   }
   return resolved;
 }
@@ -150,16 +160,6 @@ export function setSavedLocale(locale: LocaleCode): void {
 
 export function setSidebarCollapsed(collapsed: boolean): void {
   safeStorageSet(STORAGE_KEYS.sidebarCollapsed, collapsed ? '1' : '0');
-  notifyListeners();
-}
-
-export function dismissSupportDialog(): void {
-  safeStorageSet(STORAGE_KEYS.supportDismissed, '1');
-  notifyListeners();
-}
-
-export function resetSupportDismissed(): void {
-  safeStorageRemove(STORAGE_KEYS.supportDismissed);
   notifyListeners();
 }
 

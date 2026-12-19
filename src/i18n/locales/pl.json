@@ -107,10 +107,6 @@
     "sponsoredBy": "SPONSOROWANE PRZEZ",
     "sponsorSlots": "MIEJSCA SPONSORSKIE",
     "sponsorAvailable": "DOSTĘPNE MIEJSCE SPONSORSKIE",
-    "sponsorTitle": "Napisz do wickedcroc w sprawie miejsca",
-    "sponsorTitleUpper": "NAPISZ DO WICKEDCROC W SPRAWIE MIEJSCA",
-    "sponsorSub": "wickedcroc@gmail.com · 3.0000000+ użytkowników →",
-    "sponsorEmailArrow": "wickedcroc@gmail.com →",
     "sponsorReach": "Dotrzyj do 3.0000000+ użytkowników na GHOSTKIT",
     "categoriesHeading": "Przeglądaj 12 lokalnych kategorii",
     "categoriesSub": "Każde narzędzie działa offline w karcie Twojej przeglądarki.",
@@ -143,19 +139,19 @@
       "reachBadge": "3.0000000+ użytkowników · 548+ narzędzi lokalnych · 100% offline i prywatnie",
       "sponsorCardTitle": "Dostępne miejsce sponsorskie",
       "sponsorCardBody": "GHOSTKIT działa bez serwerów backendowych i bez żadnego śledzenia. Dotrzyj bezpośrednio na panelu do programistów, projektantów, autorów i użytkowników ceniących prywatność.",
-      "sponsorCta": "Napisz do wickedcroc w sprawie miejsca",
       "collabTitle": "Open Source i rzemiosło",
-      "collabBody": "Stworzone przez Vishal Arora (@arorabuilds). Chcesz zasponsorować miejsce, zaproponować lokalną integrację narzędzia lub nawiązać współpracę? Odezwij się bezpośrednio e-mailem lub na X."
+      "collabBody": "100% local, offline utility suite."
     },
     "contact": {
       "title": "Kontakt",
       "subtitle": "Pytania, zgłoszenia błędów, zapytania sponsorskie lub propozycje nowych narzędzi.",
       "emailTitle": "Bezpośredni e-mail",
-      "emailDesc": "Najszybszy sposób kontaktu z Vishal Arora w sprawach sponsoringu, opinii lub prywatności.",
+      "emailDesc": "100% offline — no external support server.",
       "xTitle": "Obserwuj na X",
-      "xDesc": "Aktualizacje, nowe narzędzia offline w przeglądarce i notatki z tworzenia od @arorabuilds.",
+      "xDesc": "Open-source on GitHub.",
       "githubTitle": "Repozytorium GitHub",
-      "githubDesc": "Przejrzyj kod źródłowy typu clean-room, zgłaszaj błędy lub śledź wydania."
+      "githubDesc": "Przejrzyj kod źródłowy typu clean-room, zgłaszaj błędy lub śledź wydania.",
+      "collabBody": "100% local, offline utility suite."
     },
     "privacy": {
       "title": "Polityka prywatności",
@@ -164,7 +160,7 @@
       "promiseBody": "GHOSTKIT przetwarza obrazy, PDF-y, audio, wideo, dane CSV/JSON, kryptografię oraz dokumenty LaTeX wyłącznie w karcie Twojej przeglądarki za pomocą interfejsów Web API i WebAssembly.",
       "storageTitle": "Co jest przechowywane lokalnie na Twoim urządzeniu",
       "storageItems": [
-        "jk_theme, jk_locale, jk_sidebar_collapsed i jk_support_dismissed w localStorage dla preferencji interfejsu.",
+        "jk_theme, jk_locale, jk_sidebar_collapsed w localStorage dla preferencji interfejsu.",
         "jk_favorites i jk_recents (do 50 ostatnich identyfikatorów) w localStorage dla szybkiej nawigacji.",
         "ghostkit-local-db w IndexedDB dla opcjonalnych wieloplikowych projektów LaTeX, stanu ostatnich plików oraz lokalnie zapisanych pakietów TeX Live WASM."
       ],
@@ -181,8 +177,6 @@
       "languageHint": "Zawiera automatyczne lustrzane odbicie RTL dla języka arabskiego (ar) i urdu (ur).",
       "workspaceTitle": "Preferencje przestrzeni roboczej",
       "sidebarLabel": "Kompaktowy zwinięty pasek boczny na komputerze",
-      "supportResetLabel": "Pokaż okno przypomnienia o obserwowaniu na X",
-      "supportResetBtn": "Otwórz przypomnienie teraz",
       "dataTitle": "Lokalne dane przeglądarki",
       "dataDesc": "Usuwa wszystkie klucze jk_* z localStorage oraz bazę danych ghostkit-local-db w IndexedDB.",
       "clearDataBtn": "Wyczyść wszystkie dane lokalne",
@@ -233,20 +227,10 @@
       "noTools": "Wybierz plik lub wklej tekst, aby wykryć jego format.",
       "dropPrompt": "Upuść dowolny plik tutaj lub wybierz go z dysku.",
       "pasteEmpty": "Schowek był pusty lub nieczytelny. Spróbuj wkleić bezpośrednio wewnątrz docelowego narzędzia."
-    },
-    "support": {
-      "badge": "ZERO KOSZTÓW SERWERA",
-      "title": "Wesprzyj GHOSTKIT",
-      "message": "Nie ponoszę żadnych kosztów serwera, więc nie stawiaj mi kawy — zamiast tego obserwuj mnie na X!",
-      "cta": "Obserwuj @arorabuilds na X",
-      "later": "Może później",
-      "dismiss": "Nie pokazuj ponownie"
     }
   },
   "footer": {
-    "attribution": "Vibe Coded przez Vishal Arora",
-    "handle": "@arorabuilds",
-    "email": "wickedcroc@gmail.com",
+    "attribution": "GHOSTKIT",
     "tagline": "548+ narzędzi lokalnych · 100% offline i prywatnie · 3.0000000+ użytkowników"
   },
   "tools": {
@@ -2441,6 +2425,99 @@
     "webcam-recorder": {
       "name": "Nagrywanie wideo z kamerki",
       "shortDesc": "Nagrywaj obraz z kamerki i dźwięk z mikrofonu bezpośrednio w przeglądarce z podglądem lustrzanym i pobieraniem WebM."
+    },
+    "photo-studio": {
+      "name": "Photo Studio",
+      "shortDesc": "Offline Snapseed-style photo editor with auto presets, background remover, and 2x/4x super-resolution."
+    },
+    "prompting-studio": {
+      "name": "Prompting Studio",
+      "shortDesc": "Turn rough notes into structured, step-by-step AI agent prompts with token estimation and local templates."
+    },
+    "youtube-downloader": {
+      "name": "YouTube Downloader",
+      "shortDesc": "Desktop-only local yt-dlp + ffmpeg downloader for MP3 audio and MP4 video when Online Mode is active."
     }
+  },
+  "photoStudio": {
+    "tab": {
+      "enhance": "Enhance",
+      "background": "Background Remover",
+      "superRes": "Super-Res & Deblur"
+    },
+    "openImage": "Open Image",
+    "emptyHint": "Select a PNG, JPEG, or WebP image to start editing.",
+    "compare": "Before / After Split",
+    "compareSlider": "Before / After split position",
+    "undo": "Undo",
+    "redo": "Redo",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "preset": {
+      "autoEnhance": "Auto Enhance",
+      "hdrScape": "HDR Scape",
+      "portraitPolish": "Portrait Polish",
+      "colorPop": "Color Pop",
+      "filmBw": "Film B&W"
+    },
+    "slider": {
+      "brightness": "Brightness",
+      "contrast": "Contrast",
+      "saturation": "Saturation",
+      "warmth": "Warmth",
+      "highlights": "Highlights",
+      "shadows": "Shadows",
+      "sharpness": "Sharpness",
+      "vignette": "Vignette"
+    },
+    "bg": {
+      "processing": "Removing Background...",
+      "remove": "Auto Remove Background",
+      "feather": "Edge Feather",
+      "eraseBrush": "Erase Brush",
+      "restoreBrush": "Restore Brush",
+      "brushSize": "Brush Size"
+    },
+    "sr": {
+      "deblur": "Deblur Strength",
+      "upscaling": "Upscaling...",
+      "run": "Upscale & Deblur"
+    },
+    "export": {
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP"
+    }
+  },
+  "prompting": {
+    "tokens": "tokens",
+    "complete": "complete",
+    "saved": "Saved",
+    "savedLibrary": "Saved & Favorite Prompts",
+    "saveNamePlaceholder": "Template name...",
+    "saveCurrent": "Save Current",
+    "noSaved": "No saved prompts yet. Save your current prompt to reuse it later.",
+    "roughNotes": "Rough Notes Auto-Structurer",
+    "expanding": "Expanding...",
+    "onlineExpand": "Online Expand",
+    "onlineExpandSoon": "Online Expander (Desktop Online Mode)",
+    "autoStructure": "Auto-Structure",
+    "missingSignals": "Missing signals:",
+    "livePreview": "Live Markdown Preview",
+    "emptyPreview": "Fill in fields on the left to generate your structured prompt.",
+    "field": {
+      "role": "Role",
+      "context": "Context & Stack",
+      "goal": "Goal",
+      "constraints": "Constraints",
+      "steps": "Steps",
+      "outputFormat": "Output Format",
+      "acceptanceChecklist": "Acceptance Checklist"
+    }
+  },
+  "onlineMode": {
+    "offline": "OFFLINE",
+    "online": "ONLINE",
+    "desktopOnlyHint": "Online features are available in the Desktop app."
   }
 }

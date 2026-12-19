@@ -68,8 +68,8 @@ function extractPlaceholders(str: string): string[] {
 }
 
 describe('M11.1 i18n runtime, RTL support, and locale completeness', () => {
-  it('registers all 22 SUPPORTED_LOCALES with accurate RTL flags', () => {
-    expect(SUPPORTED_LOCALES).toHaveLength(22);
+  it('registers all 28 SUPPORTED_LOCALES with accurate RTL flags', () => {
+    expect(SUPPORTED_LOCALES).toHaveLength(28);
     const codes = SUPPORTED_LOCALES.map((l) => l.code);
     expect(codes).toEqual(['en', ...localesList]);
 
@@ -110,8 +110,8 @@ describe('M11.1 i18n runtime, RTL support, and locale completeness', () => {
     expect(buildRoutePath('/ar/tools/word-counter/', 'en')).toBe('/tools/word-counter/');
   });
 
-  it('loads locale bundles and resolves translate() and getToolMeta() across es, ja, hi, ar, ur', async () => {
-    const targetLocales: readonly LocaleCode[] = ['es', 'ja', 'hi', 'ar', 'ur'];
+  it('loads locale bundles and resolves translate() and getToolMeta() across es, ja, hi, ar, ur, mr, gu, pa, ml, or, as', async () => {
+    const targetLocales: readonly LocaleCode[] = ['es', 'ja', 'hi', 'ar', 'ur', 'mr', 'gu', 'pa', 'ml', 'or', 'as'];
     const enHome = translate('en', 'nav.home');
     const enJsonTool = getToolMeta('json-formatter', 'en');
 

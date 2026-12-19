@@ -1,8 +1,9 @@
 import type { ReactNode } from 'react';
-import { Globe, Menu, Moon, Settings, Sun } from 'lucide-react';
+import { Globe, Menu, Moon, Settings, Sun, Wifi, WifiOff } from 'lucide-react';
 import type { LocaleCode, ParsedRoute } from '../../types/tool';
 import { SUPPORTED_LOCALES, useT } from '../../i18n';
-import { toggleLightDarkTheme, usePreferences } from '../../state/preferences';
+import { canGoOnline } from '../../platform/capabilities';
+import { setNetworkMode, toggleLightDarkTheme, usePreferences } from '../../state/preferences';
 
 export interface TopBarProps {
   route: ParsedRoute;
@@ -30,7 +31,8 @@ export function TopBar({
   onOpenMobileMenu
 }: TopBarProps) {
   const { t, locale } = useT();
-  const { resolvedTheme } = usePreferences();
+  const { resolvedTheme, networkMode } = usePreferences();
+  const desktopOnlineCapable = canGoOnline();
   const isToolRoute = route.kind === 'tool' && Boolean(toolHeaderSlot);
 
   return (
@@ -94,14 +96,42 @@ export function TopBar({
       <div className="flex items-center gap-2 shrink-0">
         {toolActionsSlot}
 
-        <label className="hidden sm:inline-flex items-center gap-1.5 bg-[var(--surface)] px-2 py-1 jk-tactile-sm cursor-pointer" style={{ borderRadius: 'var(--radius-sm)' }}>
-          <Globe className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+        <button
+          type="button"
+          data-tap="soft"
+          data-testid="network-mode-toggle"
+          disabled={!desktopOnlineCapable}
+          onClick={() => setNetworkMode(networkMode === 'online' ? 'offline' : 'online')}
+          title={desktopOnlineCapable ? undefined : t('onlineMode.desktopOnlyHint')}
+          aria-label={networkMode === 'online' ? t('onlineMode.online') : t('onlineMode.offline')}
+          className={`jk-pill min-h-[44px] ${
+            networkMode === 'online'
+              ? 'bg-[var(--accent-yellow)] text-[#06070d]'
+              : 'jk-pill-mint'
+          } ${desktopOnlineCapable ? 'cursor-pointer' : 'opacity-80 cursor-not-allowed'}`}
+        >
+          {networkMode === 'online' ? (
+            <Wifi className="w-3.5 h-3.5" aria-hidden="true" />
+          ) : (
+            <WifiOff className="w-3.5 h-3.5" aria-hidden="true" />
+          )}
+          <span className="hidden sm:inline">
+            {networkMode === 'online' ? t('onlineMode.online') : t('onlineMode.offline')}
+          </span>
+        </button>
+
+        <label
+          className="inline-flex items-center gap-1.5 bg-[var(--surface)] px-2.5 py-1.5 min-w-[44px] min-h-[44px] jk-tactile-sm cursor-pointer"
+          style={{ borderRadius: 'var(--radius-sm)' }}
+        >
+          <Globe className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span className="sr-only">{t('topBar.languageLabel')}</span>
           <select
             aria-label={t('topBar.languageLabel')}
+            data-testid="language-switcher"
             value={locale}
             onChange={(e) => onChangeLocale(e.target.value as LocaleCode)}
-            className="bg-transparent font-mono-jk text-xs font-bold uppercase focus:outline-none cursor-pointer"
+            className="bg-transparent font-mono-jk text-xs font-bold uppercase focus:outline-none cursor-pointer max-w-[110px] sm:max-w-none"
           >
             {SUPPORTED_LOCALES.map((loc) => (
               <option key={loc.code} value={loc.code}>
@@ -110,20 +140,6 @@ export function TopBar({
             ))}
           </select>
         </label>
-
-        <button
-          type="button"
-          data-tap="soft"
-          onClick={() => onNavigate('/privacy/')}
-          className="jk-pill jk-pill-mint cursor-pointer"
-          title="No internet permission. Nothing leaves this device."
-        >
-          <span
-            className="w-2 h-2 rounded-full bg-[#111111] inline-block"
-            aria-hidden="true"
-          />
-          <span>{t('topBar.localPill')}</span>
-        </button>
 
         <button
           type="button"
