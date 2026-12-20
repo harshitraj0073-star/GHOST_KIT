@@ -59,7 +59,7 @@
     "upng-js": "latest"
   },
   "devDependencies": {
-    "@playwright/test": "1.56.1",
+    "@playwright/test": "1.66.0",
     "@tailwindcss/vite": "latest",
     "@types/diff": "latest",
     "@types/dompurify": "latest",
