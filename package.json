@@ -71,7 +71,7 @@
     "@types/react-dom": "latest",
     "@vitejs/plugin-react": "^4.7.0",
     "diff": "latest",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.3.0",
     "tailwindcss": "latest",
     "typescript": "latest",
     "vite": "^6.4.6",
