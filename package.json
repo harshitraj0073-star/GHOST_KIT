@@ -46,7 +46,7 @@
     "lucide-react": "latest",
     "mammoth": "latest",
     "marked": "latest",
-    "nanoid": "^5.1.16",
+    "nanoid": "^6.0.2",
     "omggif": "latest",
     "papaparse": "latest",
     "pdf-lib": "latest",
